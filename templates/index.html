@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Insurance Claim Decision</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+
+<body>
+
+  <!-- ===== Unified Claim Analysis Card ===== -->
+  <div class="card">
+    <div class="topbar">
+      <div>
+        <h1>Insurance Claim Analysis</h1>
+        <p class="sub">Enter claim details &amp; optionally upload a damage photo &rarr; AI decision with combined
+          reasons</p>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <a class="admin-link" href="/">← Home</a>
+        <a class="admin-link" href="/admin">Admin Dashboard</a>
+      </div>
+    </div>
+
+    <!-- Claim Fields -->
+    <div class="grid">
+      <div class="field">
+        <label>Claim ID</label>
+        <input id="claim_id" placeholder="e.g. CLM-2024-001">
+      </div>
+      <div class="field">
+        <label>Licence ID</label>
+        <input id="licence_id" placeholder="e.g. LIC-789456">
+      </div>
+      <div class="field">
+        <label>Claim Amount</label>
+        <input id="claim_amount" type="number" placeholder="e.g. 85000">
+      </div>
+      <div class="field">
+        <label>Vehicle Age (years)</label>
+        <input id="vehicle_age" type="number" placeholder="e.g. 16">
+      </div>
+      <div class="field">
+        <label>Policy Duration (months)</label>
+        <input id="policy_duration_months" type="number" placeholder="e.g. 4">
+      </div>
+      <div class="field">
+        <label>Police Report Available</label>
+        <select id="police_report_available">
+          <option>Yes</option>
+          <option selected>No</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Incident Severity</label>
+        <select id="incident_severity">
+          <option>Minor Damage</option>
+          <option>Major Damage</option>
+          <option>Total Loss</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Policy State</label>
+        <input id="policy_state" placeholder="e.g. TX">
+      </div>
+    </div>
+
+    <!-- Optional Image Upload -->
+    <div class="img-section">
+      <div class="img-section-label">
+        <span>🖼️ Vehicle Damage Photo</span>
+        <span class="optional-badge"></span>
+        <span class="img-section-hint">Upload to add image-based fraud analysis to the decision</span>
+      </div>
+
+      <div id="img-dropzone" ondragover="event.preventDefault();this.classList.add('dz-over');"
+        ondragleave="this.classList.remove('dz-over');" ondrop="handleImgDrop(event)"
+        onclick="document.getElementById('img-file-input').click()">
+        <div style="font-size:2em;margin-bottom:6px;">&#128663;</div>
+        <p style="margin:0;opacity:.7;font-size:.9em;">Drag &amp; drop or <b>click to browse</b></p>
+        <p style="margin:4px 0 0;opacity:.4;font-size:.78em;">JPG · PNG · WEBP · BMP</p>
+      </div>
+
+      <input type="file" id="img-file-input" accept="image/*" style="display:none;"
+        onchange="handleImgFile(this.files[0])">
+
+      <div id="img-preview-row">
+        <img id="img-preview" src="" alt="Preview">
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <p id="img-filename"></p>
+          <button class="clear-btn" onclick="clearImage()">✕ Clear Image</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Optional Police Report PDF Upload -->
+    <div class="img-section pdf-section">
+      <div class="img-section-label">
+        <span>📄 Police Report PDF</span>
+        <span class="optional-badge pdf-badge"></span>
+        <span class="img-section-hint">Attach the official police report to support your claim</span>
+      </div>
+
+      <div id="pdf-dropzone" ondragover="event.preventDefault();this.classList.add('dz-over');"
+        ondragleave="this.classList.remove('dz-over');" ondrop="handlePdfDrop(event)"
+        onclick="document.getElementById('pdf-file-input').click()">
+        <div style="font-size:2em;margin-bottom:6px;">📋</div>
+        <p style="margin:0;opacity:.7;font-size:.9em;">Drag &amp; drop or <b>click to browse</b></p>
+        <p style="margin:4px 0 0;opacity:.4;font-size:.78em;">PDF only</p>
+      </div>
+
+      <input type="file" id="pdf-file-input" accept="application/pdf" style="display:none;"
+        onchange="handlePdfFile(this.files[0])">
+
+      <div id="pdf-preview-row">
+        <div class="pdf-icon-wrap">
+          <span style="font-size:2.2em;">📄</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <p id="pdf-filename"></p>
+          <p id="pdf-filesize" style="margin:0;font-size:.75em;opacity:.45;"></p>
+          <button class="clear-btn" onclick="clearPdf()">✕ Remove PDF</button>
+        </div>
+      </div>
+    </div>
+
+    <button id="btn">🔍 Analyse &amp; Decide</button>
+    <div id="result" class="result hidden"></div>
+  </div>
+
+  <!-- ===== Bulk Prediction (Upload CSV) ===== -->
+  <div class="card" style="margin-top:24px;">
+    <div class="topbar">
+      <div>
+        <h1>Bulk Prediction (Upload CSV)</h1>
+        <p class="sub">Upload a spreadsheet of claims — results are logged to the Admin Dashboard instantly</p>
+      </div>
+    </div>
+
+    <div style="margin-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+      <label id="bulk-file-label" style="
+        display:inline-flex;align-items:center;gap:8px;padding:10px 18px;
+        border-radius:11px;border:1px dashed #334155;background:#0b1220;
+        color:#94a3b8;font-size:.88rem;cursor:pointer;transition:border-color .2s,color .2s;">
+        📂 Choose CSV file
+        <input type="file" id="bulk-csv-input" accept=".csv" style="display:none;" onchange="onBulkFileChosen(this)" />
+      </label>
+      <button id="bulk-upload-btn" onclick="doBulkUpload()" style="
+        margin-top:0;width:auto;padding:10px 20px;font-size:.9rem;opacity:.45;pointer-events:none;">
+        ⚡ Process &amp; Log
+      </button>
+    </div>
+
+    <p id="bulk-chosen-name" style="margin:8px 0 0;font-size:.78em;color:#64748b;"></p>
+
+    <!-- Result banner -->
+    <div id="bulk-result" style="display:none;margin-top:16px;padding:16px 18px;border-radius:12px;
+      background:rgba(34,197,94,0.08);border:1px solid rgba(34,197,94,0.3);">
+      <div style="font-weight:700;color:#86efac;margin-bottom:6px;">✅ Bulk upload complete</div>
+      <div id="bulk-result-body" style="font-size:.88rem;color:#94a3b8;line-height:1.8;"></div>
+    </div>
+
+    <!-- Error banner -->
+    <div id="bulk-error" style="display:none;margin-top:16px;padding:14px 18px;border-radius:12px;
+      background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.3);
+      color:#fca5a5;font-size:.88rem;font-weight:600;"></div>
+
+    <p class="note" style="margin-top:12px;">
+      CSV must contain: <code style="background:#0b1220;padding:1px 6px;border-radius:4px;font-size:.8em;">
+      policy_id, claim_amount, vehicle_age, policy_duration_months, police_report_available, incident_severity, policy_state</code>
+    </p>
+  </div>
+
+  <script src="/static/image_predict.js"></script>
+  <script src="/static/script.js"></script>
+</body>
+
+</html>

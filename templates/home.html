@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>FraudGuard AI – Insurance Fraud Detection</title>
+  <meta name="description" content="AI-powered insurance claim fraud detection. Instant decisions, image analysis, and risk scoring."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --bg:#080c18;
+      --card:rgba(255,255,255,0.04);
+      --border:rgba(255,255,255,0.09);
+      --blue:#3b82f6;
+      --indigo:#6366f1;
+      --violet:#8b5cf6;
+      --text:#e2e8f0;
+      --muted:#94a3b8;
+    }
+    html{scroll-behavior:smooth}
+    body{
+      font-family:'Inter',sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      min-height:100vh;
+      overflow-x:hidden;
+    }
+
+    /* ── NAV ── */
+    nav{
+      position:fixed;top:0;left:0;right:0;z-index:100;
+      display:flex;align-items:center;justify-content:space-between;
+      padding:16px 48px;
+      background:rgba(8,12,24,0.8);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid var(--border);
+    }
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;letter-spacing:-0.02em;}
+    .logo-icon{
+      width:36px;height:36px;border-radius:10px;
+      background:linear-gradient(135deg,var(--blue),var(--violet));
+      display:flex;align-items:center;justify-content:center;font-size:18px;
+      box-shadow:0 4px 16px rgba(99,102,241,0.4);
+    }
+    .nav-links{display:flex;gap:8px;}
+    .nav-btn{
+      padding:9px 18px;border-radius:10px;font-size:0.88rem;font-weight:600;
+      text-decoration:none;transition:all .2s;cursor:pointer;border:none;font-family:'Inter',sans-serif;
+    }
+    .nav-ghost{color:var(--muted);background:transparent;}
+    .nav-ghost:hover{color:var(--text);background:var(--card);}
+    .nav-primary{
+      background:linear-gradient(135deg,var(--blue),var(--violet));
+      color:#fff;box-shadow:0 4px 16px rgba(99,102,241,0.35);
+    }
+    .nav-primary:hover{opacity:.9;transform:translateY(-1px);}
+
+    /* ── HERO ── */
+    .hero{
+      min-height:100vh;display:flex;flex-direction:column;
+      align-items:center;justify-content:center;
+      text-align:center;padding:120px 24px 80px;
+      position:relative;overflow:hidden;
+    }
+    .hero-bg{
+      position:absolute;inset:0;pointer-events:none;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 0%, rgba(99,102,241,0.15) 0%, transparent 60%),
+        radial-gradient(ellipse 50% 40% at 80% 60%, rgba(59,130,246,0.1) 0%, transparent 55%),
+        radial-gradient(ellipse 40% 30% at 20% 70%, rgba(139,92,246,0.1) 0%, transparent 55%);
+    }
+    /* Floating orbs */
+    .orb{position:absolute;border-radius:50%;filter:blur(60px);pointer-events:none;animation:float 8s ease-in-out infinite alternate;}
+    .orb1{width:400px;height:400px;background:rgba(99,102,241,0.12);top:-100px;left:-80px;animation-delay:0s;}
+    .orb2{width:300px;height:300px;background:rgba(59,130,246,0.1);bottom:0;right:-60px;animation-delay:3s;}
+    .orb3{width:250px;height:250px;background:rgba(139,92,246,0.1);top:40%;left:60%;animation-delay:1.5s;}
+    @keyframes float{from{transform:translate(0,0) scale(1);}to{transform:translate(30px,20px) scale(1.08);}}
+
+    .badge-pill{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:7px 18px;border-radius:100px;
+      background:rgba(99,102,241,0.12);border:1px solid rgba(99,102,241,0.3);
+      color:#a5b4fc;font-size:0.8rem;font-weight:600;letter-spacing:0.04em;
+      margin-bottom:28px;animation:fadeUp .6s ease both;
+    }
+    .badge-dot{width:7px;height:7px;border-radius:50%;background:#6366f1;box-shadow:0 0 8px #6366f1;animation:pulse 2s infinite;}
+    @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.4;}}
+
+    .hero h1{
+      font-size:clamp(2.6rem,6vw,5rem);font-weight:900;
+      letter-spacing:-0.04em;line-height:1.08;
+      margin-bottom:24px;
+      animation:fadeUp .7s .1s ease both;
+    }
+    .grad{background:linear-gradient(135deg,#60a5fa,#818cf8,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+    .hero-sub{
+      font-size:1.15rem;color:var(--muted);max-width:580px;line-height:1.7;
+      margin-bottom:44px;animation:fadeUp .7s .2s ease both;
+    }
+    .hero-cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;animation:fadeUp .7s .3s ease both;}
+    .btn-lg{
+      padding:15px 32px;border-radius:14px;font-size:1rem;font-weight:700;
+      text-decoration:none;transition:all .22s;border:none;cursor:pointer;font-family:'Inter',sans-serif;
+    }
+    .btn-primary{
+      background:linear-gradient(135deg,#3b82f6,#6366f1);color:#fff;
+      box-shadow:0 8px 32px rgba(99,102,241,0.4);
+    }
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(99,102,241,0.55);}
+    .btn-outline{
+      background:rgba(255,255,255,0.05);border:1px solid var(--border);color:var(--text);
+    }
+    .btn-outline:hover{background:rgba(255,255,255,0.09);transform:translateY(-1px);}
+
+    /* hero stats */
+    .hero-stats{
+      display:flex;gap:40px;flex-wrap:wrap;justify-content:center;
+      margin-top:64px;padding-top:48px;border-top:1px solid var(--border);
+      animation:fadeUp .7s .45s ease both;
+    }
+    .stat{text-align:center;}
+    .stat-num{font-size:2rem;font-weight:800;letter-spacing:-0.03em;background:linear-gradient(135deg,#60a5fa,#818cf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+    .stat-label{font-size:0.8rem;color:var(--muted);margin-top:4px;font-weight:500;}
+
+    @keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+
+    /* ── SECTION ── */
+    section{padding:96px 24px;max-width:1120px;margin:auto;}
+    .section-tag{
+      display:inline-block;padding:5px 16px;border-radius:100px;
+      background:rgba(99,102,241,0.12);border:1px solid rgba(99,102,241,0.25);
+      color:#a5b4fc;font-size:0.76rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;
+      margin-bottom:16px;
+    }
+    .section-title{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin-bottom:14px;}
+    .section-sub{font-size:1rem;color:var(--muted);max-width:520px;line-height:1.7;}
+
+    /* ── FEATURES ── */
+    .features-grid{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px;
+    }
+    .feat-card{
+      background:var(--card);border:1px solid var(--border);border-radius:20px;
+      padding:28px 24px;transition:all .25s;position:relative;overflow:hidden;
+    }
+    .feat-card::before{
+      content:'';position:absolute;inset:0;border-radius:20px;opacity:0;transition:opacity .25s;
+      background:radial-gradient(circle at 30% 30%, rgba(99,102,241,0.08), transparent 60%);
+    }
+    .feat-card:hover{border-color:rgba(99,102,241,0.35);transform:translateY(-4px);box-shadow:0 16px 48px rgba(0,0,0,0.3);}
+    .feat-card:hover::before{opacity:1;}
+    .feat-icon{
+      width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+      font-size:24px;margin-bottom:18px;
+    }
+    .feat-title{font-size:1.05rem;font-weight:700;margin-bottom:8px;letter-spacing:-0.01em;}
+    .feat-desc{font-size:0.88rem;color:var(--muted);line-height:1.65;}
+
+    /* ── HOW IT WORKS ── */
+    .how-wrap{background:rgba(255,255,255,0.02);border:1px solid var(--border);border-radius:28px;padding:56px 48px;margin-top:56px;}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;}
+    .steps::before{
+      content:'';position:absolute;top:28px;left:12%;right:12%;height:2px;
+      background:linear-gradient(90deg,var(--blue),var(--violet));opacity:0.3;
+    }
+    .step{text-align:center;padding:0 12px;}
+    .step-num{
+      width:56px;height:56px;border-radius:50%;
+      background:linear-gradient(135deg,var(--blue),var(--violet));
+      display:flex;align-items:center;justify-content:center;
+      font-size:1.15rem;font-weight:800;margin:0 auto 18px;
+      box-shadow:0 6px 20px rgba(99,102,241,0.35);position:relative;z-index:1;
+    }
+    .step-title{font-size:0.95rem;font-weight:700;margin-bottom:8px;}
+    .step-desc{font-size:0.82rem;color:var(--muted);line-height:1.6;}
+
+    /* ── CTA BAND ── */
+    .cta-band{
+      margin:0 24px 96px;border-radius:28px;
+      background:linear-gradient(135deg,rgba(59,130,246,0.15),rgba(99,102,241,0.18),rgba(139,92,246,0.15));
+      border:1px solid rgba(99,102,241,0.25);
+      padding:72px 48px;text-align:center;position:relative;overflow:hidden;
+    }
+    .cta-band::before{
+      content:'';position:absolute;inset:0;
+      background:radial-gradient(ellipse 70% 80% at 50% 50%,rgba(99,102,241,0.08),transparent 70%);
+    }
+    .cta-band h2{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:800;letter-spacing:-0.03em;margin-bottom:14px;position:relative;}
+    .cta-band p{color:var(--muted);font-size:1rem;margin-bottom:36px;position:relative;}
+    .cta-band .btn-lg{position:relative;}
+
+    /* ── FOOTER ── */
+    footer{
+      border-top:1px solid var(--border);padding:32px 48px;
+      display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
+      color:var(--muted);font-size:0.82rem;
+    }
+
+    @media(max-width:900px){
+      nav{padding:14px 20px;}
+      .features-grid{grid-template-columns:1fr;}
+      .steps{grid-template-columns:1fr 1fr;gap:32px;}
+      .steps::before{display:none;}
+      .how-wrap{padding:36px 24px;}
+      .cta-band{margin:0 16px 64px;padding:48px 24px;}
+      .hero-stats{gap:24px;}
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">
+    <div class="logo-icon">🛡️</div>
+    FraudGuard AI
+  </div>
+  <div class="nav-links">
+    <a href="/about" class="nav-btn nav-ghost">About</a>
+    <a href="/contact" class="nav-btn nav-ghost">Contact</a>
+    <a href="/login" class="nav-btn nav-ghost">Login</a>
+    <a href="/admin" class="nav-btn nav-ghost">Admin</a>
+    <a href="/analyze" class="nav-btn nav-primary">Analyse a Claim →</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+
+  <div class="badge-pill">
+    <span class="badge-dot"></span>
+    AI-Powered • Real-Time Decisions
+  </div>
+
+  <h1>Detect Insurance Fraud<br><span class="grad">Before It Costs You</span></h1>
+  <p class="hero-sub">Combine claim data and vehicle damage photos to get an instant, AI-driven fraud probability score, risk level, and clear decision — in seconds.</p>
+
+  <div class="hero-cta">
+    <a href="/analyze" class="btn-lg btn-primary">🔍 Analyse a Claim</a>
+    <a href="/admin" class="btn-lg btn-outline">📊 View Dashboard</a>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">97%</div><div class="stat-label">Model Accuracy</div></div>
+    <div class="stat"><div class="stat-num">&lt;1s</div><div class="stat-label">Decision Speed</div></div>
+    <div class="stat"><div class="stat-num">2× AI</div><div class="stat-label">Tabular + Image Models</div></div>
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Audit Trail</div></div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section>
+  <div style="text-align:center;">
+    <span class="section-tag">Features</span>
+    <h2 class="section-title">Everything you need to<br><span class="grad">fight fraud intelligently</span></h2>
+    <p class="section-sub" style="margin:0 auto;">A complete fraud detection toolkit — from single claim analysis to bulk batch processing.</p>
+  </div>
+
+  <div class="features-grid">
+    <div class="feat-card">
+      <div class="feat-icon" style="background:rgba(59,130,246,0.15);">🧠</div>
+      <div class="feat-title">Dual AI Models</div>
+      <div class="feat-desc">Combines a tabular ML classifier with a computer-vision image model for comprehensive fraud signals from both claim data and damage photos.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon" style="background:rgba(99,102,241,0.15);">⚡</div>
+      <div class="feat-title">Instant Risk Scoring</div>
+      <div class="feat-desc">Every claim gets a 0–100 risk score and one of three clear levels — LOW, MEDIUM, or HIGH — with auto-approve or auto-reject recommendations.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon" style="background:rgba(139,92,246,0.15);">🖼️</div>
+      <div class="feat-title">Image Damage Analysis</div>
+      <div class="feat-desc">Upload a vehicle damage photo and our vision model analyses brightness, edge density, saturation and colour variance to detect staged or fake damage.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon" style="background:rgba(16,185,129,0.15);">📄</div>
+      <div class="feat-title">Police Report Attachments</div>
+      <div class="feat-desc">Attach official police report PDFs alongside claim submissions. Files are stored securely and referenced in the generated decision report.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon" style="background:rgba(245,158,11,0.15);">📦</div>
+      <div class="feat-title">Bulk CSV Processing</div>
+      <div class="feat-desc">Upload a spreadsheet of hundreds of claims at once. Predictions are processed in batch and returned as a downloadable results CSV file.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon" style="background:rgba(239,68,68,0.15);">🗂️</div>
+      <div class="feat-title">Full Audit Dashboard</div>
+      <div class="feat-desc">Every decision is logged with timestamp, risk score, reasons, and a downloadable PDF report. Filter by decision type or sort by risk level.</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section style="padding-top:0;">
+  <div style="text-align:center;">
+    <span class="section-tag">How It Works</span>
+    <h2 class="section-title">From claim to decision<br><span class="grad">in four steps</span></h2>
+  </div>
+  <div class="how-wrap">
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-title">Enter Claim Details</div>
+        <div class="step-desc">Fill in the claim ID, amount, vehicle age, policy duration, incident severity, and state.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-title">Upload Evidence</div>
+        <div class="step-desc">Optionally attach a vehicle damage photo and the official police report PDF.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-title">AI Analyses</div>
+        <div class="step-desc">Both ML models run simultaneously — tabular classifier + image vision model — and scores are combined.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-title">Get Decision</div>
+        <div class="step-desc">Receive APPROVE / REJECT, fraud probability, risk level, flagged reasons, and a downloadable PDF report.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <h2>Ready to catch fraud faster?</h2>
+  <p>Start analysing claims right now — no sign-up required.</p>
+  <a href="/analyze" class="btn-lg btn-primary">🔍 Analyse Your First Claim</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="logo" style="font-size:1rem;">
+    <div class="logo-icon" style="width:28px;height:28px;font-size:14px;">🛡️</div>
+    FraudGuard AI
+  </div>
+  <span>Insurance Fraud Detection System</span>
+  <div style="display:flex;gap:16px;">
+    <a href="/analyze" style="color:var(--muted);text-decoration:none;">Analyse Claim</a>
+    <a href="/admin" style="color:var(--muted);text-decoration:none;">Admin Dashboard</a>
+  </div>
+</footer>
+
+</body>
+</html>

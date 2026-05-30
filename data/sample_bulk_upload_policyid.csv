@@ -1,0 +1,5 @@
+policy_id,claim_amount,vehicle_age,policy_duration_months,police_report_available,incident_severity,policy_state
+POL1001,15000,3,24,Yes,Minor Damage,TX
+POL1002,95000,18,4,No,Total Loss,TX
+POL1003,32000,6,36,Yes,Major Damage,NY
+POL1004,82000,16,6,No,Major Damage,FL

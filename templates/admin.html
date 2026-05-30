@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <style>
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 0.78em;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .badge-low    { background: #22c55e; }
+    .badge-medium { background: #f59e0b; }
+    .badge-high   { background: #ef4444; }
+    .badge-approve{ background: #22c55e; }
+    .badge-reject { background: #ef4444; }
+    .badge-manual { background: #f59e0b; }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88em;
+      min-width: 960px;
+    }
+
+    th {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 10px 12px;
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 9px 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      vertical-align: top;
+    }
+
+    tr:hover td { background: rgba(255, 255, 255, 0.04); }
+
+    .reasons-cell {
+      max-width: 260px;
+      font-size: 0.82em;
+      opacity: 0.85;
+    }
+
+    a.dl {
+      color: #93c5fd;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .empty-msg {
+      text-align: center;
+      opacity: 0.5;
+      padding: 40px 0;
+    }
+
+    /* ── Delete button ── */
+    .del-btn {
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      color: #fca5a5;
+      border-radius: 8px;
+      padding: 5px 11px;
+      font-size: 0.78em;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.18s, color 0.18s, transform 0.12s;
+      white-space: nowrap;
+    }
+    .del-btn:hover {
+      background: rgba(239, 68, 68, 0.28);
+      color: #fff;
+      transform: scale(1.04);
+    }
+
+    /* ── Confirm modal ── */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.65);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+    .modal-overlay.show {
+      opacity: 1;
+      pointer-events: all;
+    }
+    .modal-box {
+      background: #16163a;
+      border: 1px solid rgba(255,255,255,0.13);
+      border-radius: 20px;
+      padding: 36px 32px 28px;
+      max-width: 380px;
+      width: 90%;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.6);
+      transform: translateY(24px);
+      transition: transform 0.25s cubic-bezier(0.16,1,0.3,1);
+      text-align: center;
+    }
+    .modal-overlay.show .modal-box { transform: translateY(0); }
+    .modal-icon { font-size: 2.6rem; margin-bottom: 12px; }
+    .modal-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .modal-sub {
+      font-size: 0.84rem;
+      color: rgba(255,255,255,0.45);
+      margin-bottom: 28px;
+      line-height: 1.5;
+    }
+    .modal-sub strong { color: #fca5a5; }
+    .modal-actions { display: flex; gap: 10px; justify-content: center; }
+    .modal-cancel {
+      flex: 1;
+      padding: 11px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: rgba(255,255,255,0.7);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.18s;
+    }
+    .modal-cancel:hover { background: rgba(255,255,255,0.12); }
+    .modal-confirm {
+      flex: 1;
+      padding: 11px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #ef4444, #b91c1c);
+      border: none;
+      color: #fff;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: opacity 0.18s, transform 0.12s;
+      box-shadow: 0 6px 18px rgba(239,68,68,0.35);
+    }
+    .modal-confirm:hover { opacity: 0.9; transform: translateY(-1px); }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="topbar">
+      <div>
+        <h1>Admin Dashboard</h1>
+        <p class="sub">All predictions — manual form &amp; bulk upload • Filter &amp; sort below</p>
+      </div>
+      <a class="admin-link" href="/" target="_blank">← Back to Form</a>
+    </div>
+
+    <div class="filters">
+      <div class="field">
+        <label>Filter by Decision</label>
+        <select id="decision">
+          <option value="all">All</option>
+          <option value="approve">Approved</option>
+          <option value="reject">Rejected</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Sort</label>
+        <select id="sort">
+          <option value="time_desc">Latest First</option>
+          <option value="risk_desc">Highest Risk First</option>
+        </select>
+      </div>
+      <button id="apply">Apply</button>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Policy / Claim ID</th>
+            <th>Licence ID</th>
+            <th>Decision</th>
+            <th>Recommendation</th>
+            <th>Risk Score</th>
+            <th>Risk Level</th>
+            <th>Fraud %</th>
+            <th>Claim Amount</th>
+            <th>Reasons</th>
+            <th>PDF</th>
+            <th>Remove</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% if records %}
+          {% for r in records %}
+          <tr id="row-{{ r.claim_id if r.claim_id else r.policy_id }}">
+            <td style="white-space:nowrap;">{{ r.timestamp }}</td>
+            <td>{{ r.policy_id if r.policy_id else r.claim_id }}</td>
+            <td>{{ r.licence_id if r.licence_id else "—" }}</td>
+            <td>
+              <span class="badge {{ 'badge-approve' if r.decision=='APPROVE' else 'badge-reject' }}">
+                {{ r.decision }}
+              </span>
+            </td>
+            <td>
+              {% if r.risk_level == 'MEDIUM' %}
+              <span class="badge badge-manual">⚑ Manual Verification Required</span>
+              {% elif r.decision == 'APPROVE' %}
+              <span class="badge badge-approve">✓ Auto Approved</span>
+              {% else %}
+              <span class="badge badge-reject">✗ Auto Rejected</span>
+              {% endif %}
+            </td>
+            <td>{{ r.risk_score }}</td>
+            <td>
+              <span class="badge
+                  {% if r.risk_level == 'LOW' %}badge-low
+                  {% elif r.risk_level == 'MEDIUM' %}badge-medium
+                  {% else %}badge-high{% endif %}">
+                {{ r.risk_level }}
+              </span>
+            </td>
+            <td>{{ r.fraud_probability_percent }}%</td>
+            <td>{{ r.claim_amount }}</td>
+            <td class="reasons-cell">{{ r.reasons }}</td>
+            <td><a class="dl" href="/report/{{ r.policy_id if r.policy_id else r.claim_id }}">⬇ PDF</a></td>
+            <td>
+              <button class="del-btn"
+                data-id="{{ r.claim_id if r.claim_id else r.policy_id }}"
+                data-label="{{ r.policy_id if r.policy_id else r.claim_id }}"
+                onclick="confirmDelete(this)">🗑 Remove</button>
+            </td>
+          </tr>
+          {% endfor %}
+          {% else %}
+          <tr>
+            <td colspan="12" class="empty-msg">No records found. Submit a prediction or upload a CSV first.</td>
+          </tr>
+          {% endif %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── Confirm Delete Modal ── -->
+  <div class="modal-overlay" id="del-modal">
+    <div class="modal-box">
+      <div class="modal-icon">🗑️</div>
+      <div class="modal-title">Delete Record?</div>
+      <p class="modal-sub">You are about to permanently remove record<br><strong id="del-label"></strong>.<br>This action cannot be undone.</p>
+      <div class="modal-actions">
+        <button class="modal-cancel" onclick="closeModal()">Cancel</button>
+        <button class="modal-confirm" id="del-confirm-btn" onclick="submitDelete()">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden form used to POST the delete request -->
+  <form id="del-form" method="POST" style="display:none;">
+    <input type="hidden" name="decision" id="del-decision-val" />
+    <input type="hidden" name="sort"     id="del-sort-val" />
+  </form>
+
+  <script>
+    const decision = "{{ decision }}";
+    const sort = "{{ sort }}";
+    document.getElementById("decision").value = decision === "" ? "all" : decision;
+    document.getElementById("sort").value = sort === "" ? "time_desc" : sort;
+
+    document.getElementById("apply").addEventListener("click", () => {
+      const d = document.getElementById("decision").value;
+      const s = document.getElementById("sort").value;
+      window.location.href = `/admin?decision=${d}&sort=${s}`;
+    });
+
+    // ── Delete modal logic ──────────────────────────────────────────
+    let pendingDeleteId = null;
+
+    function confirmDelete(btn) {
+      pendingDeleteId = btn.dataset.id;
+      document.getElementById("del-label").textContent = btn.dataset.label || pendingDeleteId;
+      document.getElementById("del-modal").classList.add("show");
+    }
+
+    function closeModal() {
+      document.getElementById("del-modal").classList.remove("show");
+      pendingDeleteId = null;
+    }
+
+    function submitDelete() {
+      if (!pendingDeleteId) return;
+      const form = document.getElementById("del-form");
+      form.action = `/admin/delete/${encodeURIComponent(pendingDeleteId)}`;
+      document.getElementById("del-decision-val").value =
+        document.getElementById("decision").value || "all";
+      document.getElementById("del-sort-val").value =
+        document.getElementById("sort").value || "time_desc";
+      form.submit();
+    }
+
+    // Close modal on overlay click
+    document.getElementById("del-modal").addEventListener("click", function(e) {
+      if (e.target === this) closeModal();
+    });
+
+    // Close modal on Escape
+    document.addEventListener("keydown", function(e) {
+      if (e.key === "Escape") closeModal();
+    });
+  </script>
+</body>
+
+</html>

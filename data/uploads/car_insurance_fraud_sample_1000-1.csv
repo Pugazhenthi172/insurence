@@ -1,0 +1,1001 @@
+policy_id,policy_state,policy_deductible,policy_annual_premium,insured_age,insured_sex,insured_education_level,insured_occupation,insured_hobbies,incident_date,incident_type,collision_type,incident_severity,authorities_contacted,incident_state,incident_city,incident_hour_of_the_day,number_of_vehicles_involved,bodily_injuries,witnesses,police_report_available,claim_amount,total_claim_amount,fraud_reported
+POL125146,OH,1000.0,862.08,20.0,MALE,High School,Technician,movies,2024-06-04,Vehicle Theft,Side,Major Damage,Police,FL,West Samuel,15.0,3.0,3.0,4.0,No,21286.9,22470.2,N
+POL112831,OH,600.0,1360.74,65.0,OTHER,College,Sales,reading,2023-11-29,Single Vehicle Collision,Rear,Total Loss,,GA,Randallbury,10.0,4.0,3.0,5.0,No,972.67,1249.08,N
+POL101043,NY,600.0,1137.11,31.0,OTHER,High School,Technician,yachting,2024-11-17,Vehicle Theft,Front,Major Damage,Fire,GA,Lake Austin,6.0,4.0,2.0,0.0,Yes,11655.48,20902.2,N
+POL107801,FL,400.0,657.25,48.0,OTHER,High School,Lawyer,camping,2025-01-16,Multi-vehicle Collision,Side,Total Loss,Fire,TX,Lisachester,6.0,1.0,2.0,4.0,No,5326.07,8352.69,N
+POL124367,TX,300.0,670.9,28.0,MALE,High School,Technician,chess,2023-11-21,Single Vehicle Collision,Unknown,Total Loss,Ambulance,NC,Richardstad,7.0,3.0,3.0,1.0,No,19541.58,18727.1,N
+POL122942,NY,1000.0,1160.32,23.0,OTHER,Masters,Doctor,hiking,2024-06-12,Vehicle Theft,Front,Minor Damage,Police,CA,Cummingsland,5.0,2.0,2.0,0.0,No,4452.35,7046.41,N
+POL111848,TX,1000.0,1340.0,48.0,MALE,PhD,Clerk,movies,2024-10-26,Parked Car,Rear,Minor Damage,Police,IL,North Angela,23.0,4.0,4.0,4.0,Yes,11253.87,15487.03,N
+POL124910,MI,200.0,907.84,54.0,MALE,Masters,Manager,chess,2024-05-19,Vehicle Theft,Side,Major Damage,,IL,West Mary,15.0,3.0,0.0,1.0,Yes,18858.24,20867.6,N
+POL101330,OH,500.0,674.9,18.0,MALE,PhD,Engineer,paintball,2024-12-06,Parked Car,Rear,Major Damage,,NC,Carlamouth,7.0,4.0,2.0,3.0,Yes,14911.35,13678.29,Y
+POL115208,MI,400.0,725.81,30.0,OTHER,Masters,Lawyer,paintball,2025-03-09,Single Vehicle Collision,Front,Major Damage,Police,OH,Jacquelinehaven,0.0,4.0,4.0,1.0,No,12904.67,19958.5,N
+POL100821,NY,800.0,996.23,27.0,OTHER,PhD,Doctor,chess,2025-02-16,Vehicle Theft,Rear,Total Loss,Ambulance,GA,Payneside,9.0,1.0,4.0,4.0,No,13271.44,13991.97,N
+POL121750,OH,300.0,1465.65,50.0,MALE,High School,Lawyer,camping,2024-04-11,Parked Car,Unknown,Minor Damage,Ambulance,FL,Port Ruben,15.0,1.0,4.0,4.0,Yes,842.79,936.5,N
+POL112915,TX,600.0,744.37,47.0,MALE,College,Engineer,hiking,2024-08-02,Single Vehicle Collision,Unknown,Minor Damage,,NY,Alexisshire,17.0,2.0,2.0,3.0,No,4276.97,6749.32,N
+POL121085,FL,800.0,1389.51,42.0,MALE,College,Doctor,yachting,2024-07-19,Vehicle Theft,Side,Minor Damage,,GA,New Ebonyville,2.0,3.0,0.0,0.0,No,8651.14,14966.57,N
+POL128826,OH,400.0,1137.97,68.0,OTHER,Masters,Teacher,hiking,2025-07-30,Vehicle Theft,Rear,Total Loss,,PA,West Amanda,14.0,2.0,4.0,4.0,Yes,23357.95,24807.93,Y
+POL112826,NC,600.0,746.52,75.0,MALE,Masters,Lawyer,hiking,2023-11-16,Single Vehicle Collision,Rear,Major Damage,,CA,North Marissa,1.0,2.0,2.0,4.0,No,7810.65,7532.87,N
+POL102388,MI,300.0,1168.06,72.0,FEMALE,High School,Engineer,hiking,2025-03-01,Multi-vehicle Collision,Unknown,Total Loss,Police,IL,West Heatherville,13.0,4.0,4.0,5.0,Yes,18159.14,18646.59,N
+POL120965,MI,200.0,869.5,67.0,MALE,Masters,Technician,yachting,2024-09-12,Parked Car,Unknown,Major Damage,Police,PA,Lake Ryantown,23.0,2.0,0.0,1.0,Yes,13442.21,12852.64,N
+POL118849,NC,300.0,1092.42,40.0,FEMALE,Masters,Manager,paintball,2024-12-07,Multi-vehicle Collision,Rear,Minor Damage,Ambulance,CA,Pattonmouth,23.0,3.0,1.0,1.0,Yes,18039.09,15500.33,N
+POL111791,GA,200.0,947.65,32.0,OTHER,Masters,Clerk,hiking,2024-11-19,Vehicle Theft,Unknown,Total Loss,Police,PA,South Heather,13.0,1.0,3.0,0.0,No,1135.36,1187.19,N
+POL116703,NC,300.0,965.37,36.0,MALE,PhD,Teacher,movies,2025-03-31,Parked Car,Rear,Major Damage,,OH,Seanhaven,12.0,2.0,4.0,1.0,No,2525.9,4329.9,Y
+POL123598,PA,400.0,1128.64,35.0,MALE,PhD,Doctor,paintball,2025-01-14,Vehicle Theft,Front,Total Loss,Police,PA,Lake Christophertown,8.0,2.0,0.0,0.0,Yes,4383.16,8265.61,N
+POL101318,MI,200.0,1241.7,61.0,FEMALE,PhD,Teacher,reading,2024-04-30,Parked Car,Unknown,Major Damage,Police,NC,West Ashleystad,23.0,3.0,1.0,0.0,No,6392.34,12182.76,N
+POL128868,OH,300.0,607.04,56.0,FEMALE,High School,Doctor,paintball,2024-06-14,Multi-vehicle Collision,Side,Total Loss,,MI,Port Stephanie,5.0,3.0,3.0,3.0,Yes,9264.76,7753.56,N
+POL122064,NC,700.0,1416.97,40.0,MALE,College,Clerk,paintball,2024-01-05,Single Vehicle Collision,Unknown,Minor Damage,,NC,Tiffanychester,15.0,2.0,1.0,5.0,No,17509.19,24692.72,N
+POL126324,MI,300.0,617.28,71.0,MALE,High School,Sales,chess,2024-11-01,Multi-vehicle Collision,Unknown,Major Damage,Police,NC,North Daniel,23.0,4.0,0.0,4.0,No,25742.03,22333.64,N
+POL111433,GA,300.0,1128.39,48.0,MALE,Masters,Engineer,chess,2023-11-19,Multi-vehicle Collision,Side,Major Damage,Police,CA,Port Troy,22.0,3.0,4.0,1.0,Yes,17179.22,20585.73,N
+POL103106,CA,300.0,1020.88,23.0,FEMALE,PhD,Sales,camping,2024-12-28,Multi-vehicle Collision,Rear,Major Damage,Ambulance,TX,Lake Lindaberg,5.0,1.0,4.0,4.0,No,1159.78,2142.53,N
+POL108513,IL,500.0,1035.26,49.0,FEMALE,PhD,Lawyer,paintball,2025-01-14,Parked Car,Front,Minor Damage,Fire,GA,Frenchmouth,16.0,3.0,3.0,4.0,Yes,7081.9,8276.75,N
+POL100266,GA,400.0,1460.99,34.0,MALE,College,Technician,chess,2025-04-08,Multi-vehicle Collision,Unknown,Minor Damage,Ambulance,NC,Victoriachester,2.0,3.0,1.0,0.0,No,9123.13,9928.85,N
+POL112104,FL,400.0,762.3,25.0,MALE,High School,Clerk,hiking,2024-11-25,Multi-vehicle Collision,Side,Total Loss,Ambulance,GA,East Patrickfurt,2.0,2.0,2.0,2.0,No,9103.18,17772.76,N
+POL100423,GA,200.0,1286.13,66.0,MALE,Masters,Engineer,paintball,2025-07-20,Single Vehicle Collision,Rear,Minor Damage,Ambulance,GA,Port Timothy,10.0,1.0,4.0,4.0,Yes,22664.84,22522.69,N
+POL102622,GA,300.0,765.55,50.0,OTHER,High School,Clerk,movies,2025-01-14,Vehicle Theft,Unknown,Major Damage,Ambulance,GA,West Angela,5.0,1.0,0.0,0.0,No,13266.47,16078.91,N
+POL108225,GA,800.0,1042.19,50.0,FEMALE,PhD,Manager,camping,2025-08-12,Single Vehicle Collision,Side,Minor Damage,Police,FL,Port Angel,8.0,3.0,4.0,4.0,Yes,18156.63,16772.65,N
+POL116995,NC,499.8653877593635,1421.8179303908953,20.737345849111545,FEMALE,College,Engineer,camping,2023-12-20,Vehicle Theft,Side,Major Damage,Ambulance,IL,South Debra,10.991918678776663,1.9900831414090288,1.0131046651892766,4.993783926294466,Yes,19145.198889428557,16366.24466546804,N
+POL112315,OH,500.0,1293.37,64.0,FEMALE,College,Manager,camping,2023-11-26,Multi-vehicle Collision,Unknown,Major Damage,Ambulance,CA,Brendaland,6.0,4.0,4.0,5.0,No,1855.09,2583.65,Y
+POL122889,TX,400.0,1459.6,25.0,FEMALE,PhD,Teacher,paintball,2023-12-29,Vehicle Theft,Front,Major Damage,Fire,MI,Huberville,19.0,2.0,3.0,3.0,No,10153.65,11841.35,N
+POL123077,GA,200.0,1434.41,42.0,OTHER,High School,Teacher,yachting,2023-11-11,Multi-vehicle Collision,Side,Total Loss,,CA,Johnchester,5.0,4.0,4.0,5.0,Yes,19706.95,22018.46,N
+POL105215,NC,800.0,1275.56,59.0,MALE,PhD,Sales,reading,2024-11-19,Parked Car,Rear,Total Loss,Ambulance,PA,North Joshua,10.0,4.0,1.0,2.0,Yes,2175.19,2181.76,Y
+POL122336,FL,500.0,1405.29,53.0,MALE,College,Manager,movies,2024-05-19,Parked Car,Side,Minor Damage,Fire,GA,Smithborough,13.0,1.0,3.0,3.0,Yes,6758.03,9451.19,N
+POL101227,NC,200.0,1382.4,75.0,MALE,Masters,Sales,movies,2024-05-02,Multi-vehicle Collision,Rear,Major Damage,Police,IL,Shannontown,5.0,4.0,0.0,2.0,Yes,22177.36,20777.78,N
+POL113317,MI,700.0,1246.15,71.0,FEMALE,High School,Engineer,yachting,2024-12-29,Multi-vehicle Collision,Front,Major Damage,,MI,Port Emily,21.0,4.0,2.0,2.0,Yes,13181.54,13244.57,N
+POL128157,NY,300.0,1340.01,27.0,FEMALE,PhD,Engineer,reading,2025-03-01,Vehicle Theft,Side,Minor Damage,Police,NY,Chelseachester,12.0,3.0,4.0,2.0,Yes,19202.49,23175.21,N
+POL100491,NY,600.0,1459.97,70.0,FEMALE,High School,Engineer,reading,2023-12-02,Single Vehicle Collision,Front,Major Damage,Police,PA,Davismouth,6.0,4.0,4.0,1.0,Yes,12056.12,20235.27,N
+POL129160,FL,700.0,1200.69,38.0,FEMALE,Masters,Lawyer,reading,2024-04-03,Single Vehicle Collision,Front,Minor Damage,Police,NY,West Kaylashire,9.0,2.0,1.0,5.0,Yes,10251.58,15040.44,N
+POL127900,FL,500.0,1002.65,44.0,OTHER,Masters,Lawyer,yachting,2024-04-01,Multi-vehicle Collision,Rear,Major Damage,Fire,FL,South Michaelshire,15.0,3.0,0.0,5.0,No,18345.13,15898.46,Y
+POL119511,GA,800.0,1198.02,26.0,MALE,PhD,Engineer,paintball,2024-04-18,Parked Car,Side,Major Damage,Fire,NY,Jillianmouth,21.0,4.0,4.0,3.0,No,19987.9,20848.67,N
+POL127772,IL,1000.0,1016.83,27.0,FEMALE,High School,Teacher,yachting,2025-04-14,Multi-vehicle Collision,Side,Major Damage,Fire,IL,East Alexis,20.0,1.0,2.0,5.0,Yes,3258.25,3189.17,N
+POL103929,OH,500.0,922.79,26.0,OTHER,College,Teacher,paintball,2024-10-30,Parked Car,Front,Major Damage,Fire,TX,Wilsonbury,12.0,1.0,1.0,1.0,Yes,7301.7,13116.33,N
+POL101406,NC,300.0,1209.33,35.0,FEMALE,College,Teacher,yachting,2024-10-04,Single Vehicle Collision,Unknown,Minor Damage,Police,NC,West Deborahborough,20.0,4.0,2.0,5.0,No,8970.23,12288.1,N
+POL118294,IL,400.0,1367.69,54.0,MALE,College,Lawyer,yachting,2024-07-04,Vehicle Theft,Unknown,Major Damage,Fire,MI,Grayfort,7.0,2.0,0.0,0.0,No,1494.89,1788.72,N
+POL123955,FL,300.0,669.83,61.0,MALE,PhD,Sales,yachting,2025-01-14,Parked Car,Rear,Minor Damage,Fire,GA,Pittsborough,1.0,4.0,4.0,0.0,Yes,14172.13,17897.07,N
+POL113424,FL,200.0,737.13,62.0,FEMALE,High School,Engineer,paintball,2025-01-04,Multi-vehicle Collision,Side,Total Loss,,FL,East Robert,16.0,2.0,0.0,3.0,No,2782.63,2658.82,N
+POL104819,CA,700.0,1189.18,27.0,FEMALE,College,Manager,camping,2023-11-23,Vehicle Theft,Rear,Major Damage,Police,GA,New Danielfort,18.0,4.0,4.0,1.0,Yes,3576.37,3136.69,N
+POL101331,MI,800.0,1247.85,27.0,FEMALE,Masters,Technician,hiking,2023-11-11,Vehicle Theft,Front,Major Damage,Police,PA,East Dean,4.0,1.0,1.0,2.0,Yes,23874.25,24149.3,N
+POL129014,NC,1000.0,1291.17,61.0,OTHER,Masters,Doctor,chess,2024-02-28,Multi-vehicle Collision,Front,Total Loss,,PA,Thomasview,19.0,4.0,0.0,1.0,No,19060.09,16614.17,Y
+POL105727,FL,600.0,983.71,20.0,OTHER,High School,Engineer,yachting,2024-08-30,Vehicle Theft,Rear,Total Loss,,OH,Jasonbury,3.0,2.0,2.0,0.0,Yes,10200.6,13052.45,N
+POL115723,GA,600.0,793.22,51.0,FEMALE,High School,Clerk,camping,2025-07-23,Vehicle Theft,Unknown,Total Loss,,TX,Port James,11.0,4.0,2.0,5.0,No,9390.92,11565.81,N
+POL101912,IL,400.0,1148.7,45.0,FEMALE,Masters,Doctor,movies,2025-10-27,Multi-vehicle Collision,Side,Major Damage,,IL,East Lorraine,9.0,4.0,2.0,3.0,No,1476.9,1888.74,Y
+POL105139,IL,800.0,730.8,57.0,FEMALE,PhD,Technician,camping,2023-11-14,Parked Car,Unknown,Minor Damage,,IL,Cohenshire,0.0,3.0,4.0,5.0,No,14408.17,12012.22,Y
+POL129159,TX,1000.0,1104.43,31.0,MALE,Masters,Clerk,reading,2024-02-15,Parked Car,Front,Total Loss,,NY,North Paul,23.0,4.0,1.0,4.0,No,13416.85,12268.86,Y
+POL129038,OH,700.0,1160.11,51.0,FEMALE,College,Technician,camping,2025-05-11,Single Vehicle Collision,Side,Minor Damage,Police,CA,East Josephbury,5.0,2.0,1.0,1.0,Yes,22982.14,20059.61,N
+POL129933,TX,200.0,983.19,54.0,FEMALE,High School,Technician,yachting,2025-02-04,Single Vehicle Collision,Side,Minor Damage,,GA,East Kimberly,8.0,3.0,0.0,2.0,Yes,19792.86,17958.41,N
+POL111677,CA,1000.0,934.72,66.0,OTHER,PhD,Engineer,yachting,2024-02-22,Vehicle Theft,Rear,Total Loss,Police,PA,Stephanieside,2.0,2.0,3.0,2.0,No,2965.98,3739.21,N
+POL119351,CA,600.0,735.28,30.0,FEMALE,High School,Sales,yachting,2025-10-29,Single Vehicle Collision,Front,Minor Damage,Ambulance,NY,Larrybury,20.0,4.0,2.0,0.0,Yes,12112.12,11051.37,N
+POL108282,OH,1000.0,1417.2,75.0,OTHER,College,Manager,hiking,2024-11-08,Parked Car,Front,Total Loss,Fire,IL,New Michael,17.0,1.0,1.0,0.0,No,10834.16,14628.1,N
+POL118701,IL,1000.0,1458.76,44.0,FEMALE,College,Doctor,paintball,2024-07-29,Single Vehicle Collision,Front,Major Damage,,NY,Teresamouth,4.0,4.0,4.0,0.0,Yes,7719.99,7012.06,Y
+POL110098,MI,600.0,1119.63,26.0,MALE,Masters,Doctor,hiking,2024-08-02,Parked Car,Unknown,Major Damage,Fire,NY,Justinland,2.0,4.0,1.0,2.0,No,8905.26,14558.53,N
+POL111812,OH,600.0,1404.73,62.0,OTHER,High School,Engineer,hiking,2024-04-18,Parked Car,Rear,Total Loss,Fire,GA,South Charlesburgh,9.0,4.0,2.0,5.0,Yes,972.65,1248.1,Y
+POL102325,NC,600.0,1448.22,23.0,MALE,College,Technician,camping,2025-07-26,Multi-vehicle Collision,Rear,Major Damage,Police,FL,West Sheilafort,13.0,2.0,4.0,4.0,Yes,12048.95,20942.16,N
+POL103105,GA,600.0,1036.68,29.0,MALE,College,Clerk,camping,2024-11-19,Parked Car,Rear,Major Damage,Fire,CA,West Kristenchester,5.0,3.0,1.0,3.0,Yes,7324.39,6801.88,N
+POL112344,NC,200.0,1392.89,24.0,OTHER,College,Technician,hiking,2025-10-18,Parked Car,Rear,Total Loss,Police,MI,Melvinmouth,19.0,4.0,4.0,5.0,No,14648.41,15985.75,N
+POL123151,IL,400.0,1286.74,49.0,OTHER,College,Manager,camping,2024-01-09,Vehicle Theft,Unknown,Total Loss,Fire,TX,Justinburgh,10.0,2.0,2.0,4.0,No,9139.0,13459.65,N
+POL117240,FL,400.0,1457.78,45.0,MALE,Masters,Clerk,hiking,2024-09-19,Parked Car,Side,Minor Damage,Police,FL,Port Alicia,5.0,4.0,0.0,2.0,Yes,6940.55,9283.95,N
+POL107497,OH,500.0,1475.72,43.0,MALE,Masters,Technician,reading,2025-06-06,Single Vehicle Collision,Rear,Major Damage,Ambulance,OH,West Maria,3.0,4.0,1.0,1.0,No,2112.37,3239.57,N
+POL120916,FL,700.0,997.95,60.0,OTHER,High School,Sales,camping,2025-07-14,Vehicle Theft,Side,Total Loss,Police,PA,Lake Ericton,12.0,4.0,0.0,1.0,Yes,21164.39,18739.2,N
+POL121106,IL,600.0,1188.88,65.0,MALE,College,Manager,reading,2023-11-11,Vehicle Theft,Rear,Total Loss,Ambulance,IL,Markmouth,4.0,2.0,3.0,2.0,Yes,14161.65,12329.4,N
+POL123375,NC,500.0,907.43,74.0,OTHER,Masters,Sales,chess,2024-01-04,Single Vehicle Collision,Unknown,Major Damage,Ambulance,GA,Thompsonview,16.0,1.0,1.0,1.0,No,26220.14,24348.42,N
+POL128187,NC,300.0,1136.26,18.0,FEMALE,College,Lawyer,movies,2025-01-04,Multi-vehicle Collision,Side,Major Damage,Ambulance,MI,West David,10.0,2.0,1.0,5.0,Yes,25042.8,24805.45,N
+POL101427,NY,400.0,1378.93,64.0,MALE,College,Manager,hiking,2023-11-26,Vehicle Theft,Rear,Total Loss,Fire,CA,South Jordan,17.0,1.0,2.0,4.0,No,8990.93,15221.45,N
+POL111014,FL,600.0,1187.97,74.0,MALE,College,Clerk,reading,2024-01-15,Single Vehicle Collision,Unknown,Minor Damage,Fire,IL,Port Aaronside,22.0,1.0,0.0,5.0,No,25427.53,22083.65,N
+POL100896,NC,800.0,1024.98,63.0,FEMALE,PhD,Clerk,yachting,2024-03-18,Vehicle Theft,Front,Major Damage,Fire,NY,New Kristenville,14.0,1.0,1.0,5.0,No,13856.09,18412.28,N
+POL111300,PA,200.0,601.16,24.0,FEMALE,College,Clerk,camping,2024-06-24,Single Vehicle Collision,Front,Minor Damage,Fire,CA,Lauriemouth,23.0,4.0,0.0,4.0,No,13999.89,12488.72,N
+POL119378,GA,700.0,1398.51,38.0,MALE,High School,Lawyer,movies,2024-11-20,Parked Car,Side,Minor Damage,Police,GA,Curtisville,4.0,2.0,1.0,0.0,Yes,12494.46,16470.72,N
+POL121100,TX,1000.0,867.84,44.0,MALE,College,Sales,reading,2025-08-21,Parked Car,Unknown,Total Loss,,FL,West Cynthiaton,12.0,1.0,1.0,2.0,Yes,11751.96,14345.61,N
+POL109378,TX,500.0,1209.38,38.0,FEMALE,College,Technician,camping,2024-07-29,Parked Car,Side,Major Damage,,FL,North Jackietown,4.0,3.0,0.0,1.0,Yes,2709.65,2687.86,N
+POL124615,PA,800.0,1278.16,19.0,FEMALE,Masters,Engineer,hiking,2024-01-24,Parked Car,Unknown,Minor Damage,Police,NC,Oliviaberg,1.0,1.0,4.0,0.0,Yes,5299.91,6375.73,N
+POL110042,GA,600.0,822.55,68.0,FEMALE,College,Manager,yachting,2024-01-08,Vehicle Theft,Front,Total Loss,Fire,GA,North James,21.0,2.0,4.0,2.0,No,1472.35,1725.03,N
+POL119139,NC,300.0,1062.47,52.0,MALE,PhD,Manager,reading,2025-08-09,Single Vehicle Collision,Side,Minor Damage,Fire,MI,New Matthew,10.0,1.0,4.0,5.0,No,16688.31,14717.78,N
+POL116183,FL,600.0,620.64,29.0,MALE,Masters,Sales,camping,2025-04-26,Multi-vehicle Collision,Side,Major Damage,Police,NY,North Jonathanside,20.0,3.0,2.0,3.0,No,14823.23,15635.88,N
+POL124491,PA,200.0,637.35,48.0,FEMALE,High School,Lawyer,hiking,2024-08-10,Parked Car,Front,Total Loss,Fire,MI,Alexanderchester,13.0,1.0,0.0,1.0,No,16323.1,19699.22,N
+POL125980,TX,600.0,1437.66,65.0,FEMALE,PhD,Doctor,movies,2024-06-25,Vehicle Theft,Unknown,Minor Damage,Ambulance,FL,Nathanchester,0.0,1.0,0.0,1.0,No,10677.95,20177.85,N
+POL112802,PA,800.0,1146.63,51.0,MALE,High School,Sales,reading,2024-10-01,Vehicle Theft,Rear,Total Loss,Ambulance,MI,New Danielle,19.0,1.0,3.0,4.0,Yes,11841.3,20399.53,N
+POL113198,FL,700.0,1137.11,22.0,FEMALE,College,Sales,chess,2023-12-01,Single Vehicle Collision,Side,Total Loss,Ambulance,IL,Riddleberg,1.0,4.0,2.0,3.0,Yes,18108.1,17134.97,Y
+POL129953,NC,500.0,1463.54,67.0,OTHER,Masters,Engineer,hiking,2024-01-28,Vehicle Theft,Side,Total Loss,Fire,CA,North Amanda,1.0,4.0,0.0,1.0,Yes,11707.17,13564.72,N
+POL107223,CA,600.0,681.3,58.0,FEMALE,College,Sales,chess,2024-01-18,Vehicle Theft,Front,Major Damage,Ambulance,CA,Millerfurt,22.0,2.0,2.0,0.0,No,3930.81,5089.0,N
+POL117185,MI,400.0,1338.89,74.0,OTHER,High School,Engineer,movies,2025-10-10,Vehicle Theft,Front,Major Damage,,OH,South Rubenburgh,20.0,1.0,0.0,3.0,Yes,2832.09,3330.73,N
+POL119687,IL,800.0,1234.65,39.0,FEMALE,PhD,Lawyer,paintball,2025-02-20,Vehicle Theft,Side,Minor Damage,,MI,Port Annamouth,6.0,3.0,0.0,3.0,Yes,4324.64,5612.2,N
+POL103096,GA,300.0,1294.96,74.0,MALE,Masters,Teacher,hiking,2025-04-14,Single Vehicle Collision,Rear,Major Damage,Ambulance,OH,Kylemouth,6.0,2.0,3.0,0.0,Yes,1147.63,1261.43,Y
+POL101889,NC,300.0,742.98,60.0,OTHER,Masters,Lawyer,yachting,2024-01-02,Multi-vehicle Collision,Front,Total Loss,Police,OH,South Allison,17.0,1.0,1.0,0.0,Yes,9160.63,14123.85,N
+POL126322,IL,200.0,789.89,62.0,FEMALE,Masters,Manager,reading,2024-02-03,Vehicle Theft,Rear,Total Loss,,FL,Lake David,3.0,4.0,0.0,2.0,No,15522.61,16250.39,N
+POL113474,NY,500.0,620.82,37.0,FEMALE,College,Lawyer,hiking,2025-04-02,Parked Car,Front,Total Loss,Fire,TX,Johntown,0.0,2.0,4.0,2.0,No,10706.96,20293.55,N
+POL112036,CA,400.0,1462.86,74.0,MALE,College,Manager,chess,2024-07-28,Vehicle Theft,Unknown,Minor Damage,Ambulance,NY,Lake Kathleen,2.0,1.0,1.0,5.0,Yes,15962.29,19245.12,N
+POL110289,OH,500.0,1287.97,30.0,MALE,High School,Engineer,movies,2024-01-07,Multi-vehicle Collision,Side,Minor Damage,Fire,CA,New Timothy,14.0,2.0,1.0,2.0,Yes,19478.57,19761.93,N
+POL105561,CA,400.0,1239.4,23.0,FEMALE,PhD,Teacher,camping,2024-03-28,Multi-vehicle Collision,Rear,Total Loss,Ambulance,OH,Lopezview,21.0,3.0,1.0,0.0,No,12212.34,20249.9,N
+POL106802,OH,800.0,754.82,19.0,OTHER,High School,Sales,reading,2023-12-11,Parked Car,Front,Major Damage,Ambulance,MI,South Michael,14.0,4.0,3.0,2.0,No,27232.4,24969.77,N
+POL124671,OH,400.0,983.38,22.0,FEMALE,PhD,Teacher,reading,2025-08-11,Single Vehicle Collision,Side,Major Damage,Fire,NC,Myersland,7.0,4.0,0.0,0.0,Yes,14920.75,16845.37,N
+POL129664,FL,400.0,732.39,33.0,MALE,Masters,Teacher,movies,2025-11-03,Vehicle Theft,Side,Minor Damage,Fire,MI,Port Amy,15.0,2.0,4.0,1.0,Yes,19337.39,16839.53,N
+POL115657,TX,300.0,682.3,49.0,MALE,College,Lawyer,paintball,2023-12-09,Parked Car,Rear,Total Loss,,CA,North Brett,16.0,4.0,2.0,2.0,No,20057.3,20130.23,N
+POL125479,MI,300.0,944.99,20.0,MALE,Masters,Engineer,yachting,2024-10-14,Vehicle Theft,Side,Total Loss,Police,PA,West Garyport,11.0,1.0,0.0,0.0,Yes,8487.38,7349.25,Y
+POL108742,TX,800.0,1227.3,62.0,FEMALE,College,Technician,reading,2024-01-08,Single Vehicle Collision,Side,Minor Damage,Fire,GA,Myersfort,15.0,4.0,2.0,5.0,No,4744.21,5635.35,N
+POL121250,MI,1000.0,932.56,48.0,FEMALE,PhD,Engineer,reading,2023-11-17,Single Vehicle Collision,Front,Major Damage,,TX,South Stephanie,15.0,3.0,3.0,4.0,No,8821.86,16032.89,N
+POL114194,OH,600.0,1002.17,24.0,MALE,Masters,Technician,hiking,2025-10-31,Multi-vehicle Collision,Side,Total Loss,,FL,East Spencer,9.0,1.0,3.0,4.0,No,13522.42,18431.95,N
+POL112574,IL,700.0,1172.05,71.0,FEMALE,Masters,Technician,paintball,2025-03-29,Parked Car,Front,Minor Damage,Fire,MI,Millerhaven,18.0,1.0,3.0,3.0,No,4331.24,3772.68,N
+POL128158,NY,300.0,937.69,63.0,MALE,PhD,Clerk,chess,2024-08-11,Multi-vehicle Collision,Front,Major Damage,Ambulance,PA,Port Kevinfurt,7.0,3.0,2.0,4.0,Yes,7080.71,8288.33,N
+POL107191,PA,500.0,743.26,72.0,MALE,PhD,Sales,chess,2025-04-02,Parked Car,Unknown,Minor Damage,Ambulance,NY,Penaton,0.0,4.0,4.0,5.0,Yes,2053.36,2375.45,N
+POL124962,FL,600.0,892.71,38.0,MALE,PhD,Clerk,hiking,2025-04-14,Vehicle Theft,Front,Major Damage,,MI,Hornemouth,3.0,3.0,1.0,5.0,Yes,722.83,945.91,N
+POL103931,NC,400.0,774.01,57.0,FEMALE,PhD,Sales,hiking,2024-01-03,Parked Car,Side,Major Damage,Ambulance,MI,New Colleenfort,10.0,2.0,4.0,3.0,Yes,17227.8,17236.43,N
+POL117703,MI,300.0,1285.01,50.0,MALE,College,Lawyer,camping,2024-01-07,Multi-vehicle Collision,Unknown,Total Loss,Fire,TX,Flemingbury,8.0,2.0,1.0,3.0,No,13849.57,24261.96,N
+POL113215,OH,500.0,773.53,49.0,MALE,High School,Technician,yachting,2024-07-24,Multi-vehicle Collision,Unknown,Total Loss,,NY,North David,20.0,2.0,3.0,5.0,Yes,10810.78,17387.26,N
+POL128139,PA,500.0,730.36,54.0,MALE,College,Technician,reading,2025-03-24,Vehicle Theft,Front,Total Loss,,FL,Georgetown,14.0,4.0,1.0,1.0,No,9496.01,10710.83,N
+POL102457,CA,200.0,1238.51,72.0,OTHER,Masters,Doctor,paintball,2025-10-27,Multi-vehicle Collision,Unknown,Minor Damage,,NC,Lake Susan,10.0,3.0,1.0,1.0,No,16847.31,17294.69,N
+POL105860,GA,700.0,930.35,29.0,OTHER,High School,Sales,hiking,2024-08-29,Vehicle Theft,Side,Total Loss,,NC,Lake Seanville,16.0,1.0,3.0,3.0,No,9454.19,14632.44,N
+POL109918,TX,795.9247612194499,806.2390014243704,53.95033322484655,OTHER,PhD,Engineer,chess,2023-12-23,Multi-vehicle Collision,Front,Minor Damage,Fire,MI,Melissamouth,19.10248312759148,0.9994121694881004,3.0127038951364886,3.0011799547073537,Yes,19057.8432600249,17503.607436554168,N
+POL120930,CA,1000.0,1357.11,52.0,FEMALE,College,Sales,yachting,2024-11-27,Vehicle Theft,Unknown,Minor Damage,,OH,North Danielborough,13.0,2.0,1.0,5.0,Yes,2715.28,5337.03,N
+POL120241,IL,200.0,1087.58,31.0,OTHER,College,Lawyer,hiking,2025-04-02,Single Vehicle Collision,Front,Major Damage,,CA,Wilsonburgh,8.0,2.0,4.0,4.0,Yes,9014.99,14476.76,N
+POL110689,FL,204.7233322349946,1076.576469471105,62.123394603222806,MALE,High School,Engineer,paintball,2024-08-04,Single Vehicle Collision,Rear,Minor Damage,Ambulance,NY,Christopherville,1.9874096872009044,3.007715040626044,0.9994297373946028,1.005976833891187,No,17023.02621908138,20412.39848638105,N
+POL124546,TX,400.0,1078.78,35.0,MALE,Masters,Lawyer,reading,2025-03-04,Parked Car,Front,Minor Damage,Fire,IL,South Rhonda,2.0,2.0,4.0,3.0,No,12109.88,18045.24,N
+POL126608,NY,600.0,775.4,73.0,MALE,PhD,Teacher,paintball,2025-05-13,Vehicle Theft,Front,Minor Damage,Fire,TX,North Brandon,17.0,4.0,3.0,3.0,Yes,1924.7,2926.82,N
+POL108440,FL,302.9833656194108,1109.0812550650344,44.881273916732106,MALE,PhD,Manager,yachting,2025-02-22,Multi-vehicle Collision,Side,Minor Damage,Ambulance,TX,West Daniel,21.9799279276653,3.9863250633300167,2.004987889802338,-0.0230147709180087,No,5028.750282315611,9885.462583174089,N
+POL109881,OH,500.0,1111.92,58.0,FEMALE,College,Sales,reading,2025-06-08,Parked Car,Front,Minor Damage,Ambulance,PA,New Mariahhaven,2.0,1.0,4.0,1.0,Yes,7140.58,11045.27,N
+POL108908,OH,500.0,1337.58,32.0,MALE,Masters,Engineer,hiking,2024-03-07,Single Vehicle Collision,Unknown,Major Damage,Fire,CA,Melissamouth,1.0,1.0,3.0,3.0,No,6974.13,9352.86,N
+POL120730,GA,700.0,1086.38,57.0,MALE,Masters,Teacher,reading,2024-05-09,Parked Car,Unknown,Major Damage,Police,NC,East Darren,7.0,1.0,0.0,3.0,No,14726.25,13155.43,N
+POL112105,GA,600.0,663.43,35.0,FEMALE,PhD,Manager,yachting,2025-02-05,Single Vehicle Collision,Side,Minor Damage,,TX,Ryanburgh,14.0,1.0,2.0,2.0,Yes,22868.75,24689.77,N
+POL121149,TX,600.0,1264.96,61.0,OTHER,High School,Clerk,hiking,2025-07-20,Vehicle Theft,Rear,Minor Damage,Police,TX,Port Scottshire,14.0,2.0,4.0,1.0,Yes,18824.93,16471.92,N
+POL110606,CA,999.6881727808856,1414.3301721313562,43.8835345500147,MALE,Masters,Doctor,movies,2025-08-21,Parked Car,Unknown,Major Damage,Fire,GA,Adamport,21.034219955422834,1.984845415170304,1.0135736169539435,0.977214024420428,Yes,10226.248383366275,16035.398846558748,N
+POL112781,CA,200.0,1022.5,42.0,OTHER,Masters,Clerk,paintball,2024-12-07,Vehicle Theft,Rear,Minor Damage,,IL,South Linda,0.0,1.0,4.0,1.0,Yes,13827.84,14745.74,N
+POL129284,TX,500.0,825.15,22.0,MALE,PhD,Sales,camping,2025-07-24,Single Vehicle Collision,Unknown,Minor Damage,Fire,MI,East Tylertown,20.0,3.0,3.0,3.0,Yes,6522.36,7705.63,N
+POL117647,CA,1000.0,1396.87,24.0,OTHER,High School,Clerk,camping,2025-07-18,Single Vehicle Collision,Unknown,Major Damage,,MI,Williamsville,1.0,1.0,2.0,4.0,Yes,3091.57,5549.1,N
+POL107302,PA,800.0,1024.88,40.0,FEMALE,College,Manager,chess,2025-02-19,Multi-vehicle Collision,Unknown,Total Loss,Fire,CA,Paulatown,8.0,2.0,3.0,0.0,Yes,2496.04,4707.19,N
+POL104772,MI,1000.0,911.33,27.0,MALE,College,Technician,camping,2024-03-22,Parked Car,Front,Major Damage,Fire,GA,Longville,10.0,2.0,2.0,1.0,Yes,10188.82,9724.14,N
+POL127120,NC,700.0,1138.72,67.0,OTHER,Masters,Clerk,paintball,2025-07-13,Parked Car,Side,Minor Damage,Ambulance,CA,Wernerfurt,5.0,3.0,2.0,5.0,Yes,4470.05,7721.94,N
+POL112909,MI,1000.0,790.04,20.0,OTHER,Masters,Technician,camping,2024-06-05,Vehicle Theft,Front,Minor Damage,Police,CA,North Williamtown,15.0,1.0,4.0,2.0,Yes,14618.4,24371.73,N
+POL102282,IL,799.7062976374734,1080.0108480278896,62.35409174600505,MALE,Masters,Engineer,yachting,2025-07-22,Vehicle Theft,Rear,Total Loss,Police,CA,West Lindsay,6.980660436986529,3.0055999122211485,0.9923405116453136,3.018096795893632,Yes,542.2140795248582,561.5596875094371,N
+POL118329,FL,1000.0,650.03,55.0,FEMALE,High School,Lawyer,yachting,2024-12-16,Multi-vehicle Collision,Rear,Major Damage,Police,PA,Adamtown,1.0,4.0,0.0,5.0,No,9008.54,15383.32,Y
+POL113103,GA,200.0,1223.67,36.0,FEMALE,College,Engineer,yachting,2023-12-12,Vehicle Theft,Front,Major Damage,Police,MI,Lake Willie,19.0,1.0,4.0,0.0,Yes,22766.58,21368.76,N
+POL117013,CA,500.0,1239.95,72.0,FEMALE,Masters,Engineer,yachting,2024-02-03,Parked Car,Front,Total Loss,Fire,GA,East Krystalmouth,15.0,1.0,1.0,0.0,No,7876.85,10338.39,N
+POL124449,OH,200.0,943.02,70.0,FEMALE,High School,Technician,camping,2024-10-31,Multi-vehicle Collision,Side,Total Loss,Police,FL,Georgeville,11.0,3.0,4.0,4.0,No,12824.69,23883.12,N
+POL108639,PA,1000.0,992.3,56.0,MALE,PhD,Manager,paintball,2025-01-07,Single Vehicle Collision,Side,Total Loss,Fire,NY,Stewarttown,15.0,3.0,2.0,1.0,No,6150.96,5393.51,N
+POL118266,CA,400.0,1411.53,69.0,MALE,PhD,Teacher,reading,2024-03-18,Parked Car,Unknown,Major Damage,Ambulance,FL,South Ryan,20.0,3.0,4.0,4.0,No,25074.25,22715.27,N
+POL119352,NY,400.0,1137.31,55.0,FEMALE,High School,Manager,movies,2025-03-10,Parked Car,Rear,Major Damage,Fire,FL,Johnsonside,22.0,4.0,2.0,3.0,Yes,11744.14,14151.29,N
+POL114044,NY,700.0,602.93,27.0,OTHER,High School,Teacher,reading,2025-08-21,Parked Car,Side,Major Damage,Fire,NY,Port Yvonne,11.0,2.0,2.0,4.0,No,16637.01,17508.96,N
+POL105040,TX,200.0,1187.87,66.0,OTHER,College,Doctor,yachting,2025-10-06,Single Vehicle Collision,Side,Total Loss,,CA,South Davidchester,15.0,4.0,2.0,1.0,Yes,11223.94,13379.93,N
+POL105980,FL,1000.0,1227.84,18.0,FEMALE,Masters,Doctor,movies,2024-03-30,Single Vehicle Collision,Side,Total Loss,Police,MI,Brettside,0.0,3.0,4.0,4.0,No,5447.1,6154.08,N
+POL124167,OH,200.0,914.68,45.0,FEMALE,Masters,Engineer,chess,2024-12-21,Single Vehicle Collision,Rear,Major Damage,Police,NC,Lewismouth,14.0,3.0,1.0,2.0,No,5474.76,7105.0,N
+POL113508,NC,500.0,1485.26,53.0,OTHER,College,Engineer,paintball,2024-04-16,Parked Car,Unknown,Minor Damage,Ambulance,MI,West Jennifer,12.0,4.0,1.0,1.0,No,9811.88,15400.45,N
+POL117284,MI,1000.0,727.13,40.0,OTHER,Masters,Technician,paintball,2023-12-10,Parked Car,Unknown,Major Damage,Police,OH,South Amanda,9.0,3.0,2.0,1.0,Yes,18827.35,20704.71,N
+POL113609,NY,1000.0,643.88,63.0,FEMALE,PhD,Sales,reading,2023-12-04,Parked Car,Side,Minor Damage,Police,GA,North Stacy,2.0,4.0,4.0,3.0,No,24992.12,23768.27,N
+POL102571,GA,800.0,737.16,25.0,OTHER,College,Sales,paintball,2025-01-22,Vehicle Theft,Side,Total Loss,,OH,North Christyport,11.0,4.0,2.0,0.0,Yes,24835.24,21470.75,N
+POL109887,PA,800.0,1386.92,45.0,FEMALE,College,Teacher,paintball,2024-04-09,Vehicle Theft,Unknown,Minor Damage,Fire,NC,Andersonmouth,7.0,2.0,4.0,2.0,No,14681.99,19791.1,N
+POL111378,FL,1000.0,778.13,46.0,FEMALE,High School,Manager,hiking,2024-04-29,Vehicle Theft,Front,Total Loss,Ambulance,NY,Lake Tracy,3.0,1.0,0.0,0.0,Yes,2014.47,1950.36,N
+POL116765,NC,400.0,920.35,40.0,MALE,Masters,Manager,chess,2025-01-03,Multi-vehicle Collision,Front,Total Loss,Police,PA,South James,4.0,4.0,1.0,0.0,No,12701.35,15513.92,N
+POL113966,NY,200.0,1094.64,29.0,FEMALE,Masters,Engineer,camping,2023-12-23,Parked Car,Side,Major Damage,Fire,NY,Hartfurt,19.0,1.0,2.0,4.0,Yes,5355.36,5424.97,N
+POL123584,MI,200.0,631.58,69.0,MALE,College,Engineer,reading,2024-11-01,Multi-vehicle Collision,Unknown,Total Loss,Fire,TX,New Tina,15.0,1.0,2.0,1.0,Yes,19428.31,17602.84,N
+POL102973,IL,500.0,1267.92,59.0,MALE,College,Clerk,yachting,2025-07-31,Parked Car,Side,Total Loss,Ambulance,IL,West Jillian,19.0,3.0,2.0,4.0,No,3275.52,4685.19,N
+POL123467,MI,700.0,601.21,43.0,MALE,High School,Doctor,camping,2025-05-25,Multi-vehicle Collision,Unknown,Minor Damage,Police,MI,Blakeland,23.0,4.0,1.0,1.0,Yes,1856.41,2392.06,N
+POL103923,TX,1000.0,818.65,35.0,OTHER,High School,Engineer,camping,2025-02-25,Vehicle Theft,Side,Major Damage,Ambulance,OH,South Brianbury,18.0,1.0,2.0,2.0,No,2065.92,2274.22,N
+POL114624,CA,700.0,889.46,26.0,OTHER,PhD,Lawyer,hiking,2024-01-04,Multi-vehicle Collision,Front,Major Damage,Ambulance,FL,New Williammouth,0.0,1.0,3.0,1.0,Yes,18694.12,18212.68,N
+POL128314,CA,1000.0,1187.01,63.0,OTHER,PhD,Technician,paintball,2024-07-25,Parked Car,Unknown,Major Damage,,CA,South Tony,6.0,3.0,0.0,0.0,No,7829.05,7898.04,N
+POL114272,GA,800.0,1305.5,74.0,OTHER,High School,Doctor,camping,2025-08-16,Single Vehicle Collision,Unknown,Major Damage,Ambulance,FL,East Craigbury,0.0,3.0,2.0,1.0,Yes,11963.74,17376.8,N
+POL107278,OH,500.0,609.29,18.0,FEMALE,Masters,Engineer,chess,2025-03-26,Multi-vehicle Collision,Unknown,Total Loss,Fire,NY,Christineview,19.0,3.0,0.0,5.0,No,9365.83,15114.41,N
+POL120957,FL,200.0,878.45,56.0,OTHER,PhD,Doctor,hiking,2024-06-10,Parked Car,Side,Total Loss,,CA,Jennifermouth,1.0,2.0,3.0,4.0,Yes,21829.37,24780.96,N
+POL119924,OH,300.0,928.28,36.0,FEMALE,College,Clerk,paintball,2024-08-24,Multi-vehicle Collision,Rear,Minor Damage,Police,PA,Lake Kennethville,15.0,2.0,2.0,5.0,No,13013.01,21014.42,N
+POL110689,FL,200.0,1077.05,62.0,MALE,High School,Engineer,paintball,2024-08-04,Single Vehicle Collision,Rear,Minor Damage,Ambulance,NY,Christopherville,2.0,3.0,1.0,1.0,No,17051.51,20517.53,N
+POL113190,PA,200.0,1402.58,31.0,OTHER,Masters,Technician,movies,2024-07-02,Vehicle Theft,Front,Total Loss,Police,GA,Port Jay,14.0,4.0,4.0,5.0,No,17002.85,18006.35,N
+POL128248,OH,600.0,1053.14,48.0,FEMALE,Masters,Teacher,reading,2024-02-26,Vehicle Theft,Front,Major Damage,,FL,South Matthewview,2.0,4.0,0.0,2.0,No,7448.38,8203.88,Y
+POL102585,MI,800.0,686.87,41.0,FEMALE,College,Doctor,yachting,2024-01-07,Vehicle Theft,Unknown,Minor Damage,,IL,New Pamela,1.0,1.0,0.0,5.0,No,4707.1,6340.86,N
+POL114971,MI,500.0,1123.6,32.0,MALE,High School,Doctor,paintball,2024-04-20,Single Vehicle Collision,Front,Major Damage,Police,OH,New Brandyburgh,12.0,3.0,0.0,4.0,No,10192.72,12198.96,N
+POL116155,TX,500.0,1141.2,61.0,MALE,College,Engineer,paintball,2025-10-18,Single Vehicle Collision,Front,Major Damage,Ambulance,NC,West Gail,8.0,3.0,3.0,2.0,No,13205.36,20859.91,N
+POL126100,NY,1000.0,1082.61,22.0,OTHER,College,Lawyer,movies,2024-09-02,Multi-vehicle Collision,Front,Major Damage,Fire,CA,Reedmouth,7.0,2.0,1.0,1.0,Yes,6391.78,6399.16,N
+POL102848,PA,700.0,819.23,74.0,FEMALE,Masters,Clerk,hiking,2024-02-14,Single Vehicle Collision,Front,Major Damage,Ambulance,TX,South Mary,23.0,2.0,2.0,1.0,No,13063.86,17372.97,N
+POL119885,GA,1000.0,659.89,71.0,FEMALE,College,Engineer,camping,2025-07-22,Multi-vehicle Collision,Front,Minor Damage,Fire,GA,North Andreaton,18.0,1.0,0.0,5.0,Yes,562.62,706.82,N
+POL124096,IL,700.0,1139.05,61.0,MALE,College,Engineer,paintball,2025-07-28,Vehicle Theft,Front,Minor Damage,Fire,IL,Jamieborough,6.0,1.0,0.0,3.0,Yes,2675.63,4295.79,N
+POL103578,IL,400.0,829.3,43.0,MALE,High School,Technician,paintball,2023-11-15,Vehicle Theft,Front,Total Loss,,GA,Millerville,8.0,1.0,1.0,2.0,Yes,2566.52,4284.78,N
+POL106440,GA,300.0,1438.1,36.0,OTHER,PhD,Sales,chess,2023-11-30,Single Vehicle Collision,Side,Major Damage,,TX,Saraland,4.0,2.0,2.0,2.0,No,8537.37,10552.79,N
+POL125074,FL,200.0,1365.97,48.0,MALE,PhD,Lawyer,chess,2024-01-17,Single Vehicle Collision,Rear,Total Loss,Fire,OH,Lake Andreastad,15.0,1.0,0.0,0.0,No,10310.53,15235.17,Y
+POL107729,FL,300.0,1397.41,24.0,FEMALE,High School,Sales,hiking,2025-03-24,Vehicle Theft,Front,Minor Damage,Ambulance,GA,Carlosbury,2.0,1.0,3.0,3.0,Yes,18513.75,22215.58,Y
+POL105341,TX,500.0,834.59,45.0,MALE,PhD,Sales,reading,2024-04-21,Multi-vehicle Collision,Rear,Major Damage,,OH,Meyerland,6.0,2.0,2.0,5.0,Yes,15910.55,22221.66,N
+POL103068,FL,200.0,1484.73,53.0,FEMALE,Masters,Manager,reading,2025-10-11,Single Vehicle Collision,Rear,Minor Damage,Police,NC,South Amanda,17.0,3.0,2.0,4.0,No,2585.08,2271.65,N
+POL116046,MI,700.0,895.81,37.0,MALE,College,Lawyer,chess,2024-10-20,Vehicle Theft,Unknown,Total Loss,Police,TX,Garciashire,20.0,1.0,4.0,4.0,Yes,18237.5,22499.66,N
+POL127357,OH,300.0,1314.41,68.0,MALE,Masters,Sales,camping,2024-02-21,Single Vehicle Collision,Unknown,Total Loss,Police,NY,West Deborahstad,20.0,1.0,0.0,1.0,No,24284.16,23511.38,N
+POL103473,NC,200.0,805.92,69.0,MALE,High School,Manager,movies,2023-12-14,Parked Car,Unknown,Total Loss,Ambulance,IL,Port Angela,20.0,3.0,4.0,5.0,Yes,6322.69,11558.68,N
+POL106248,NC,1000.0,800.16,66.0,FEMALE,Masters,Lawyer,yachting,2024-12-22,Multi-vehicle Collision,Rear,Major Damage,Police,OH,Roseberg,13.0,4.0,0.0,3.0,Yes,11656.91,18539.84,N
+POL116833,PA,200.0,1305.88,29.0,FEMALE,High School,Sales,camping,2025-06-30,Vehicle Theft,Side,Total Loss,,NY,New Kristinahaven,23.0,2.0,4.0,1.0,No,11465.77,16858.53,N
+POL108403,OH,400.0,701.83,57.0,OTHER,Masters,Manager,paintball,2025-08-02,Vehicle Theft,Front,Major Damage,,FL,North Matthewstad,11.0,2.0,2.0,4.0,Yes,2906.54,2619.46,N
+POL121108,CA,500.0,1312.7,53.0,MALE,Masters,Clerk,camping,2025-02-20,Parked Car,Rear,Minor Damage,Police,CA,Cookeville,15.0,1.0,4.0,3.0,Yes,2433.9,2032.53,N
+POL106534,TX,700.0,1011.96,74.0,FEMALE,High School,Sales,paintball,2024-06-03,Parked Car,Side,Total Loss,Ambulance,NY,East Kristahaven,22.0,2.0,4.0,3.0,Yes,11660.06,18378.74,N
+POL103938,OH,500.0,1143.47,65.0,FEMALE,PhD,Manager,chess,2025-09-20,Parked Car,Unknown,Minor Damage,Police,OH,Westside,10.0,2.0,1.0,4.0,Yes,9997.03,17223.58,N
+POL116115,GA,200.0,1291.66,49.0,OTHER,College,Engineer,reading,2023-11-18,Multi-vehicle Collision,Rear,Minor Damage,Ambulance,TX,Port Marystad,13.0,2.0,3.0,3.0,No,1907.03,3148.54,N
+POL129825,PA,800.0,1444.17,42.0,MALE,College,Lawyer,movies,2025-03-24,Multi-vehicle Collision,Front,Minor Damage,Ambulance,OH,Shermanview,7.0,4.0,4.0,5.0,Yes,1056.71,999.23,N
+POL112740,IL,800.0,861.83,31.0,FEMALE,PhD,Teacher,camping,2024-02-10,Single Vehicle Collision,Front,Total Loss,Ambulance,CA,North Kyleshire,3.0,1.0,0.0,5.0,No,6991.91,10412.98,N
+POL121027,NC,700.0,748.22,61.0,MALE,College,Clerk,yachting,2025-07-04,Parked Car,Unknown,Minor Damage,Fire,PA,Lake Cathyfurt,23.0,1.0,1.0,5.0,No,11317.84,15723.4,N
+POL127531,CA,600.0,967.2,26.0,MALE,Masters,Lawyer,yachting,2024-11-19,Parked Car,Front,Minor Damage,Ambulance,OH,Lake Jennifer,10.0,3.0,2.0,5.0,Yes,29118.86,24760.45,N
+POL125418,NY,400.0,839.94,24.0,FEMALE,High School,Sales,chess,2025-05-13,Multi-vehicle Collision,Front,Total Loss,,PA,Hillfurt,17.0,3.0,0.0,0.0,Yes,4704.63,7651.3,Y
+POL117620,MI,300.0,1161.96,58.0,MALE,PhD,Clerk,movies,2024-09-22,Parked Car,Side,Minor Damage,Ambulance,PA,Haasfurt,18.0,4.0,3.0,2.0,No,4813.98,5901.68,N
+POL118775,TX,1000.0,1194.2,24.0,FEMALE,College,Teacher,hiking,2024-12-04,Parked Car,Rear,Major Damage,Ambulance,IL,Thomashaven,12.0,1.0,4.0,5.0,Yes,12156.18,12398.94,N
+POL115173,MI,997.8097231850444,1294.8572813001558,60.88348101844185,OTHER,PhD,Manager,yachting,2024-05-15,Vehicle Theft,Side,Minor Damage,Ambulance,GA,South Renee,10.966595360814615,1.987507080225407,1.9820537357243595,-0.018217996299514,Yes,10394.273105563589,11447.0028291487,N
+POL128062,FL,300.8666545079641,1014.9736108539676,24.753469520208363,MALE,College,Doctor,paintball,2025-01-01,Vehicle Theft,Front,Minor Damage,Police,OH,Lake Michaelfurt,16.909570536312618,4.003458446605304,-0.0331700806946665,3.022991803521707,Yes,10883.62827584287,9833.97142377654,N
+POL117230,PA,1000.0,1063.02,67.0,FEMALE,Masters,Lawyer,paintball,2025-04-11,Vehicle Theft,Rear,Total Loss,Police,PA,Tyronehaven,7.0,4.0,0.0,0.0,Yes,23172.43,22317.59,N
+POL103643,IL,300.0,1173.05,22.0,OTHER,Masters,Teacher,reading,2024-06-13,Single Vehicle Collision,Rear,Major Damage,,PA,Lake Cheryl,10.0,1.0,1.0,1.0,Yes,16735.05,19675.35,N
+POL122329,NY,600.0,1172.29,18.0,MALE,Masters,Manager,yachting,2024-02-07,Parked Car,Unknown,Major Damage,,NY,West Debraville,19.0,1.0,2.0,4.0,No,6085.99,6295.89,Y
+POL127686,OH,500.0,1252.08,40.0,OTHER,Masters,Manager,camping,2023-12-28,Single Vehicle Collision,Unknown,Major Damage,Fire,FL,East Mariahview,6.0,3.0,4.0,2.0,Yes,23677.25,23356.76,N
+POL127324,TX,400.0,738.85,40.0,FEMALE,Masters,Sales,chess,2024-07-17,Parked Car,Front,Minor Damage,Police,CA,Molinamouth,7.0,1.0,2.0,0.0,Yes,12284.01,17282.05,N
+POL119981,CA,700.0,1301.87,66.0,MALE,College,Sales,paintball,2025-06-03,Vehicle Theft,Side,Total Loss,Ambulance,NC,Lutzbury,14.0,3.0,0.0,1.0,Yes,25931.03,22409.48,N
+POL127729,CA,1000.0,1124.54,37.0,MALE,High School,Teacher,hiking,2024-01-14,Single Vehicle Collision,Unknown,Minor Damage,Police,CA,Jenniferborough,11.0,2.0,0.0,0.0,Yes,18807.07,16986.57,N
+POL123798,IL,700.0,824.23,56.0,FEMALE,PhD,Manager,chess,2024-06-18,Single Vehicle Collision,Rear,Major Damage,Ambulance,NC,Williamsfurt,13.0,1.0,3.0,2.0,No,7174.17,6980.23,N
+POL109144,TX,700.0,610.48,43.0,FEMALE,PhD,Doctor,yachting,2024-12-28,Vehicle Theft,Side,Major Damage,,FL,Vincentmouth,9.0,3.0,0.0,5.0,No,20031.07,17963.19,N
+POL125112,NY,600.0,1152.65,64.0,MALE,PhD,Engineer,camping,2024-07-17,Multi-vehicle Collision,Unknown,Minor Damage,,NY,Olsonmouth,8.0,4.0,0.0,3.0,Yes,5437.32,9627.97,N
+POL118014,NY,800.0,655.44,52.0,OTHER,High School,Lawyer,paintball,2025-08-12,Vehicle Theft,Rear,Total Loss,Police,NC,Lake Dawn,17.0,3.0,4.0,4.0,No,9463.21,13819.08,N
+POL106847,NC,1000.0,780.02,36.0,MALE,Masters,Clerk,hiking,2025-10-02,Single Vehicle Collision,Side,Total Loss,Fire,FL,Andrewton,19.0,3.0,3.0,1.0,No,2824.22,4879.17,N
+POL105201,NY,500.0,875.15,50.0,MALE,PhD,Teacher,chess,2025-06-23,Parked Car,Front,Total Loss,Police,IL,Lake Meganton,15.0,2.0,0.0,0.0,Yes,10751.84,15529.55,N
+POL102208,NC,800.0,650.66,21.0,FEMALE,Masters,Technician,yachting,2025-01-05,Vehicle Theft,Side,Major Damage,,GA,Rachaelberg,7.0,2.0,2.0,3.0,No,11303.22,18320.74,N
+POL121268,NY,600.0,1154.83,60.0,MALE,College,Sales,movies,2025-11-01,Single Vehicle Collision,Front,Minor Damage,Police,TX,Ericchester,16.0,1.0,2.0,0.0,Yes,6067.51,7167.84,N
+POL106909,NC,700.0,1002.15,74.0,OTHER,College,Clerk,reading,2025-07-05,Single Vehicle Collision,Unknown,Major Damage,,NC,East Scottshire,2.0,1.0,4.0,4.0,Yes,17266.56,20530.08,N
+POL100736,TX,400.0,944.4,56.0,FEMALE,Masters,Engineer,movies,2024-09-08,Parked Car,Unknown,Major Damage,Fire,IL,Calvinland,12.0,1.0,4.0,0.0,Yes,16812.2,23005.05,N
+POL126074,IL,300.0,800.45,34.0,MALE,High School,Lawyer,paintball,2025-07-12,Single Vehicle Collision,Side,Major Damage,Police,GA,Velezshire,22.0,3.0,1.0,0.0,No,7284.89,11621.42,N
+POL122398,MI,300.0,890.14,52.0,FEMALE,Masters,Doctor,reading,2024-05-27,Single Vehicle Collision,Side,Major Damage,Ambulance,TX,Christineview,2.0,2.0,2.0,0.0,No,14234.51,23047.4,N
+POL127473,IL,800.0,1365.43,60.0,OTHER,PhD,Teacher,movies,2024-11-20,Multi-vehicle Collision,Unknown,Total Loss,Police,OH,Schroedermouth,6.0,4.0,2.0,1.0,Yes,11944.35,10068.22,N
+POL120236,MI,200.0,928.21,22.0,OTHER,High School,Technician,hiking,2025-09-05,Vehicle Theft,Unknown,Minor Damage,,NY,Port Connorfurt,20.0,3.0,2.0,3.0,Yes,15961.95,15762.59,N
+POL119986,FL,800.0,677.77,50.0,FEMALE,High School,Teacher,reading,2024-08-06,Parked Car,Front,Minor Damage,Police,PA,East Courtney,8.0,3.0,2.0,1.0,Yes,13369.21,18775.33,N
+POL126129,FL,600.0,776.2,69.0,OTHER,PhD,Lawyer,reading,2024-10-07,Parked Car,Front,Minor Damage,Ambulance,FL,Floydfurt,6.0,1.0,3.0,3.0,No,11017.37,11101.82,N
+POL129076,IL,500.0,1222.76,38.0,FEMALE,College,Technician,movies,2023-12-07,Parked Car,Front,Total Loss,Fire,NC,Port William,21.0,1.0,2.0,1.0,No,16816.91,18286.02,N
+POL129892,NY,500.0,662.21,71.0,OTHER,College,Manager,camping,2025-10-04,Parked Car,Front,Total Loss,,MI,Lake Amy,18.0,3.0,1.0,5.0,Yes,9285.29,16035.77,N
+POL123307,FL,200.0,900.67,41.0,MALE,High School,Lawyer,camping,2024-07-30,Multi-vehicle Collision,Front,Total Loss,Ambulance,FL,New Kathleen,0.0,3.0,2.0,0.0,No,4902.97,4100.7,N
+POL102767,NY,700.0,1425.45,42.0,MALE,College,Teacher,hiking,2025-02-23,Vehicle Theft,Front,Major Damage,,NY,South Sandra,17.0,1.0,2.0,5.0,Yes,7804.68,9197.27,N
+POL127903,NY,500.0,999.97,60.0,MALE,Masters,Lawyer,camping,2025-03-06,Vehicle Theft,Unknown,Major Damage,Fire,MI,Smithport,11.0,1.0,3.0,4.0,No,15152.6,20090.62,N
+POL120687,OH,1000.0,1021.16,34.0,OTHER,PhD,Doctor,paintball,2024-05-03,Single Vehicle Collision,Unknown,Major Damage,Fire,MI,New Danaville,12.0,1.0,0.0,1.0,Yes,14994.34,21701.87,N
+POL114147,GA,500.0,733.39,62.0,MALE,High School,Teacher,chess,2025-05-25,Multi-vehicle Collision,Side,Minor Damage,,OH,Harmonbury,21.0,4.0,4.0,0.0,No,1053.92,1102.54,Y
+POL115532,CA,200.0,1295.8,63.0,FEMALE,Masters,Teacher,yachting,2024-02-11,Vehicle Theft,Unknown,Minor Damage,Ambulance,PA,Benjaminfort,18.0,1.0,3.0,3.0,Yes,3804.31,7201.88,N
+POL114204,IL,700.0,860.46,30.0,OTHER,High School,Clerk,reading,2025-03-01,Multi-vehicle Collision,Side,Total Loss,,CA,Candaceburgh,20.0,3.0,3.0,3.0,Yes,7540.26,6509.18,N
+POL104461,IL,200.0,1089.21,63.0,OTHER,College,Sales,reading,2023-12-16,Single Vehicle Collision,Front,Minor Damage,Fire,TX,Juliafurt,14.0,4.0,2.0,2.0,No,6096.06,6153.88,N
+POL120194,TX,1000.0,622.5,22.0,MALE,Masters,Sales,reading,2024-10-07,Parked Car,Side,Total Loss,Ambulance,NC,East Eugene,21.0,1.0,4.0,0.0,No,3867.29,4160.35,Y
+POL101090,NC,700.0,1422.45,24.0,MALE,Masters,Teacher,reading,2024-06-03,Single Vehicle Collision,Side,Major Damage,Fire,MI,Rileyfurt,1.0,2.0,4.0,0.0,No,1439.81,1314.24,N
+POL102034,GA,400.0,827.21,43.0,MALE,College,Technician,chess,2025-02-07,Multi-vehicle Collision,Front,Total Loss,Ambulance,NC,North Jennifer,9.0,1.0,0.0,1.0,No,17154.26,19958.18,N
+POL101994,TX,600.0,635.11,45.0,OTHER,PhD,Engineer,hiking,2025-05-07,Multi-vehicle Collision,Side,Major Damage,,OH,New Mary,1.0,4.0,3.0,1.0,Yes,17009.8,23379.28,N
+POL113044,PA,600.0,1441.87,20.0,OTHER,College,Engineer,paintball,2024-10-17,Multi-vehicle Collision,Front,Major Damage,Fire,CA,Christopherport,18.0,3.0,2.0,5.0,Yes,7502.12,13961.08,N
+POL116132,MI,300.0,1212.75,69.0,MALE,College,Engineer,yachting,2025-07-21,Single Vehicle Collision,Side,Total Loss,Ambulance,FL,Elizabethtown,9.0,4.0,2.0,4.0,Yes,7817.86,11265.46,N
+POL114844,IL,400.0,1108.58,23.0,MALE,Masters,Technician,yachting,2024-07-20,Vehicle Theft,Unknown,Minor Damage,Ambulance,MI,South Michael,11.0,3.0,2.0,5.0,No,16263.79,19487.14,N
+POL127770,FL,400.0,700.91,54.0,FEMALE,College,Lawyer,paintball,2024-05-29,Parked Car,Rear,Minor Damage,Fire,CA,Kevinchester,14.0,2.0,1.0,5.0,No,1698.69,1855.24,N
+POL104894,OH,500.0,1088.23,54.0,FEMALE,College,Manager,paintball,2024-02-22,Multi-vehicle Collision,Rear,Major Damage,Fire,CA,South Pamelamouth,15.0,3.0,2.0,3.0,Yes,6495.59,11929.53,N
+POL121982,NC,600.0,1054.2,49.0,OTHER,College,Lawyer,yachting,2024-08-23,Parked Car,Side,Major Damage,,CA,Robertstad,22.0,4.0,4.0,5.0,Yes,10364.3,20072.72,N
+POL119314,CA,300.0,1181.9,38.0,OTHER,College,Technician,paintball,2025-06-24,Single Vehicle Collision,Unknown,Total Loss,,PA,Cassidymouth,17.0,1.0,2.0,5.0,No,16128.95,19358.01,N
+POL110413,OH,500.0,996.32,21.0,MALE,Masters,Engineer,paintball,2023-12-31,Parked Car,Front,Major Damage,Police,TX,Eriktown,23.0,1.0,3.0,5.0,Yes,10233.34,11844.71,N
+POL124718,PA,800.0,986.92,36.0,FEMALE,Masters,Lawyer,movies,2024-09-30,Vehicle Theft,Front,Major Damage,Fire,IL,Michaelmouth,12.0,2.0,3.0,4.0,No,22890.1,21806.05,Y
+POL103707,TX,300.0,633.1,40.0,FEMALE,PhD,Doctor,movies,2024-03-12,Multi-vehicle Collision,Unknown,Minor Damage,,FL,East Kenneth,9.0,4.0,0.0,5.0,Yes,10081.27,13506.9,N
+POL100210,MI,1000.0,1246.25,35.0,MALE,Masters,Technician,hiking,2025-05-14,Parked Car,Rear,Major Damage,,FL,North Matthewtown,18.0,3.0,1.0,2.0,Yes,10913.61,9101.55,N
+POL117870,IL,800.0,1103.79,27.0,MALE,Masters,Lawyer,movies,2025-10-15,Vehicle Theft,Unknown,Major Damage,Police,IL,Pettyshire,9.0,4.0,2.0,2.0,No,610.62,1023.27,N
+POL102918,OH,200.0,1167.24,29.0,OTHER,College,Lawyer,camping,2024-02-11,Single Vehicle Collision,Rear,Minor Damage,Police,FL,South Thomas,8.0,2.0,0.0,2.0,No,12305.22,19232.89,N
+POL109635,FL,300.0,946.02,49.0,OTHER,Masters,Engineer,yachting,2024-08-05,Parked Car,Unknown,Total Loss,Fire,CA,New Howard,16.0,2.0,3.0,2.0,No,2273.11,3987.09,N
+POL129208,MI,300.0,1470.7,61.0,OTHER,College,Manager,yachting,2024-01-17,Single Vehicle Collision,Side,Major Damage,Fire,FL,Richardsonview,19.0,4.0,1.0,3.0,Yes,10643.55,10886.82,N
+POL111020,PA,200.0,1124.16,38.0,OTHER,College,Technician,camping,2024-05-18,Parked Car,Front,Total Loss,Police,NC,West Michael,23.0,1.0,4.0,1.0,Yes,9986.52,17263.78,N
+POL126563,FL,300.0,1069.94,55.0,OTHER,Masters,Technician,movies,2025-05-18,Single Vehicle Collision,Front,Total Loss,Ambulance,NC,Jacksonton,18.0,2.0,2.0,4.0,Yes,25048.4,24201.27,N
+POL128702,FL,300.0,1336.33,56.0,MALE,College,Engineer,hiking,2024-05-16,Vehicle Theft,Front,Total Loss,,OH,Buckleychester,8.0,2.0,2.0,4.0,No,20031.04,24600.88,N
+POL126906,PA,600.0,950.56,24.0,FEMALE,High School,Sales,chess,2024-02-19,Vehicle Theft,Rear,Minor Damage,Fire,IL,South Sherryberg,21.0,1.0,2.0,0.0,No,4549.88,3994.14,Y
+POL107663,NY,800.0,1399.49,68.0,OTHER,Masters,Clerk,yachting,2025-05-04,Parked Car,Side,Total Loss,Ambulance,CA,Jenkinsfurt,5.0,3.0,4.0,4.0,Yes,7594.55,9257.76,N
+POL116067,IL,800.0,854.32,25.0,MALE,High School,Clerk,movies,2025-05-15,Parked Car,Unknown,Total Loss,Fire,TX,East Catherine,22.0,1.0,3.0,3.0,No,18446.5,23644.33,N
+POL105222,IL,800.0,817.47,74.0,MALE,College,Sales,hiking,2025-03-21,Multi-vehicle Collision,Rear,Major Damage,Ambulance,PA,Tylerhaven,22.0,4.0,2.0,3.0,Yes,11167.01,14783.2,N
+POL112793,NC,700.0,628.73,23.0,MALE,High School,Manager,reading,2024-11-26,Parked Car,Rear,Major Damage,Police,TX,West Cathy,12.0,2.0,3.0,5.0,No,10923.24,13653.78,N
+POL107508,PA,1000.0,868.3,73.0,MALE,College,Teacher,camping,2024-05-28,Single Vehicle Collision,Side,Major Damage,Ambulance,GA,East Sabrina,21.0,4.0,0.0,0.0,Yes,9620.18,15277.28,N
+POL119460,GA,300.0,706.62,29.0,OTHER,PhD,Technician,chess,2025-02-24,Single Vehicle Collision,Unknown,Minor Damage,,CA,Loveside,17.0,2.0,2.0,4.0,No,16343.91,17727.73,Y
+POL120091,NC,200.0,914.91,73.0,FEMALE,College,Engineer,paintball,2025-05-14,Vehicle Theft,Front,Major Damage,,PA,Lake Eric,23.0,2.0,4.0,0.0,Yes,15378.49,14975.42,Y
+POL112528,PA,300.0,898.83,36.0,OTHER,High School,Technician,chess,2023-11-12,Vehicle Theft,Unknown,Major Damage,,NY,Jasonchester,19.0,4.0,2.0,1.0,Yes,891.98,1113.32,N
+POL105226,PA,1000.0,606.82,40.0,FEMALE,High School,Lawyer,chess,2024-09-16,Single Vehicle Collision,Unknown,Major Damage,Ambulance,OH,Port Lawrenceland,17.0,3.0,0.0,3.0,No,6472.53,5670.92,N
+POL116162,CA,300.0,1314.4,43.0,FEMALE,High School,Sales,movies,2025-09-04,Multi-vehicle Collision,Side,Major Damage,,NC,Lake Miranda,15.0,2.0,0.0,4.0,Yes,1605.93,3187.51,N
+POL128569,CA,700.0,1438.01,40.0,OTHER,Masters,Clerk,movies,2024-04-30,Parked Car,Rear,Major Damage,Fire,CA,Chapmanhaven,14.0,4.0,4.0,1.0,Yes,9839.93,15856.89,N
+POL121920,GA,700.0,1427.36,37.0,FEMALE,Masters,Technician,paintball,2023-12-06,Vehicle Theft,Side,Minor Damage,Ambulance,OH,Port Josephhaven,8.0,1.0,1.0,1.0,No,5117.27,7190.15,N
+POL111275,MI,300.0,1091.21,43.0,OTHER,High School,Clerk,hiking,2025-05-16,Multi-vehicle Collision,Front,Total Loss,,IL,Lake Latasha,7.0,3.0,0.0,3.0,No,10897.55,13393.66,N
+POL105511,NY,800.0,1246.71,38.0,OTHER,PhD,Manager,paintball,2024-05-05,Parked Car,Rear,Total Loss,Fire,TX,New Phillipfurt,16.0,1.0,2.0,5.0,No,1187.74,1512.07,N
+POL128567,GA,1000.0,642.94,73.0,OTHER,High School,Clerk,paintball,2024-11-16,Vehicle Theft,Front,Minor Damage,Ambulance,NC,Wagnerchester,11.0,2.0,0.0,0.0,No,9641.65,12820.94,N
+POL123975,PA,1000.0,1424.62,75.0,FEMALE,Masters,Manager,chess,2024-12-14,Single Vehicle Collision,Side,Major Damage,Police,CA,Kristinmouth,11.0,4.0,0.0,5.0,Yes,7040.41,13173.52,N
+POL100048,MI,601.0203886242336,1274.1232676291088,48.11890459583457,MALE,Masters,Teacher,movies,2024-12-14,Parked Car,Front,Total Loss,Police,MI,Billychester,16.953517307026953,0.9697843589877724,3.9958429705577703,2.977608904840067,No,12314.163778102638,11053.75572607754,N
+POL126179,MI,300.0,1090.77,30.0,OTHER,Masters,Technician,camping,2025-11-06,Parked Car,Side,Major Damage,Police,NY,North Patrickport,13.0,3.0,3.0,1.0,Yes,18069.83,19449.19,N
+POL107112,OH,500.0,784.04,67.0,MALE,PhD,Clerk,hiking,2025-10-03,Parked Car,Front,Total Loss,Ambulance,MI,Hensonfort,5.0,2.0,0.0,5.0,No,13496.03,16020.11,N
+POL109397,GA,500.0,1044.64,69.0,FEMALE,College,Lawyer,hiking,2024-06-18,Parked Car,Unknown,Minor Damage,Police,NC,Brianview,18.0,1.0,1.0,0.0,No,4237.92,3661.75,N
+POL125248,FL,700.0,1324.5,68.0,OTHER,Masters,Sales,yachting,2024-06-03,Vehicle Theft,Front,Total Loss,,NY,Kellychester,2.0,2.0,4.0,2.0,No,11556.33,15099.8,N
+POL120639,TX,702.2220915352441,769.5531796447947,28.791956635697733,OTHER,High School,Teacher,paintball,2024-01-02,Single Vehicle Collision,Unknown,Total Loss,Ambulance,GA,Ashleyborough,0.0281933690689931,0.9958305773862746,-0.0143976691840746,0.9976905074776644,Yes,18111.53723550695,19212.912275277733,N
+POL110099,OH,400.0,736.29,56.0,FEMALE,College,Manager,reading,2024-12-19,Vehicle Theft,Front,Total Loss,Fire,OH,Port Kathyville,15.0,4.0,0.0,4.0,Yes,14712.1,12613.99,N
+POL114800,GA,500.0,743.88,71.0,OTHER,High School,Lawyer,camping,2024-08-11,Multi-vehicle Collision,Unknown,Total Loss,Ambulance,PA,South Krystalmouth,21.0,3.0,3.0,5.0,Yes,422.7,822.58,N
+POL124877,FL,1000.0,845.35,33.0,OTHER,Masters,Teacher,chess,2025-01-30,Single Vehicle Collision,Side,Total Loss,Ambulance,FL,Watkinsfurt,10.0,1.0,1.0,3.0,Yes,8751.05,13615.98,N
+POL106453,IL,600.0,861.8,33.0,OTHER,College,Clerk,chess,2024-06-17,Single Vehicle Collision,Rear,Total Loss,Ambulance,MI,Wrightton,18.0,1.0,0.0,2.0,No,10941.36,20780.29,N
+POL102602,MI,400.0,956.3,34.0,FEMALE,High School,Technician,yachting,2023-12-01,Parked Car,Front,Major Damage,,GA,Rodriguezburgh,0.0,2.0,0.0,1.0,No,16830.51,15327.06,N
+POL102943,IL,600.0,1197.5,73.0,FEMALE,College,Clerk,movies,2024-07-05,Multi-vehicle Collision,Front,Major Damage,Police,FL,Perrybury,19.0,4.0,4.0,1.0,Yes,20816.44,21524.63,N
+POL116337,MI,300.0,1378.2,24.0,OTHER,Masters,Sales,reading,2025-09-07,Single Vehicle Collision,Rear,Major Damage,Police,FL,Port Angelica,9.0,2.0,1.0,0.0,Yes,8117.12,13320.38,N
+POL126662,FL,700.0,1162.56,39.0,FEMALE,Masters,Clerk,hiking,2025-06-04,Parked Car,Side,Major Damage,Ambulance,NY,Thomastown,21.0,4.0,0.0,0.0,No,9557.18,16597.65,N
+POL112659,FL,600.0,977.84,68.0,MALE,College,Teacher,movies,2024-11-13,Parked Car,Rear,Total Loss,Ambulance,CA,West Briantown,12.0,4.0,0.0,2.0,Yes,6247.7,8133.14,N
+POL114564,NY,400.0,920.42,39.0,OTHER,High School,Clerk,chess,2025-01-25,Parked Car,Side,Minor Damage,,GA,New Dawnfurt,21.0,2.0,3.0,2.0,Yes,16355.14,22482.16,N
+POL124735,NY,200.0,1133.76,32.0,FEMALE,PhD,Clerk,camping,2025-09-16,Single Vehicle Collision,Rear,Minor Damage,,FL,Mcneilland,4.0,3.0,4.0,1.0,Yes,4479.7,6902.59,N
+POL108034,NY,200.87653961460748,1206.84521002746,72.91758659371133,FEMALE,Masters,Lawyer,camping,2025-02-13,Single Vehicle Collision,Front,Minor Damage,Police,FL,North Carlmouth,8.919416386030925,4.001335998880364,4.005984732961193,0.0161856602534955,No,11875.473756185467,22548.579883812472,N
+POL112804,GA,600.0,890.78,53.0,MALE,PhD,Manager,movies,2025-08-23,Multi-vehicle Collision,Unknown,Minor Damage,,MI,Port Dennisview,1.0,3.0,3.0,3.0,Yes,26444.12,23414.68,Y
+POL106633,OH,400.0,903.01,18.0,MALE,Masters,Technician,yachting,2025-07-27,Single Vehicle Collision,Rear,Major Damage,Fire,IL,Thompsonland,16.0,1.0,2.0,3.0,No,3492.79,5602.19,N
+POL103776,TX,500.0,879.02,65.0,OTHER,PhD,Doctor,yachting,2024-01-18,Multi-vehicle Collision,Front,Major Damage,Police,FL,Ericberg,11.0,3.0,0.0,0.0,No,2335.67,1974.37,N
+POL129444,MI,700.0,862.79,20.0,MALE,Masters,Engineer,chess,2024-08-30,Single Vehicle Collision,Rear,Minor Damage,,TX,Josephton,1.0,4.0,3.0,1.0,Yes,17819.64,19979.7,N
+POL108494,PA,200.0,790.3,56.0,MALE,PhD,Technician,movies,2024-06-16,Single Vehicle Collision,Unknown,Major Damage,Ambulance,NC,East Juanville,2.0,1.0,4.0,4.0,Yes,13217.05,22144.12,N
+POL123794,NC,800.0,1284.7,54.0,OTHER,Masters,Teacher,camping,2024-01-26,Multi-vehicle Collision,Front,Major Damage,Fire,NC,South Gary,2.0,1.0,0.0,0.0,Yes,22436.04,23765.69,N
+POL122784,NY,400.0,1039.66,31.0,OTHER,Masters,Manager,chess,2024-08-31,Multi-vehicle Collision,Unknown,Minor Damage,Police,NC,West Carolynborough,20.0,4.0,2.0,3.0,Yes,6820.54,10804.55,N
+POL110676,NY,400.0,1489.56,29.0,OTHER,College,Lawyer,movies,2024-02-28,Parked Car,Rear,Minor Damage,Fire,NY,Campbellchester,15.0,2.0,1.0,1.0,Yes,5627.17,8167.35,N
+POL122234,IL,800.0,668.48,29.0,MALE,College,Engineer,chess,2024-05-04,Multi-vehicle Collision,Front,Total Loss,Police,NY,Port Joshua,3.0,1.0,4.0,1.0,Yes,20517.5,19689.3,N
+POL126427,CA,800.0,1413.53,54.0,MALE,College,Lawyer,reading,2024-09-10,Vehicle Theft,Rear,Major Damage,Fire,PA,Williamsstad,2.0,3.0,2.0,0.0,Yes,7317.43,12499.1,N
+POL129147,CA,400.0,1320.29,58.0,MALE,Masters,Manager,yachting,2024-11-18,Parked Car,Unknown,Total Loss,,NY,Mitchellhaven,7.0,4.0,4.0,5.0,No,3469.9,3152.93,N
+POL118392,TX,600.0,788.79,42.0,OTHER,Masters,Clerk,movies,2025-03-01,Multi-vehicle Collision,Side,Total Loss,Ambulance,NY,New Ginahaven,6.0,1.0,0.0,1.0,Yes,694.39,1227.56,N
+POL116601,MI,600.0,1416.01,68.0,FEMALE,High School,Engineer,movies,2025-01-30,Single Vehicle Collision,Unknown,Minor Damage,Ambulance,FL,New Sandrashire,19.0,1.0,4.0,3.0,No,7321.99,10421.96,N
+POL110630,MI,700.0,1221.97,19.0,FEMALE,High School,Technician,reading,2025-10-14,Single Vehicle Collision,Front,Major Damage,Police,NY,East Michaelview,19.0,2.0,0.0,4.0,Yes,12304.0,12226.06,N
+POL127253,TX,1000.0,1409.5,45.0,OTHER,College,Engineer,movies,2024-06-24,Single Vehicle Collision,Front,Total Loss,Ambulance,CA,Andersontown,17.0,4.0,0.0,3.0,Yes,9134.2,10652.67,N
+POL106502,NC,500.0,1418.09,18.0,FEMALE,High School,Doctor,reading,2025-01-26,Multi-vehicle Collision,Unknown,Total Loss,Ambulance,NC,West Samantha,22.0,4.0,4.0,0.0,Yes,3693.07,5943.95,N
+POL110297,NC,1000.0,1142.89,75.0,OTHER,PhD,Sales,chess,2025-09-24,Single Vehicle Collision,Unknown,Total Loss,Police,MI,South Alexandriastad,23.0,3.0,1.0,0.0,Yes,3651.01,5801.19,N
+POL104235,MI,1000.0,634.15,74.0,MALE,College,Teacher,movies,2025-08-29,Multi-vehicle Collision,Side,Major Damage,Police,MI,Port Rachelborough,12.0,1.0,0.0,4.0,No,12656.89,12221.09,N
+POL122599,NC,1000.0,685.68,45.0,FEMALE,High School,Manager,camping,2024-04-24,Parked Car,Side,Minor Damage,Police,NC,East Colinberg,18.0,3.0,1.0,4.0,No,11126.43,16264.68,N
+POL124073,CA,600.0,1149.58,23.0,FEMALE,High School,Lawyer,movies,2024-10-29,Parked Car,Rear,Total Loss,,NC,North Benjaminshire,13.0,3.0,0.0,2.0,No,12630.59,11434.18,Y
+POL122050,CA,800.0,715.48,49.0,FEMALE,High School,Lawyer,hiking,2025-07-14,Single Vehicle Collision,Front,Major Damage,,NY,Dyerstad,19.0,1.0,3.0,5.0,Yes,13906.62,20271.03,N
+POL107748,GA,200.0,600.88,73.0,MALE,High School,Lawyer,chess,2025-05-16,Single Vehicle Collision,Front,Major Damage,,CA,South Jamieborough,11.0,1.0,2.0,4.0,Yes,2807.13,4514.41,N
+POL121681,MI,400.0,1499.84,70.0,FEMALE,Masters,Engineer,hiking,2024-06-05,Single Vehicle Collision,Front,Minor Damage,,IL,Palmerfort,9.0,4.0,2.0,5.0,Yes,6017.39,11682.27,N
+POL123042,NY,400.0,1180.55,75.0,OTHER,High School,Manager,chess,2025-03-22,Multi-vehicle Collision,Unknown,Major Damage,,OH,South Sergio,0.0,2.0,4.0,5.0,No,14198.26,23073.29,N
+POL123089,MI,500.0,666.28,67.0,OTHER,Masters,Technician,hiking,2024-12-29,Multi-vehicle Collision,Side,Major Damage,,IL,South Michelle,8.0,4.0,1.0,1.0,Yes,16314.61,21227.11,N
+POL100273,CA,800.0,989.18,57.0,MALE,Masters,Lawyer,camping,2024-03-04,Multi-vehicle Collision,Rear,Total Loss,Ambulance,TX,Rebeccaville,15.0,1.0,2.0,5.0,Yes,19201.38,20592.26,N
+POL108815,NC,600.0,1028.89,74.0,MALE,College,Sales,hiking,2024-07-12,Parked Car,Front,Total Loss,,IL,Lisashire,7.0,2.0,1.0,4.0,No,8370.63,11190.34,N
+POL106341,TX,400.0,1140.66,45.0,MALE,College,Teacher,yachting,2025-01-05,Single Vehicle Collision,Rear,Total Loss,Fire,IL,Port Gerald,12.0,3.0,2.0,1.0,Yes,9406.44,11726.49,N
+POL119562,CA,600.0,1131.62,18.0,OTHER,High School,Clerk,camping,2024-04-08,Vehicle Theft,Side,Minor Damage,Fire,GA,New Aaronton,21.0,4.0,0.0,4.0,Yes,13839.61,11692.14,Y
+POL129970,OH,700.0,1079.43,73.0,OTHER,PhD,Technician,movies,2023-12-01,Single Vehicle Collision,Rear,Major Damage,,NY,Westchester,21.0,3.0,4.0,4.0,No,21491.09,21843.1,Y
+POL103154,IL,700.0,644.86,36.0,FEMALE,Masters,Doctor,hiking,2025-04-11,Vehicle Theft,Front,Total Loss,Fire,GA,West Samanthaberg,15.0,4.0,0.0,2.0,Yes,6581.69,9787.15,N
+POL126700,GA,400.0,805.85,58.0,FEMALE,Masters,Technician,chess,2024-11-03,Parked Car,Rear,Major Damage,Ambulance,OH,Jennifermouth,20.0,1.0,3.0,1.0,Yes,14873.62,21887.1,N
+POL114762,PA,400.0,1300.14,35.0,FEMALE,PhD,Lawyer,camping,2024-12-18,Parked Car,Unknown,Total Loss,Ambulance,NY,Doyleton,3.0,1.0,2.0,1.0,Yes,10820.13,17793.66,N
+POL110217,NC,700.0,1279.11,53.0,OTHER,High School,Engineer,yachting,2024-01-31,Vehicle Theft,Side,Minor Damage,Police,TX,Richardstad,5.0,1.0,3.0,5.0,Yes,5934.68,5009.96,N
+POL111351,CA,401.5370196210413,947.0021985687712,17.99146582142093,FEMALE,Masters,Sales,camping,2025-03-09,Single Vehicle Collision,Unknown,Minor Damage,Police,CA,Lake Timmouth,-0.043831319626882,0.9963622765826536,2.987891898192821,4.022093045757669,Yes,5571.688594990389,9571.748909991917,N
+POL119271,MI,500.0,1075.47,31.0,MALE,Masters,Technician,yachting,2024-06-18,Single Vehicle Collision,Unknown,Total Loss,Police,FL,New Traceybury,22.0,4.0,1.0,1.0,Yes,12030.44,20870.74,N
+POL119957,NY,600.0,1458.25,25.0,OTHER,College,Technician,hiking,2024-04-03,Parked Car,Rear,Major Damage,Fire,OH,Jamiehaven,18.0,3.0,3.0,5.0,No,6198.05,7595.72,N
+POL103698,PA,500.0,867.53,51.0,MALE,College,Clerk,movies,2024-04-05,Vehicle Theft,Unknown,Total Loss,Ambulance,PA,Port Brittany,3.0,1.0,1.0,5.0,No,14415.26,20956.37,N
+POL116605,FL,800.0,1352.48,25.0,FEMALE,Masters,Sales,movies,2025-03-19,Multi-vehicle Collision,Unknown,Total Loss,,PA,Hernandezborough,12.0,3.0,4.0,3.0,No,5643.71,11249.91,N
+POL117023,MI,300.0,923.28,43.0,FEMALE,PhD,Engineer,movies,2025-04-08,Multi-vehicle Collision,Front,Minor Damage,Ambulance,MI,Smithton,12.0,3.0,3.0,4.0,No,22829.57,22854.18,N
+POL119525,FL,800.0,1474.51,38.0,OTHER,College,Engineer,yachting,2023-11-22,Multi-vehicle Collision,Front,Major Damage,,OH,North Jennifer,3.0,1.0,1.0,5.0,Yes,2605.63,4162.47,N
+POL112202,FL,400.0,1422.49,18.0,OTHER,High School,Clerk,hiking,2025-09-11,Vehicle Theft,Front,Total Loss,Police,IL,Woodsmouth,13.0,2.0,3.0,3.0,No,4475.78,5629.47,Y
+POL127722,GA,400.0,1001.37,41.0,FEMALE,Masters,Teacher,hiking,2025-06-28,Parked Car,Side,Major Damage,Fire,NY,Adamshire,14.0,4.0,2.0,4.0,No,19849.58,18854.03,N
+POL122368,IL,200.0,995.55,73.0,OTHER,PhD,Engineer,movies,2025-01-07,Single Vehicle Collision,Front,Total Loss,,NC,Ryanberg,11.0,1.0,0.0,4.0,No,11556.29,16779.61,N
+POL110673,OH,200.0,1254.77,19.0,OTHER,High School,Sales,chess,2024-10-28,Multi-vehicle Collision,Rear,Major Damage,,NC,Reedstad,14.0,4.0,4.0,5.0,Yes,3905.06,4918.82,Y
+POL126827,NC,1000.0,786.06,34.0,MALE,PhD,Engineer,paintball,2024-08-27,Multi-vehicle Collision,Side,Minor Damage,Police,MI,Lake Michaelchester,12.0,4.0,1.0,3.0,No,16010.92,17127.02,N
+POL112387,GA,700.0,674.69,44.0,FEMALE,PhD,Doctor,movies,2025-01-13,Multi-vehicle Collision,Front,Total Loss,Ambulance,MI,Ryanport,10.0,4.0,3.0,5.0,Yes,11138.7,15033.68,N
+POL105107,NY,700.0,1359.37,52.0,FEMALE,Masters,Sales,reading,2024-10-15,Parked Car,Unknown,Major Damage,Fire,MI,Jessicaburgh,10.0,4.0,3.0,5.0,Yes,3121.96,3527.06,N
+POL105160,NC,600.0,695.07,71.0,MALE,High School,Engineer,reading,2024-03-28,Multi-vehicle Collision,Unknown,Minor Damage,Ambulance,NY,North Annetteburgh,12.0,4.0,0.0,2.0,No,12188.03,13577.21,N
+POL123090,GA,700.0,661.62,69.0,FEMALE,College,Teacher,camping,2024-11-08,Parked Car,Side,Minor Damage,,TX,West Travisfort,21.0,3.0,0.0,3.0,No,3153.09,5830.1,N
+POL109402,GA,700.0,778.79,36.0,FEMALE,College,Lawyer,hiking,2025-06-28,Multi-vehicle Collision,Side,Total Loss,,NY,South Kimberly,23.0,1.0,3.0,1.0,Yes,11487.42,17484.1,N
+POL125768,NC,500.0,1152.04,23.0,MALE,PhD,Technician,chess,2025-06-28,Vehicle Theft,Front,Total Loss,Fire,TX,Kennethport,14.0,1.0,1.0,1.0,Yes,14084.69,22079.88,N
+POL118041,TX,700.0,984.96,27.0,FEMALE,Masters,Teacher,paintball,2024-12-16,Multi-vehicle Collision,Unknown,Total Loss,,IL,Weaverchester,4.0,3.0,0.0,3.0,No,5387.16,9571.09,N
+POL102383,GA,800.0,1270.47,39.0,FEMALE,College,Sales,camping,2024-06-25,Parked Car,Side,Major Damage,Fire,TX,Port Timothy,6.0,1.0,2.0,3.0,No,8245.05,15627.78,N
+POL106390,FL,200.0,1454.5,67.0,FEMALE,College,Clerk,camping,2023-11-09,Multi-vehicle Collision,Unknown,Total Loss,Ambulance,PA,North Veronica,2.0,3.0,0.0,3.0,Yes,22333.09,18829.93,N
+POL126137,NY,400.0,1058.88,29.0,OTHER,Masters,Engineer,camping,2025-06-21,Multi-vehicle Collision,Front,Minor Damage,Ambulance,MI,Port Michaeltown,15.0,1.0,4.0,5.0,Yes,1703.62,2137.03,N
+POL110325,FL,800.0,1469.19,40.0,MALE,PhD,Sales,hiking,2023-12-13,Single Vehicle Collision,Rear,Total Loss,,NY,South Melissa,9.0,3.0,0.0,5.0,No,8238.29,11219.88,N
+POL129926,TX,700.0,1489.27,57.0,MALE,High School,Technician,movies,2024-03-31,Single Vehicle Collision,Front,Minor Damage,Ambulance,IL,East Donaldtown,5.0,2.0,0.0,1.0,No,4128.64,3820.02,N
+POL112092,TX,500.0,1187.09,67.0,MALE,PhD,Lawyer,reading,2025-10-19,Parked Car,Side,Minor Damage,Fire,OH,Stephaniefurt,16.0,4.0,3.0,0.0,Yes,24477.86,21647.62,Y
+POL120989,MI,300.0,1364.12,73.0,MALE,College,Doctor,paintball,2024-01-04,Vehicle Theft,Side,Minor Damage,Police,NC,Hoffmanview,1.0,1.0,0.0,5.0,No,9480.08,15358.24,N
+POL126941,PA,400.0,707.98,52.0,MALE,PhD,Technician,paintball,2023-12-06,Vehicle Theft,Side,Minor Damage,Police,OH,Lake Jerryshire,10.0,1.0,2.0,4.0,No,21172.24,21322.84,N
+POL109027,MI,500.0,1284.27,45.0,MALE,PhD,Technician,camping,2024-08-10,Single Vehicle Collision,Side,Minor Damage,Ambulance,FL,East Jodiland,13.0,3.0,3.0,3.0,Yes,17993.27,18829.1,N
+POL109632,IL,500.0,1083.81,48.0,FEMALE,College,Manager,camping,2025-02-16,Single Vehicle Collision,Rear,Total Loss,,CA,Hernandezchester,17.0,4.0,1.0,0.0,Yes,2872.71,4470.58,N
+POL122529,IL,1000.0,1372.4,73.0,OTHER,College,Sales,hiking,2024-10-21,Multi-vehicle Collision,Side,Total Loss,Fire,GA,North Angelafort,7.0,2.0,4.0,4.0,Yes,13359.27,15571.11,N
+POL105925,GA,800.0,970.82,19.0,FEMALE,College,Technician,yachting,2025-04-29,Single Vehicle Collision,Front,Total Loss,,IL,Daviesville,8.0,3.0,1.0,4.0,Yes,22479.53,19881.34,Y
+POL123557,IL,1000.0,1442.35,25.0,FEMALE,PhD,Manager,hiking,2025-08-18,Parked Car,Side,Major Damage,,PA,North Audreyberg,15.0,4.0,4.0,1.0,No,6918.17,13738.29,N
+POL105199,OH,700.0,1225.7,53.0,FEMALE,College,Clerk,chess,2025-06-24,Vehicle Theft,Side,Major Damage,,OH,Crawfordstad,18.0,3.0,4.0,1.0,No,8777.48,17222.41,N
+POL127875,MI,700.0,831.09,34.0,MALE,Masters,Doctor,hiking,2024-08-24,Parked Car,Rear,Total Loss,Police,NY,Oliviaport,2.0,1.0,2.0,0.0,Yes,7271.98,10346.12,N
+POL106663,NC,800.0,889.85,37.0,MALE,PhD,Clerk,reading,2024-02-12,Vehicle Theft,Unknown,Minor Damage,Fire,TX,East Susanville,16.0,3.0,4.0,2.0,Yes,6172.19,8941.73,N
+POL123819,FL,500.0,1394.95,50.0,MALE,High School,Sales,yachting,2024-12-10,Vehicle Theft,Front,Major Damage,Police,IL,Sarahport,17.0,2.0,1.0,0.0,Yes,12625.63,16700.58,N
+POL105504,CA,400.0,992.49,25.0,OTHER,Masters,Teacher,camping,2025-10-04,Parked Car,Rear,Major Damage,Police,NY,Annetteside,13.0,4.0,4.0,3.0,Yes,4988.14,7134.71,N
+POL115772,NY,300.0,1455.79,62.0,OTHER,College,Sales,paintball,2025-02-25,Multi-vehicle Collision,Rear,Minor Damage,Fire,NC,South Jon,10.0,4.0,0.0,0.0,No,842.66,1044.8,N
+POL101731,NC,600.0,958.51,28.0,FEMALE,High School,Sales,camping,2025-08-15,Single Vehicle Collision,Side,Minor Damage,Fire,TX,Davidfurt,16.0,4.0,1.0,0.0,Yes,24371.13,24546.6,N
+POL103122,NY,300.0,1067.47,27.0,FEMALE,PhD,Clerk,chess,2023-12-17,Multi-vehicle Collision,Rear,Major Damage,Fire,PA,Rogersland,11.0,4.0,4.0,1.0,Yes,5146.19,4679.3,N
+POL126975,NC,600.0,1397.32,49.0,FEMALE,PhD,Doctor,yachting,2024-10-18,Vehicle Theft,Unknown,Major Damage,Police,CA,Lake Emily,5.0,3.0,3.0,3.0,No,14400.79,21596.57,N
+POL101118,OH,700.0,892.75,46.0,FEMALE,High School,Clerk,movies,2025-01-05,Single Vehicle Collision,Rear,Total Loss,Fire,NC,Johnstad,2.0,1.0,0.0,3.0,Yes,16431.03,14729.95,N
+POL119553,FL,200.0,1298.95,45.0,MALE,PhD,Technician,movies,2024-11-14,Multi-vehicle Collision,Rear,Minor Damage,,CA,North John,16.0,3.0,2.0,3.0,Yes,6721.38,8226.25,N
+POL120935,IL,700.0,1061.53,48.0,FEMALE,Masters,Sales,reading,2024-07-10,Vehicle Theft,Unknown,Total Loss,,FL,North Kristi,11.0,4.0,2.0,1.0,Yes,3357.14,5640.68,N
+POL118495,TX,600.0,900.08,41.0,OTHER,College,Teacher,movies,2024-01-31,Multi-vehicle Collision,Front,Total Loss,Fire,FL,Heatherburgh,12.0,4.0,1.0,4.0,Yes,7511.02,10687.04,N
+POL121076,CA,400.0,1084.54,71.0,OTHER,PhD,Sales,chess,2024-05-07,Single Vehicle Collision,Side,Major Damage,Ambulance,OH,Jordanbury,2.0,1.0,3.0,5.0,Yes,14031.1,14818.75,N
+POL121557,TX,1000.0,1398.66,30.0,MALE,High School,Manager,paintball,2024-04-22,Parked Car,Side,Minor Damage,Ambulance,PA,Samanthaside,4.0,3.0,1.0,3.0,Yes,11356.39,11588.84,N
+POL126605,PA,800.0,625.96,57.0,FEMALE,College,Manager,paintball,2024-06-13,Multi-vehicle Collision,Rear,Total Loss,Fire,FL,Emilymouth,3.0,2.0,0.0,0.0,Yes,3275.69,4168.78,N
+POL115403,OH,400.0,1260.4,60.0,FEMALE,Masters,Lawyer,reading,2025-08-26,Vehicle Theft,Unknown,Major Damage,Police,TX,West Julia,3.0,3.0,2.0,4.0,Yes,2481.57,3334.69,N
+POL124518,MI,500.0,1101.76,60.0,OTHER,Masters,Technician,chess,2025-09-03,Vehicle Theft,Front,Major Damage,,TX,Davidtown,14.0,4.0,2.0,3.0,No,12020.3,18356.3,N
+POL127307,OH,600.0,1019.74,70.0,OTHER,Masters,Teacher,paintball,2024-09-06,Vehicle Theft,Front,Major Damage,Ambulance,OH,Martinezburgh,13.0,1.0,0.0,1.0,No,13443.8,18465.51,N
+POL100457,NY,300.0,1149.22,22.0,MALE,College,Clerk,yachting,2023-12-10,Parked Car,Side,Major Damage,Fire,NC,New Pamelafort,15.0,1.0,1.0,3.0,Yes,18358.75,23911.39,N
+POL122866,NC,500.0,1032.46,69.0,OTHER,PhD,Sales,chess,2024-01-04,Multi-vehicle Collision,Side,Total Loss,Ambulance,NY,North Anthony,10.0,4.0,0.0,5.0,No,6811.23,11596.52,N
+POL115483,NY,400.0,710.39,53.0,MALE,PhD,Doctor,movies,2025-11-01,Vehicle Theft,Rear,Minor Damage,Police,OH,Smithside,4.0,2.0,4.0,5.0,No,9218.06,16876.85,N
+POL118488,TX,1000.0,800.31,25.0,OTHER,Masters,Lawyer,yachting,2024-08-29,Single Vehicle Collision,Side,Total Loss,Fire,TX,Lake Joshua,11.0,1.0,3.0,5.0,No,7980.93,11751.26,Y
+POL118815,FL,500.0,1395.59,65.0,MALE,Masters,Clerk,paintball,2025-05-30,Single Vehicle Collision,Unknown,Major Damage,,IL,Smithbury,2.0,3.0,2.0,3.0,No,14731.89,13586.99,N
+POL104636,NY,400.0,955.88,35.0,OTHER,High School,Lawyer,chess,2025-05-28,Parked Car,Rear,Total Loss,Fire,IL,Sandramouth,5.0,1.0,2.0,1.0,Yes,22227.57,23922.74,N
+POL117595,MI,600.0,1047.01,34.0,FEMALE,Masters,Teacher,hiking,2024-07-19,Single Vehicle Collision,Front,Minor Damage,Fire,NC,New Angela,20.0,3.0,4.0,5.0,No,12733.65,10619.91,N
+POL126301,GA,600.0,857.24,59.0,MALE,PhD,Engineer,camping,2024-08-20,Vehicle Theft,Side,Minor Damage,Ambulance,TX,East Petershire,22.0,1.0,1.0,5.0,No,11457.64,19399.92,N
+POL103208,NY,400.0,766.15,75.0,OTHER,PhD,Technician,yachting,2025-02-12,Vehicle Theft,Rear,Minor Damage,Ambulance,GA,Nguyenbury,5.0,2.0,1.0,4.0,Yes,12644.35,10793.79,N
+POL102885,OH,300.0,1009.93,33.0,MALE,College,Technician,hiking,2025-06-23,Single Vehicle Collision,Unknown,Major Damage,Police,OH,Gabrielaland,15.0,1.0,2.0,4.0,No,11345.85,14271.74,N
+POL123651,NC,500.0,1211.36,73.0,FEMALE,PhD,Teacher,movies,2024-06-28,Single Vehicle Collision,Side,Total Loss,Police,CA,Martinport,20.0,4.0,4.0,3.0,Yes,21736.9,19520.6,N
+POL127672,TX,700.0,1260.97,70.0,OTHER,PhD,Doctor,movies,2024-03-25,Single Vehicle Collision,Unknown,Major Damage,Ambulance,MI,East Melissafort,14.0,1.0,1.0,1.0,Yes,734.91,658.87,N
+POL103263,NY,300.0,724.65,49.0,OTHER,High School,Engineer,camping,2025-03-05,Parked Car,Rear,Minor Damage,Police,NC,Sonyaview,9.0,1.0,3.0,2.0,Yes,26053.1,23137.16,N
+POL123806,MI,200.0,1433.72,52.0,MALE,PhD,Technician,paintball,2024-04-23,Multi-vehicle Collision,Unknown,Total Loss,Ambulance,FL,East Andrea,17.0,4.0,0.0,3.0,No,13636.25,16521.91,N
+POL110656,NC,1000.0,1443.97,24.0,FEMALE,College,Clerk,movies,2025-11-01,Single Vehicle Collision,Front,Total Loss,Police,TX,Nathanberg,1.0,3.0,0.0,3.0,No,14671.42,17863.84,N
+POL129061,MI,600.0,620.95,71.0,OTHER,College,Technician,paintball,2025-10-06,Vehicle Theft,Unknown,Major Damage,Fire,NC,Lake Jose,11.0,2.0,4.0,2.0,Yes,9135.87,11549.14,Y
+POL113346,MI,800.0,994.88,20.0,FEMALE,PhD,Lawyer,movies,2024-06-26,Single Vehicle Collision,Front,Major Damage,Fire,FL,South Joshua,15.0,3.0,3.0,3.0,No,9593.81,10874.29,N
+POL109541,NY,500.0,1315.37,41.0,OTHER,College,Engineer,yachting,2024-11-18,Single Vehicle Collision,Rear,Minor Damage,Police,OH,New Randallland,18.0,1.0,4.0,1.0,No,11443.59,10399.94,N
+POL127046,NY,500.0,968.74,64.0,MALE,College,Lawyer,hiking,2025-05-13,Single Vehicle Collision,Unknown,Major Damage,Ambulance,MI,Nathanstad,12.0,2.0,1.0,3.0,Yes,6337.62,6596.59,N
+POL116354,PA,500.0,1206.51,68.0,FEMALE,High School,Manager,movies,2024-01-24,Single Vehicle Collision,Rear,Total Loss,Police,TX,East Taylorchester,5.0,1.0,1.0,1.0,No,13515.76,17065.94,N
+POL116258,NC,800.0,1095.52,43.0,MALE,College,Sales,camping,2025-08-25,Multi-vehicle Collision,Side,Major Damage,Fire,IL,Port Emily,16.0,3.0,3.0,4.0,Yes,10612.91,9304.3,N
+POL102564,PA,800.0,996.25,39.0,MALE,Masters,Sales,hiking,2024-11-02,Parked Car,Rear,Total Loss,Police,IL,South Jessicamouth,14.0,3.0,3.0,4.0,No,1330.89,1252.52,N
+POL115436,PA,700.0,1339.38,73.0,FEMALE,High School,Sales,yachting,2024-03-13,Single Vehicle Collision,Unknown,Minor Damage,,MI,Toddchester,11.0,1.0,4.0,2.0,Yes,18409.34,19214.27,Y
+POL126951,GA,400.0,1494.46,54.0,MALE,College,Sales,camping,2024-03-10,Vehicle Theft,Side,Minor Damage,Police,TX,South Nicholas,3.0,1.0,2.0,1.0,No,2866.53,3469.39,N
+POL103547,TX,300.0,1269.81,20.0,FEMALE,College,Lawyer,hiking,2024-09-21,Parked Car,Rear,Minor Damage,Fire,MI,Michaelview,6.0,3.0,2.0,4.0,No,6538.77,10481.19,N
+POL111776,MI,300.0,1149.99,34.0,FEMALE,High School,Manager,yachting,2025-11-03,Vehicle Theft,Rear,Total Loss,Police,IL,East Richardburgh,9.0,1.0,3.0,1.0,No,15018.04,23783.61,N
+POL107388,IL,1000.0,1326.54,48.0,OTHER,PhD,Lawyer,movies,2025-08-17,Multi-vehicle Collision,Unknown,Major Damage,,TX,Stokesstad,20.0,1.0,2.0,4.0,Yes,22547.32,23834.09,N
+POL102819,OH,1000.0,615.32,33.0,FEMALE,High School,Sales,yachting,2025-02-23,Multi-vehicle Collision,Front,Total Loss,,CA,Parkerfurt,18.0,3.0,2.0,0.0,No,14755.15,21775.22,N
+POL125270,GA,700.0,1172.22,49.0,MALE,Masters,Engineer,reading,2025-09-14,Vehicle Theft,Unknown,Total Loss,Fire,MI,Ronaldhaven,19.0,1.0,1.0,2.0,Yes,2393.25,2915.56,N
+POL127565,FL,400.0,800.91,24.0,FEMALE,Masters,Clerk,paintball,2024-09-17,Multi-vehicle Collision,Unknown,Total Loss,Police,FL,Troyville,3.0,1.0,3.0,0.0,No,8488.84,16261.72,N
+POL119940,NC,300.0,999.54,22.0,FEMALE,College,Lawyer,yachting,2024-10-27,Parked Car,Unknown,Minor Damage,Police,GA,Kingmouth,17.0,3.0,1.0,2.0,No,12549.44,14507.52,N
+POL105216,FL,300.0,694.59,70.0,MALE,Masters,Teacher,paintball,2024-12-06,Vehicle Theft,Rear,Major Damage,Fire,CA,Nicolasland,5.0,3.0,4.0,0.0,Yes,1287.27,1782.59,N
+POL122197,IL,800.0,758.91,38.0,FEMALE,Masters,Clerk,hiking,2025-02-13,Vehicle Theft,Unknown,Minor Damage,Fire,GA,Shafferchester,14.0,1.0,0.0,4.0,No,19706.04,16973.84,N
+POL119730,PA,1002.1779069225078,1005.1133474411464,52.07340097742184,MALE,College,Doctor,reading,2025-06-27,Single Vehicle Collision,Side,Total Loss,Ambulance,FL,Gabrielatown,5.075178155708923,2.999766648731371,3.993189214150042,3.00300953665574,Yes,9492.176892446048,17188.19306774743,Y
+POL109934,FL,500.0,1347.2,45.0,OTHER,High School,Lawyer,paintball,2024-09-12,Vehicle Theft,Front,Major Damage,Ambulance,MI,North Lisaview,17.0,1.0,0.0,1.0,No,9489.81,15816.92,N
+POL126010,TX,400.0,893.58,74.0,MALE,Masters,Sales,reading,2024-01-05,Parked Car,Front,Major Damage,,IL,West Tylerview,1.0,3.0,4.0,1.0,No,14574.46,13779.52,Y
+POL113627,TX,300.0,993.81,18.0,FEMALE,College,Technician,camping,2023-12-11,Single Vehicle Collision,Rear,Total Loss,Police,NY,West Tara,13.0,2.0,1.0,4.0,No,8417.35,9149.15,N
+POL113449,FL,400.0,784.14,28.0,FEMALE,Masters,Engineer,camping,2025-05-29,Single Vehicle Collision,Side,Minor Damage,Ambulance,CA,Sandrafurt,10.0,3.0,4.0,0.0,No,632.34,1158.09,N
+POL109423,NC,700.0,716.99,23.0,MALE,High School,Technician,reading,2024-03-17,Vehicle Theft,Side,Total Loss,,OH,Emilyland,7.0,2.0,4.0,3.0,No,12030.66,19985.9,N
+POL123269,FL,600.0,771.95,39.0,OTHER,PhD,Doctor,camping,2025-09-06,Vehicle Theft,Side,Total Loss,,PA,Port Kimstad,4.0,2.0,1.0,2.0,No,16064.19,18837.47,N
+POL121269,PA,400.0,624.48,72.0,OTHER,High School,Manager,chess,2024-01-10,Multi-vehicle Collision,Unknown,Total Loss,,CA,Davidborough,16.0,2.0,3.0,3.0,Yes,5350.79,4852.43,N
+POL125349,OH,300.0,1134.74,26.0,OTHER,High School,Teacher,chess,2024-08-28,Vehicle Theft,Rear,Minor Damage,Police,GA,Wrightborough,11.0,1.0,4.0,0.0,Yes,4467.29,8765.89,N
+POL117917,OH,800.0,835.74,71.0,MALE,PhD,Doctor,movies,2023-12-26,Vehicle Theft,Side,Minor Damage,,NC,South Jessica,19.0,1.0,1.0,0.0,No,5056.57,6831.62,N
+POL126897,OH,800.0,887.82,67.0,FEMALE,High School,Technician,chess,2025-01-24,Single Vehicle Collision,Front,Total Loss,Ambulance,FL,Blairburgh,12.0,2.0,4.0,3.0,Yes,9070.21,12030.14,N
+POL102678,TX,600.0,737.73,64.0,OTHER,College,Technician,camping,2025-08-23,Vehicle Theft,Front,Minor Damage,Fire,NY,New Scott,1.0,3.0,2.0,1.0,Yes,10807.62,13250.91,N
+POL124420,NC,200.0,1193.18,51.0,FEMALE,College,Teacher,paintball,2023-12-31,Single Vehicle Collision,Front,Minor Damage,Police,OH,Port Williamborough,1.0,3.0,2.0,2.0,Yes,12197.93,20458.48,N
+POL105383,NY,600.0,933.89,57.0,FEMALE,Masters,Teacher,movies,2024-08-07,Single Vehicle Collision,Rear,Minor Damage,Ambulance,NC,Lake Patrickmouth,12.0,2.0,1.0,5.0,Yes,8897.98,14267.33,N
+POL112331,IL,600.0,1400.24,50.0,MALE,Masters,Manager,paintball,2024-08-30,Parked Car,Front,Minor Damage,,GA,Gillstad,0.0,4.0,2.0,5.0,Yes,10685.33,21076.07,N
+POL122676,CA,400.0,1255.45,73.0,FEMALE,PhD,Sales,yachting,2025-09-15,Single Vehicle Collision,Side,Minor Damage,Ambulance,TX,West Amanda,14.0,3.0,0.0,4.0,Yes,9603.82,16781.25,N
+POL106067,IL,200.0,900.5,51.0,OTHER,Masters,Teacher,camping,2025-09-23,Vehicle Theft,Front,Minor Damage,Police,FL,Lake Arianaside,7.0,4.0,2.0,5.0,No,10558.32,9972.97,N
+POL101923,TX,1000.0,671.83,74.0,FEMALE,Masters,Sales,paintball,2024-08-31,Parked Car,Rear,Major Damage,,PA,North Sheri,10.0,1.0,3.0,1.0,No,2210.84,1854.85,Y
+POL129557,IL,700.0,1203.45,75.0,FEMALE,PhD,Technician,paintball,2024-09-10,Multi-vehicle Collision,Rear,Minor Damage,Police,FL,Chandlerborough,16.0,4.0,2.0,1.0,Yes,7958.4,10494.93,N
+POL115054,FL,600.0,1147.0,19.0,MALE,High School,Clerk,movies,2024-07-16,Parked Car,Side,Total Loss,Fire,NY,Aliciaside,15.0,3.0,0.0,1.0,Yes,8992.73,12513.45,N
+POL125021,NC,1000.0,1497.46,40.0,MALE,College,Engineer,yachting,2024-07-30,Vehicle Theft,Unknown,Major Damage,Police,GA,South Matthew,14.0,1.0,4.0,4.0,Yes,1289.33,1241.19,N
+POL111932,NC,1000.0,1446.29,19.0,FEMALE,Masters,Technician,yachting,2025-06-06,Vehicle Theft,Rear,Minor Damage,Police,MI,West Johnborough,4.0,4.0,4.0,1.0,Yes,11424.55,12235.97,N
+POL129620,FL,200.0,1329.83,50.0,FEMALE,Masters,Doctor,yachting,2025-11-05,Single Vehicle Collision,Unknown,Total Loss,Fire,PA,Lake Davidhaven,13.0,4.0,4.0,3.0,No,3858.13,5301.29,N
+POL106899,TX,800.0,1399.31,20.0,FEMALE,Masters,Sales,reading,2024-08-26,Vehicle Theft,Rear,Total Loss,,NC,Lake William,14.0,4.0,4.0,5.0,No,2861.04,5513.01,Y
+POL111747,OH,800.0,633.54,43.0,OTHER,Masters,Manager,paintball,2024-01-11,Multi-vehicle Collision,Side,Total Loss,,TX,Rioston,0.0,3.0,3.0,2.0,Yes,4317.02,8192.09,N
+POL107759,PA,300.0,1370.26,18.0,MALE,College,Engineer,hiking,2025-03-01,Single Vehicle Collision,Front,Total Loss,Police,FL,Brooksland,18.0,3.0,3.0,2.0,Yes,14083.16,22821.07,N
+POL115426,NY,500.0,893.25,62.0,MALE,High School,Lawyer,chess,2024-03-11,Vehicle Theft,Front,Minor Damage,,FL,Kathymouth,5.0,1.0,0.0,4.0,No,14798.41,17747.1,Y
+POL118780,MI,800.0,1470.28,61.0,OTHER,College,Doctor,hiking,2025-03-03,Multi-vehicle Collision,Side,Total Loss,Ambulance,OH,Gabrielaland,10.0,4.0,4.0,3.0,Yes,19765.1,18172.22,N
+POL102540,NY,600.0,1055.03,57.0,FEMALE,High School,Manager,reading,2025-07-01,Parked Car,Unknown,Total Loss,Ambulance,OH,Margaretburgh,5.0,3.0,2.0,4.0,No,3973.8,6220.36,N
+POL114064,FL,800.0,634.61,41.0,MALE,Masters,Teacher,hiking,2024-06-10,Parked Car,Rear,Minor Damage,,FL,Ellismouth,18.0,4.0,3.0,5.0,Yes,6929.2,6277.02,N
+POL105937,CA,800.0,1296.04,50.0,MALE,College,Doctor,camping,2024-06-15,Parked Car,Front,Total Loss,Ambulance,IL,New Alanton,9.0,4.0,4.0,1.0,Yes,1712.56,2396.68,N
+POL104216,PA,700.0,714.09,40.0,MALE,PhD,Sales,paintball,2024-11-18,Parked Car,Side,Total Loss,Ambulance,FL,Lake Allison,0.0,4.0,0.0,0.0,Yes,13762.63,18242.32,N
+POL108714,TX,700.0,686.48,56.0,OTHER,College,Sales,reading,2024-01-06,Vehicle Theft,Front,Total Loss,Police,NY,Ritamouth,0.0,3.0,2.0,1.0,No,14946.46,12985.6,N
+POL122562,NC,200.0,885.32,48.0,OTHER,High School,Doctor,chess,2024-01-01,Single Vehicle Collision,Unknown,Minor Damage,Ambulance,TX,Edwardsview,10.0,4.0,0.0,3.0,Yes,18556.6,21301.51,N
+POL106366,OH,800.0,716.32,69.0,FEMALE,Masters,Engineer,camping,2025-06-01,Multi-vehicle Collision,Unknown,Minor Damage,Fire,FL,Moorebury,1.0,3.0,2.0,2.0,No,5847.9,6829.08,N
+POL105665,CA,600.0,1229.1,58.0,OTHER,College,Teacher,paintball,2025-01-24,Multi-vehicle Collision,Side,Total Loss,Fire,NC,New Karenport,1.0,4.0,2.0,4.0,No,13579.84,21266.79,N
+POL112974,MI,600.9148899362615,1272.3003196786533,40.17961990564965,OTHER,Masters,Engineer,movies,2025-06-15,Vehicle Theft,Rear,Minor Damage,Ambulance,OH,Lake Michael,20.07495095270198,2.995059379477732,3.995090599078802,4.020258524263673,No,10016.956515842772,10478.039281982992,N
+POL111321,PA,1000.0,717.35,19.0,MALE,Masters,Clerk,reading,2024-01-06,Multi-vehicle Collision,Side,Total Loss,,GA,Sherrybury,17.0,3.0,2.0,3.0,No,18233.49,21732.17,N
+POL100996,PA,300.0,702.57,35.0,MALE,College,Manager,reading,2024-04-23,Parked Car,Unknown,Major Damage,Ambulance,MI,Warechester,4.0,1.0,1.0,0.0,No,12798.1,16177.83,N
+POL124612,MI,300.0,757.36,29.0,FEMALE,High School,Technician,yachting,2024-01-05,Multi-vehicle Collision,Rear,Major Damage,Fire,MI,Flynnville,22.0,1.0,1.0,4.0,Yes,7609.14,7017.25,N
+POL126905,PA,200.0,1056.96,18.0,OTHER,Masters,Doctor,yachting,2024-03-02,Vehicle Theft,Unknown,Minor Damage,Fire,FL,Rogerstown,13.0,1.0,1.0,2.0,No,7659.14,9783.68,N
+POL116004,OH,600.0,894.22,25.0,MALE,Masters,Technician,chess,2024-04-03,Multi-vehicle Collision,Side,Total Loss,Police,PA,South Brandon,3.0,3.0,3.0,4.0,No,5463.9,5590.79,N
+POL116443,PA,300.0,1286.2,75.0,FEMALE,PhD,Technician,movies,2025-10-30,Parked Car,Front,Total Loss,,IL,Jamesfort,22.0,3.0,3.0,5.0,Yes,19054.99,17390.98,Y
+POL128740,OH,400.0,641.37,56.0,MALE,High School,Teacher,hiking,2025-02-11,Parked Car,Unknown,Major Damage,Fire,FL,South Vickifort,8.0,2.0,1.0,3.0,No,12084.18,18337.24,N
+POL113357,MI,800.0,1435.64,59.0,OTHER,Masters,Teacher,movies,2025-02-12,Multi-vehicle Collision,Front,Total Loss,Fire,CA,Berrymouth,16.0,3.0,0.0,3.0,Yes,4636.5,7163.23,Y
+POL113471,NY,700.0,1037.96,66.0,MALE,College,Manager,chess,2024-02-15,Vehicle Theft,Side,Total Loss,Police,NC,Steinview,16.0,2.0,2.0,1.0,No,11483.11,12221.47,N
+POL102561,MI,300.0,727.67,42.0,FEMALE,PhD,Lawyer,chess,2024-11-02,Multi-vehicle Collision,Rear,Minor Damage,,NC,Martinfurt,4.0,1.0,0.0,3.0,Yes,5470.93,6120.44,N
+POL112725,NC,600.0,969.42,64.0,OTHER,Masters,Manager,movies,2024-04-17,Single Vehicle Collision,Unknown,Major Damage,Ambulance,OH,North Amandaville,0.0,4.0,1.0,2.0,No,18470.8,19815.82,N
+POL105570,OH,1000.0,1302.34,53.0,OTHER,High School,Sales,movies,2024-01-20,Vehicle Theft,Unknown,Minor Damage,Police,IL,Jasonberg,16.0,4.0,4.0,2.0,No,9405.46,9215.81,N
+POL104817,FL,400.0,1080.91,50.0,FEMALE,College,Clerk,camping,2024-05-16,Multi-vehicle Collision,Rear,Major Damage,Police,PA,Danielmouth,2.0,2.0,3.0,5.0,Yes,4040.88,6497.0,N
+POL129411,PA,799.6960224177315,619.8014308999502,58.92134164669842,MALE,PhD,Sales,hiking,2025-01-27,Vehicle Theft,Unknown,Total Loss,Fire,PA,West Dianashire,2.9676640482058065,3.01608044768902,0.9898520792549854,3.999459528899925,No,16789.699661780855,19542.397995870284,N
+POL109252,MI,600.0,1304.4,34.0,MALE,High School,Engineer,chess,2024-03-13,Multi-vehicle Collision,Unknown,Minor Damage,,PA,West Kristy,12.0,3.0,0.0,5.0,Yes,16965.35,15629.47,Y
+POL100096,NY,800.0,1143.74,56.0,MALE,College,Lawyer,camping,2025-04-09,Single Vehicle Collision,Rear,Minor Damage,Police,OH,Deniseshire,22.0,1.0,0.0,2.0,No,16696.17,17634.53,N
+POL100428,GA,700.0,663.0,44.0,FEMALE,Masters,Technician,hiking,2025-07-31,Parked Car,Unknown,Minor Damage,Police,CA,Reneemouth,2.0,1.0,4.0,0.0,Yes,14235.25,12788.64,N
+POL119961,GA,400.0,1440.83,48.0,FEMALE,College,Sales,hiking,2024-08-03,Vehicle Theft,Rear,Total Loss,Fire,PA,Reyesfurt,13.0,3.0,0.0,2.0,No,12607.45,10930.63,N
+POL105706,MI,800.0,740.81,43.0,MALE,College,Engineer,chess,2025-10-24,Parked Car,Rear,Total Loss,Fire,IL,East Jeremyfort,2.0,4.0,0.0,1.0,Yes,11627.22,19106.07,N
+POL129132,GA,200.0,1238.52,75.0,MALE,High School,Clerk,hiking,2025-09-25,Multi-vehicle Collision,Rear,Minor Damage,,FL,Lake Jeffreyton,5.0,4.0,0.0,5.0,No,713.41,1171.24,N
+POL108309,NC,600.0,877.53,64.0,MALE,College,Teacher,chess,2025-05-06,Parked Car,Side,Total Loss,Police,FL,Diazstad,0.0,2.0,2.0,4.0,Yes,17517.09,16688.95,N
+POL115529,NC,300.0,997.41,24.0,FEMALE,High School,Clerk,chess,2025-07-10,Multi-vehicle Collision,Front,Minor Damage,Police,TX,Port Gregoryland,17.0,3.0,3.0,4.0,Yes,7395.87,7469.68,N
+POL103964,MI,400.0,665.65,61.0,OTHER,PhD,Lawyer,camping,2025-03-25,Vehicle Theft,Rear,Major Damage,Ambulance,PA,Brentport,21.0,4.0,4.0,0.0,Yes,7142.64,8774.64,N
+POL103639,TX,1000.0,1358.83,44.0,FEMALE,PhD,Lawyer,chess,2024-03-16,Parked Car,Rear,Major Damage,Fire,MI,Kerrimouth,19.0,2.0,3.0,2.0,No,4162.18,4390.6,N
+POL112215,FL,700.0,1493.23,70.0,MALE,High School,Teacher,camping,2024-02-28,Vehicle Theft,Side,Minor Damage,Police,PA,North Claudia,22.0,1.0,0.0,2.0,No,22762.1,19811.58,N
+POL104254,IL,600.0,1315.42,64.0,FEMALE,College,Lawyer,movies,2025-08-28,Single Vehicle Collision,Unknown,Total Loss,Fire,TX,Beardport,22.0,2.0,1.0,1.0,Yes,23903.8,22974.65,N
+POL127483,NY,800.0,995.42,18.0,OTHER,High School,Manager,reading,2024-12-18,Multi-vehicle Collision,Side,Minor Damage,,MI,Cooktown,10.0,3.0,0.0,2.0,No,3708.6,5227.47,N
+POL122917,PA,800.0,655.29,73.0,MALE,College,Manager,yachting,2024-03-07,Single Vehicle Collision,Unknown,Minor Damage,Ambulance,PA,Garychester,14.0,2.0,2.0,4.0,No,10054.5,13019.35,N
+POL124789,PA,400.0,1009.08,71.0,MALE,College,Manager,chess,2024-03-04,Parked Car,Front,Minor Damage,,GA,Port Rhondaland,0.0,1.0,4.0,1.0,No,628.74,866.61,N
+POL107698,OH,200.0,627.55,29.0,OTHER,PhD,Manager,reading,2024-09-05,Multi-vehicle Collision,Unknown,Minor Damage,Police,NC,New Michaelport,10.0,3.0,0.0,4.0,No,19813.94,17334.98,N
+POL115915,CA,500.0,1424.21,25.0,FEMALE,High School,Teacher,chess,2025-05-30,Multi-vehicle Collision,Side,Major Damage,Police,NY,Villanuevastad,17.0,4.0,3.0,5.0,No,25102.14,23631.62,N
+POL105771,NC,700.0,728.01,26.0,MALE,Masters,Doctor,reading,2024-01-23,Vehicle Theft,Rear,Major Damage,Fire,CA,East Michellechester,13.0,3.0,4.0,5.0,No,14263.51,15030.12,N
+POL127206,GA,800.0,902.25,65.0,MALE,College,Doctor,chess,2024-02-19,Vehicle Theft,Unknown,Major Damage,,TX,Gravesland,15.0,2.0,4.0,0.0,No,3613.37,3208.99,N
+POL101921,MI,500.0,1288.03,34.0,FEMALE,College,Doctor,movies,2025-04-07,Vehicle Theft,Unknown,Total Loss,Police,GA,West Katherineshire,20.0,1.0,0.0,0.0,Yes,20764.24,17519.52,N
+POL125726,PA,500.0,1200.03,62.0,MALE,College,Engineer,hiking,2025-03-01,Single Vehicle Collision,Unknown,Total Loss,Police,CA,Jaredmouth,9.0,1.0,0.0,1.0,Yes,3894.81,7024.53,N
+POL105875,IL,300.0,745.86,61.0,FEMALE,College,Teacher,reading,2024-03-29,Single Vehicle Collision,Unknown,Minor Damage,Ambulance,CA,Cindyburgh,7.0,4.0,2.0,0.0,No,3525.9,4088.64,N
+POL103386,IL,500.0,1433.3,41.0,OTHER,Masters,Sales,paintball,2024-10-20,Vehicle Theft,Side,Total Loss,,FL,East Hannahmouth,7.0,4.0,2.0,0.0,No,504.03,524.94,N
+POL105943,CA,407.0285267465944,627.8005558573873,69.95702224555967,OTHER,Masters,Doctor,reading,2025-07-30,Vehicle Theft,Front,Minor Damage,Ambulance,FL,Scottville,18.08075693537245,1.990376944911926,1.9933112620242173,4.987832894141452,No,25437.58927678464,22682.28110888832,N
+POL101255,IL,500.0,1454.84,46.0,MALE,High School,Sales,chess,2025-03-18,Parked Car,Side,Minor Damage,,OH,Clarkfurt,7.0,4.0,1.0,2.0,Yes,19302.23,20277.24,N
+POL122756,NC,200.0,1482.98,58.0,MALE,PhD,Engineer,camping,2024-07-22,Parked Car,Front,Total Loss,,FL,New Melinda,23.0,2.0,1.0,3.0,No,6128.08,6395.12,N
+POL122607,FL,300.0,1218.29,64.0,FEMALE,High School,Engineer,movies,2023-11-18,Parked Car,Unknown,Major Damage,Ambulance,FL,North Jamesstad,7.0,3.0,0.0,2.0,Yes,22653.09,22170.77,N
+POL117103,FL,700.0,790.86,39.0,FEMALE,College,Engineer,movies,2025-03-19,Single Vehicle Collision,Unknown,Total Loss,Fire,CA,Grahambury,10.0,2.0,0.0,5.0,Yes,2851.92,4655.46,N
+POL118182,GA,800.0,852.91,28.0,OTHER,PhD,Manager,reading,2024-08-23,Single Vehicle Collision,Side,Major Damage,Ambulance,CA,Russellside,20.0,4.0,4.0,3.0,No,3039.6,5726.61,N
+POL117679,IL,700.0,1235.09,73.0,FEMALE,High School,Doctor,reading,2025-03-25,Vehicle Theft,Rear,Total Loss,Police,GA,West Rebeccaside,6.0,1.0,0.0,4.0,Yes,1146.0,1372.65,N
+POL111388,OH,800.0,921.07,62.0,FEMALE,PhD,Doctor,reading,2024-07-29,Vehicle Theft,Side,Minor Damage,,NY,Elizabethfurt,3.0,4.0,4.0,2.0,Yes,1349.82,2409.2,N
+POL116483,GA,1000.0,1441.3,57.0,MALE,PhD,Teacher,chess,2025-05-26,Vehicle Theft,Unknown,Minor Damage,Fire,NC,Mackenziemouth,1.0,3.0,4.0,4.0,Yes,1864.08,2488.74,N
+POL117329,MI,200.0,1095.06,20.0,FEMALE,College,Engineer,chess,2025-05-14,Parked Car,Front,Minor Damage,Fire,FL,North Deannaview,16.0,2.0,0.0,4.0,No,18830.84,17456.2,N
+POL124168,IL,300.0,730.56,56.0,FEMALE,PhD,Clerk,yachting,2025-03-15,Single Vehicle Collision,Unknown,Total Loss,Ambulance,TX,Mitchellland,1.0,4.0,1.0,4.0,No,8248.31,11292.1,N
+POL109073,CA,800.0,1302.05,19.0,OTHER,High School,Sales,paintball,2024-07-09,Multi-vehicle Collision,Rear,Minor Damage,,NC,Lake Williambury,13.0,3.0,1.0,0.0,No,11836.74,16860.02,Y
+POL107553,OH,200.0,1240.89,70.0,OTHER,PhD,Manager,chess,2024-05-03,Parked Car,Unknown,Total Loss,Fire,NY,Donnabury,4.0,3.0,1.0,2.0,Yes,6883.71,12486.63,N
+POL115971,FL,200.0,866.99,20.0,OTHER,Masters,Manager,reading,2025-04-15,Multi-vehicle Collision,Side,Minor Damage,Fire,MI,Marktown,15.0,3.0,0.0,0.0,No,7547.22,12810.6,N
+POL110168,IL,1000.0,1489.34,31.0,FEMALE,College,Manager,yachting,2025-07-01,Multi-vehicle Collision,Side,Major Damage,Fire,TX,East Brent,10.0,3.0,2.0,0.0,No,4260.38,6226.02,N
+POL105332,FL,1000.0,1282.92,37.0,OTHER,High School,Technician,camping,2025-01-06,Parked Car,Rear,Minor Damage,Fire,OH,Kellymouth,19.0,1.0,1.0,0.0,No,13946.91,12051.33,N
+POL120252,PA,800.0,1347.46,67.0,OTHER,PhD,Technician,hiking,2023-12-30,Vehicle Theft,Front,Major Damage,,NY,Lake Barry,4.0,2.0,3.0,3.0,Yes,9724.13,13210.3,N
+POL123518,OH,200.0,735.22,45.0,FEMALE,College,Clerk,camping,2024-07-13,Multi-vehicle Collision,Side,Total Loss,Ambulance,TX,East Amy,19.0,1.0,2.0,3.0,No,22495.97,24985.4,N
+POL105838,MI,400.0,1155.77,36.0,OTHER,PhD,Manager,hiking,2024-08-29,Vehicle Theft,Rear,Major Damage,Police,NY,New Samanthaview,22.0,4.0,1.0,2.0,Yes,8951.78,14755.04,Y
+POL101456,PA,800.0,819.31,24.0,MALE,High School,Sales,reading,2025-05-18,Vehicle Theft,Rear,Total Loss,Fire,FL,North Nicholas,6.0,4.0,0.0,2.0,Yes,22607.39,23631.85,Y
+POL114454,NC,800.0,1468.56,70.0,OTHER,PhD,Sales,chess,2024-09-15,Single Vehicle Collision,Side,Major Damage,Fire,TX,South Anthony,16.0,2.0,4.0,4.0,No,17142.2,23619.09,N
+POL127564,NY,1000.0,1156.27,68.0,OTHER,PhD,Engineer,chess,2024-12-30,Parked Car,Unknown,Total Loss,,CA,Chelseamouth,7.0,1.0,0.0,2.0,Yes,12710.67,11777.42,N
+POL112578,CA,200.0,1336.16,63.0,FEMALE,PhD,Technician,paintball,2024-12-24,Multi-vehicle Collision,Rear,Minor Damage,Ambulance,OH,Port Brian,5.0,3.0,0.0,3.0,No,11997.78,10173.82,N
+POL103184,MI,200.0,1355.83,73.0,FEMALE,PhD,Clerk,reading,2025-03-04,Parked Car,Rear,Major Damage,Ambulance,IL,Randallburgh,13.0,1.0,3.0,0.0,No,9217.43,8114.36,N
+POL111216,OH,300.60686544211615,1407.2370822044545,21.998129632952494,FEMALE,High School,Lawyer,movies,2023-12-04,Multi-vehicle Collision,Unknown,Major Damage,,NC,East William,18.925582304392897,1.0084675002643704,3.982668843912643,4.950057767171,No,9006.565732831712,8680.203633171415,N
+POL106632,MI,500.0,1095.23,59.0,FEMALE,High School,Manager,paintball,2024-12-17,Multi-vehicle Collision,Front,Total Loss,Police,NY,South Williammouth,15.0,1.0,1.0,0.0,No,4828.64,4578.96,Y
+POL128488,OH,300.0,1315.08,42.0,OTHER,PhD,Technician,hiking,2025-04-29,Vehicle Theft,Side,Minor Damage,Ambulance,PA,North Ryan,22.0,1.0,2.0,4.0,No,13595.63,14385.88,N
+POL120075,NC,200.0,1280.71,33.0,OTHER,High School,Engineer,yachting,2024-04-19,Parked Car,Rear,Major Damage,Fire,PA,South Erinchester,9.0,1.0,3.0,0.0,No,8543.71,7539.33,N
+POL120599,PA,600.0,1068.27,39.0,OTHER,High School,Teacher,movies,2024-12-10,Multi-vehicle Collision,Front,Total Loss,Fire,GA,Mariaview,18.0,1.0,4.0,1.0,No,26461.14,23219.28,N
+POL126078,NC,500.0,1181.89,39.0,MALE,Masters,Lawyer,reading,2025-04-17,Single Vehicle Collision,Front,Minor Damage,Police,IL,Lake Amanda,12.0,2.0,2.0,1.0,No,2307.16,2224.25,N
+POL103425,PA,500.0,1068.6,37.0,MALE,College,Doctor,reading,2023-11-16,Vehicle Theft,Unknown,Minor Damage,Ambulance,IL,Lake Douglasbury,4.0,1.0,4.0,0.0,No,4084.62,5785.65,N
+POL112969,MI,300.0,1469.41,45.0,OTHER,PhD,Clerk,movies,2025-06-01,Vehicle Theft,Rear,Major Damage,Ambulance,IL,Lake Michael,22.0,3.0,3.0,2.0,Yes,4525.82,7961.09,N
+POL107152,NC,1000.0,1222.68,46.0,OTHER,College,Doctor,yachting,2024-01-20,Parked Car,Front,Major Damage,Police,PA,Port Kristenborough,15.0,3.0,4.0,3.0,No,9194.11,8372.52,N
+POL122183,NY,700.0,1282.17,20.0,OTHER,College,Clerk,hiking,2025-04-14,Single Vehicle Collision,Rear,Minor Damage,Police,PA,Stokesville,7.0,3.0,4.0,2.0,No,3099.92,4774.31,Y
+POL115559,PA,500.0,971.07,37.0,MALE,PhD,Engineer,yachting,2025-08-22,Single Vehicle Collision,Rear,Major Damage,Fire,TX,Karenport,21.0,2.0,2.0,0.0,No,14295.08,21609.96,N
+POL123882,CA,800.0,1277.91,38.0,FEMALE,PhD,Technician,paintball,2024-05-10,Multi-vehicle Collision,Side,Major Damage,Police,MI,Leemouth,18.0,4.0,0.0,5.0,No,25032.65,24421.83,N
+POL109555,IL,200.0,826.13,69.0,OTHER,High School,Engineer,paintball,2024-01-07,Parked Car,Rear,Minor Damage,Police,IL,Torresshire,5.0,3.0,3.0,2.0,Yes,7083.97,11781.11,N
+POL118289,IL,200.0,1431.0,65.0,OTHER,High School,Lawyer,camping,2024-09-28,Single Vehicle Collision,Unknown,Total Loss,,NC,New Aprilside,22.0,2.0,4.0,2.0,No,11020.26,10196.22,N
+POL117763,NY,600.0,1003.27,64.0,OTHER,PhD,Technician,camping,2025-09-01,Vehicle Theft,Rear,Major Damage,,OH,New Raymond,11.0,3.0,2.0,2.0,No,12141.51,16173.11,N
+POL115241,FL,700.0,796.74,72.0,FEMALE,PhD,Clerk,camping,2025-01-23,Multi-vehicle Collision,Rear,Minor Damage,Fire,GA,Brentport,6.0,4.0,1.0,4.0,No,5413.81,8101.76,N
+POL120907,FL,600.0,917.26,22.0,OTHER,PhD,Technician,yachting,2024-01-03,Single Vehicle Collision,Front,Major Damage,Police,FL,South Joseph,4.0,1.0,0.0,3.0,Yes,10798.58,20823.17,N
+POL128095,PA,600.0,1448.98,72.0,FEMALE,PhD,Engineer,hiking,2023-12-15,Single Vehicle Collision,Unknown,Total Loss,,FL,Joseville,21.0,4.0,1.0,2.0,No,24963.55,24512.15,Y
+POL111500,OH,300.0,969.16,40.0,MALE,Masters,Clerk,camping,2025-07-03,Single Vehicle Collision,Unknown,Major Damage,Police,FL,Patelmouth,23.0,1.0,2.0,4.0,Yes,8001.33,7691.37,N
+POL128527,GA,800.0,1439.27,52.0,MALE,College,Lawyer,camping,2025-07-04,Parked Car,Rear,Major Damage,Ambulance,NY,New Michelle,0.0,3.0,2.0,5.0,Yes,4211.3,6955.02,N
+POL124189,TX,502.37885982873706,1036.4509178786582,69.28145192351012,FEMALE,Masters,Teacher,reading,2025-05-23,Vehicle Theft,Side,Total Loss,Police,MI,West Ashley,6.057340534845024,1.9983923639852117,2.014694287921877,3.981674195762368,Yes,10749.646761572889,19437.94475378952,Y
+POL106857,CA,1000.0,711.77,61.0,MALE,High School,Lawyer,movies,2025-05-26,Vehicle Theft,Rear,Minor Damage,,MI,Aaronfurt,13.0,2.0,3.0,1.0,Yes,14925.87,13387.19,N
+POL122494,NC,400.0,1436.11,67.0,OTHER,PhD,Clerk,yachting,2024-12-20,Parked Car,Rear,Major Damage,Police,TX,East Brendaton,8.0,4.0,1.0,3.0,No,4500.86,5229.86,N
+POL110268,IL,202.9276357097839,1180.6308455069616,70.06323161230247,MALE,Masters,Doctor,chess,2023-12-09,Single Vehicle Collision,Side,Major Damage,Police,NY,Rodriguezbury,6.062451695733521,1.996775631143383,1.0197350163003132,-0.0270696586052471,Yes,8274.860719137181,8168.1284735944755,N
+POL106069,CA,700.0,969.54,70.0,MALE,College,Teacher,chess,2024-05-06,Single Vehicle Collision,Side,Minor Damage,Ambulance,FL,Port Mitchell,18.0,4.0,1.0,1.0,Yes,6950.61,7141.6,N
+POL128388,TX,200.0,800.62,30.0,OTHER,High School,Doctor,hiking,2025-02-11,Multi-vehicle Collision,Front,Total Loss,,FL,Lake Brianstad,22.0,3.0,2.0,1.0,No,10497.65,11694.96,N
+POL106602,GA,500.0,637.31,71.0,MALE,PhD,Technician,camping,2025-10-01,Multi-vehicle Collision,Unknown,Major Damage,Fire,NY,Stephanieborough,2.0,4.0,2.0,0.0,No,7147.14,12162.16,N
+POL119534,OH,600.0,1166.92,50.0,OTHER,Masters,Doctor,chess,2025-01-15,Single Vehicle Collision,Side,Total Loss,Ambulance,PA,Rollinsberg,21.0,4.0,4.0,3.0,No,13456.41,12733.45,N
+POL125771,MI,1000.0,1452.66,69.0,MALE,College,Engineer,chess,2023-12-13,Single Vehicle Collision,Rear,Major Damage,Fire,CA,Reeseburgh,12.0,1.0,3.0,3.0,Yes,8220.37,7946.74,Y
+POL112830,OH,800.0,1007.45,71.0,FEMALE,PhD,Lawyer,chess,2025-01-04,Single Vehicle Collision,Side,Total Loss,,MI,New Randall,20.0,2.0,3.0,5.0,Yes,3612.26,3011.01,Y
+POL114395,IL,800.0,1051.81,47.0,MALE,College,Lawyer,reading,2024-08-13,Parked Car,Front,Total Loss,,OH,Spencerchester,9.0,1.0,2.0,4.0,No,21570.85,22352.0,N
+POL110867,GA,600.0,711.51,71.0,MALE,Masters,Clerk,yachting,2025-01-08,Parked Car,Rear,Total Loss,Fire,CA,New Steveshire,11.0,1.0,0.0,0.0,No,5536.76,5239.9,N
+POL115412,TX,600.0,1214.11,54.0,OTHER,Masters,Lawyer,reading,2024-02-16,Parked Car,Rear,Minor Damage,Fire,PA,Port Nicoleberg,10.0,2.0,2.0,4.0,Yes,9335.44,11553.98,N
+POL107348,NY,700.0,1065.28,35.0,FEMALE,PhD,Manager,chess,2024-08-07,Single Vehicle Collision,Side,Total Loss,Fire,IL,Robertbury,17.0,3.0,4.0,4.0,No,8088.09,14091.04,N
+POL101092,GA,600.0,1178.22,66.0,OTHER,High School,Lawyer,yachting,2024-04-13,Parked Car,Unknown,Total Loss,Ambulance,NY,Cartermouth,5.0,4.0,2.0,5.0,Yes,9418.06,16306.03,N
+POL123657,TX,800.0,1182.97,74.0,MALE,High School,Engineer,chess,2024-11-04,Multi-vehicle Collision,Rear,Minor Damage,Fire,FL,North Haroldton,21.0,4.0,4.0,5.0,No,10546.86,9755.8,N
+POL122352,FL,700.0,965.25,36.0,OTHER,College,Clerk,camping,2024-01-07,Parked Car,Front,Total Loss,,NY,East Kimberly,17.0,3.0,1.0,5.0,No,11610.29,11182.07,N
+POL109771,GA,200.0,1399.49,22.0,FEMALE,High School,Technician,chess,2025-10-26,Parked Car,Unknown,Total Loss,Fire,FL,Williambury,3.0,3.0,4.0,3.0,No,3910.17,4691.15,N
+POL126733,FL,300.0,713.41,32.0,OTHER,College,Clerk,movies,2025-09-14,Vehicle Theft,Front,Minor Damage,Police,OH,South Steven,4.0,3.0,3.0,3.0,Yes,17687.47,23277.42,N
+POL125912,GA,200.0,1375.02,20.0,FEMALE,PhD,Clerk,yachting,2024-08-30,Multi-vehicle Collision,Side,Total Loss,Ambulance,CA,Thomasberg,8.0,1.0,1.0,1.0,Yes,4653.24,6438.25,Y
+POL121166,MI,500.0,1118.53,42.0,MALE,High School,Technician,movies,2024-06-18,Vehicle Theft,Unknown,Major Damage,Police,GA,Clarkville,23.0,1.0,4.0,2.0,Yes,22026.91,24215.28,N
+POL111895,NC,200.0,1421.0,63.0,OTHER,Masters,Engineer,hiking,2024-06-20,Multi-vehicle Collision,Rear,Minor Damage,Ambulance,TX,West Carla,2.0,4.0,1.0,5.0,No,15553.03,14795.21,N
+POL115430,IL,700.0,803.75,26.0,MALE,PhD,Engineer,reading,2025-05-05,Single Vehicle Collision,Front,Minor Damage,,OH,Lake James,2.0,2.0,3.0,4.0,No,20449.51,18421.82,N
+POL127585,GA,700.0,1030.43,26.0,OTHER,College,Manager,hiking,2024-01-23,Parked Car,Rear,Major Damage,,GA,East Robinberg,22.0,1.0,0.0,5.0,Yes,2424.49,4555.67,N
+POL121848,PA,200.0,802.24,59.0,OTHER,College,Technician,yachting,2024-04-19,Single Vehicle Collision,Side,Major Damage,Ambulance,TX,Nicholasbury,20.0,4.0,4.0,5.0,Yes,11004.07,20510.62,N
+POL116277,IL,1000.0,1243.46,30.0,FEMALE,College,Doctor,reading,2024-01-24,Parked Car,Side,Major Damage,,TX,Victormouth,2.0,1.0,4.0,3.0,Yes,22031.56,21108.0,Y
+POL109240,MI,400.0,1441.76,38.0,FEMALE,Masters,Engineer,reading,2023-12-01,Single Vehicle Collision,Rear,Major Damage,Ambulance,GA,New Joannaberg,21.0,1.0,4.0,3.0,Yes,3780.29,6104.85,N
+POL126076,CA,600.0,1107.89,23.0,FEMALE,PhD,Doctor,camping,2024-07-31,Vehicle Theft,Unknown,Major Damage,Police,OH,South Kimberlytown,18.0,1.0,2.0,1.0,No,10970.66,17743.81,N
+POL119415,MI,300.0,1263.19,55.0,FEMALE,High School,Engineer,movies,2024-08-25,Multi-vehicle Collision,Front,Major Damage,,TX,Chaneyland,18.0,4.0,1.0,2.0,Yes,7717.77,10725.68,N
+POL123462,IL,600.0,699.67,43.0,FEMALE,College,Manager,movies,2025-07-29,Parked Car,Unknown,Minor Damage,Ambulance,PA,North Suzannefurt,8.0,1.0,4.0,1.0,Yes,21742.47,19637.66,N
+POL107665,PA,300.0,689.76,64.0,OTHER,PhD,Sales,yachting,2025-01-29,Single Vehicle Collision,Front,Total Loss,Fire,PA,Lake Cindyborough,15.0,1.0,3.0,5.0,Yes,4381.32,5812.14,N
+POL128264,OH,500.0,846.13,19.0,FEMALE,Masters,Clerk,reading,2024-01-23,Multi-vehicle Collision,Side,Minor Damage,Police,GA,Rebeccafurt,13.0,1.0,2.0,5.0,No,16709.59,17945.52,N
+POL102903,NY,700.0,853.33,26.0,MALE,Masters,Manager,yachting,2024-02-23,Multi-vehicle Collision,Front,Minor Damage,,GA,Williammouth,18.0,2.0,0.0,2.0,Yes,2525.47,2518.58,Y
+POL111578,IL,200.0,782.84,67.0,MALE,Masters,Teacher,hiking,2024-09-02,Parked Car,Unknown,Major Damage,Fire,GA,Danielshire,11.0,4.0,4.0,2.0,No,8879.72,12712.59,N
+POL104969,CA,800.0,649.96,34.0,OTHER,College,Clerk,yachting,2024-05-05,Multi-vehicle Collision,Rear,Major Damage,Police,PA,Smithmouth,23.0,2.0,3.0,0.0,Yes,1625.32,2054.75,N
+POL119798,PA,700.0,647.41,57.0,FEMALE,PhD,Technician,movies,2025-06-16,Multi-vehicle Collision,Unknown,Total Loss,,PA,Danielburgh,7.0,3.0,3.0,1.0,Yes,17613.84,22245.86,N
+POL108483,IL,700.0,933.07,71.0,OTHER,PhD,Lawyer,camping,2024-08-05,Multi-vehicle Collision,Rear,Minor Damage,Ambulance,CA,Port Robertview,23.0,1.0,2.0,0.0,Yes,7828.9,9770.91,N
+POL120371,MI,600.0,711.72,26.0,OTHER,Masters,Teacher,reading,2025-08-06,Vehicle Theft,Front,Major Damage,Fire,FL,Deborahton,9.0,3.0,1.0,2.0,No,979.82,1422.39,N
+POL125321,IL,800.0,1015.02,50.0,OTHER,High School,Clerk,yachting,2024-02-10,Parked Car,Side,Minor Damage,Fire,OH,Port Kristintown,5.0,2.0,1.0,5.0,Yes,18313.39,17884.97,Y
+POL107563,GA,300.0,649.46,68.0,FEMALE,College,Manager,movies,2025-04-27,Single Vehicle Collision,Side,Minor Damage,Ambulance,MI,Brianview,10.0,4.0,4.0,2.0,Yes,15945.24,21405.06,N
+POL107934,NY,500.0,880.98,37.0,OTHER,Masters,Sales,hiking,2024-03-28,Vehicle Theft,Unknown,Total Loss,Ambulance,OH,Sanchezport,9.0,1.0,3.0,2.0,No,1298.33,2588.75,N
+POL105707,NY,300.0,1097.38,35.0,MALE,High School,Lawyer,hiking,2024-12-28,Single Vehicle Collision,Unknown,Major Damage,Fire,GA,East Stacey,16.0,3.0,1.0,1.0,No,7764.28,12534.38,N
+POL127954,GA,600.0,619.75,29.0,MALE,High School,Doctor,yachting,2025-07-14,Multi-vehicle Collision,Side,Major Damage,Fire,IL,North Jessica,1.0,4.0,1.0,1.0,Yes,585.38,521.63,N
+POL105659,NC,700.0,1279.73,32.0,OTHER,Masters,Lawyer,hiking,2025-04-11,Multi-vehicle Collision,Side,Major Damage,Ambulance,NY,Rodriguezburgh,1.0,1.0,0.0,5.0,No,9557.43,8227.46,N
+POL103874,TX,800.0,870.57,42.0,MALE,High School,Sales,yachting,2024-11-10,Parked Car,Side,Minor Damage,Fire,TX,North Amanda,1.0,3.0,0.0,4.0,No,11952.07,10799.09,N
+POL126206,FL,200.0,958.15,59.0,OTHER,Masters,Technician,movies,2024-08-13,Parked Car,Side,Total Loss,,FL,Markston,15.0,2.0,0.0,5.0,No,18558.58,17765.33,N
+POL117817,CA,700.0,668.76,35.0,FEMALE,Masters,Sales,hiking,2024-09-16,Multi-vehicle Collision,Front,Total Loss,Ambulance,MI,Rebeccashire,19.0,4.0,1.0,4.0,Yes,16064.14,20799.5,N
+POL120016,NY,700.0,939.84,38.0,OTHER,Masters,Engineer,movies,2025-03-16,Multi-vehicle Collision,Unknown,Major Damage,Fire,MI,Williamton,1.0,2.0,2.0,3.0,Yes,10023.08,19642.03,N
+POL114381,OH,1000.0,613.83,66.0,MALE,High School,Engineer,reading,2024-07-07,Vehicle Theft,Unknown,Total Loss,Ambulance,TX,South Ashleyshire,15.0,1.0,2.0,5.0,Yes,12558.84,15356.11,N
+POL109298,FL,300.0,1170.48,45.0,OTHER,Masters,Lawyer,yachting,2025-08-10,Single Vehicle Collision,Front,Total Loss,Ambulance,CA,Marthaberg,13.0,4.0,2.0,1.0,Yes,11336.64,11539.94,N
+POL126688,NY,300.0,765.6,41.0,OTHER,High School,Lawyer,hiking,2024-10-01,Single Vehicle Collision,Rear,Total Loss,Fire,MI,New Michelle,12.0,2.0,0.0,2.0,No,3786.88,7411.29,N
+POL119842,OH,700.0,1067.13,23.0,OTHER,PhD,Doctor,yachting,2023-12-03,Multi-vehicle Collision,Rear,Minor Damage,Police,NC,Lisashire,1.0,1.0,0.0,1.0,No,12860.97,21139.4,N
+POL129917,OH,200.0,1390.83,38.0,MALE,Masters,Sales,yachting,2024-11-26,Multi-vehicle Collision,Side,Minor Damage,Fire,FL,Edwardbury,0.0,4.0,0.0,1.0,No,2941.56,2940.18,Y
+POL125633,FL,300.0,626.89,73.0,FEMALE,High School,Clerk,camping,2024-11-23,Single Vehicle Collision,Front,Minor Damage,Ambulance,MI,Judithshire,6.0,1.0,1.0,3.0,Yes,734.7,913.24,N
+POL106596,OH,300.0,1183.41,60.0,FEMALE,PhD,Technician,paintball,2023-12-28,Single Vehicle Collision,Unknown,Total Loss,Ambulance,OH,Arthurchester,1.0,3.0,0.0,5.0,Yes,7356.28,6637.97,N
+POL101595,NC,705.1772518427413,864.3071936587428,46.82547431899409,FEMALE,PhD,Technician,camping,2024-08-27,Parked Car,Side,Total Loss,,OH,Danielshire,3.998279173277607,1.0061158399133268,4.001051398427377,4.998378179925215,Yes,11452.036147475674,12023.687733178702,N
+POL121110,MI,600.0,1247.22,72.0,OTHER,College,Doctor,hiking,2025-10-09,Single Vehicle Collision,Front,Minor Damage,Police,IL,West Erinberg,1.0,3.0,0.0,0.0,Yes,17125.32,19554.21,N
+POL110018,FL,800.0,1409.79,57.0,MALE,PhD,Doctor,camping,2024-11-05,Multi-vehicle Collision,Front,Total Loss,Police,NY,North Waynemouth,1.0,1.0,1.0,3.0,Yes,978.38,1072.84,N
+POL121157,NC,400.0,1325.0,53.0,OTHER,Masters,Sales,hiking,2024-05-02,Parked Car,Front,Major Damage,Police,NY,North Steven,1.0,4.0,3.0,2.0,Yes,10652.38,11268.54,N
+POL103254,IL,800.0,1298.17,64.0,OTHER,Masters,Teacher,camping,2023-11-27,Parked Car,Front,Minor Damage,Police,GA,Amystad,21.0,2.0,0.0,2.0,No,5765.58,6944.22,N
+POL111526,OH,700.0,1079.57,27.0,FEMALE,College,Teacher,movies,2024-12-17,Vehicle Theft,Side,Minor Damage,Fire,TX,North Jeremystad,12.0,3.0,2.0,1.0,Yes,8402.1,8130.04,N
+POL110772,FL,1000.0,1316.24,67.0,MALE,PhD,Manager,movies,2024-01-04,Parked Car,Front,Total Loss,,IL,West Jessicaland,4.0,2.0,1.0,0.0,No,12182.35,14747.39,Y
+POL127522,FL,300.0,781.87,26.0,OTHER,High School,Sales,paintball,2024-12-14,Vehicle Theft,Front,Major Damage,Police,PA,Port Mitchell,1.0,2.0,2.0,3.0,No,21072.81,18105.31,N
+POL106504,NC,700.0,1054.28,20.0,FEMALE,Masters,Lawyer,hiking,2024-07-24,Vehicle Theft,Front,Total Loss,Police,IL,East Mariahstad,10.0,4.0,0.0,3.0,Yes,26744.75,24950.23,N
+POL118599,FL,500.0,1475.98,50.0,MALE,College,Teacher,chess,2024-12-02,Multi-vehicle Collision,Rear,Total Loss,Fire,MI,Josephchester,20.0,2.0,0.0,4.0,No,23459.41,22657.97,N
+POL120568,GA,700.0,1117.35,56.0,FEMALE,PhD,Technician,camping,2025-10-16,Single Vehicle Collision,Front,Major Damage,,CA,Port Andrew,5.0,1.0,2.0,2.0,Yes,18652.57,20607.76,N
+POL110726,PA,600.0,615.23,34.0,FEMALE,Masters,Doctor,chess,2025-09-12,Single Vehicle Collision,Front,Minor Damage,,CA,South Alicemouth,12.0,2.0,3.0,5.0,Yes,4202.69,4518.0,N
+POL118076,NC,500.0,640.32,75.0,FEMALE,College,Technician,camping,2025-06-24,Vehicle Theft,Side,Major Damage,Ambulance,OH,Knightport,5.0,1.0,4.0,5.0,No,2845.71,4768.58,N
+POL126535,PA,600.0,1406.7,33.0,FEMALE,High School,Lawyer,movies,2025-08-08,Parked Car,Front,Minor Damage,Ambulance,CA,South Erikshire,17.0,2.0,2.0,2.0,No,12157.38,16583.0,N
+POL109952,OH,300.0,1186.15,74.0,FEMALE,High School,Lawyer,hiking,2025-02-06,Parked Car,Side,Major Damage,Ambulance,GA,Coxchester,13.0,3.0,0.0,5.0,No,22291.35,22263.15,N
+POL109666,OH,600.0,650.55,25.0,FEMALE,College,Clerk,hiking,2023-11-10,Vehicle Theft,Side,Minor Damage,Fire,CA,North Samanthamouth,0.0,4.0,0.0,4.0,Yes,24279.53,22870.41,N
+POL104547,MI,800.0,1223.86,50.0,OTHER,High School,Sales,camping,2024-11-17,Vehicle Theft,Rear,Major Damage,Fire,OH,South Donald,4.0,3.0,2.0,4.0,Yes,16001.26,21013.08,N
+POL124543,NC,700.0,891.79,58.0,MALE,Masters,Lawyer,hiking,2024-12-15,Multi-vehicle Collision,Unknown,Total Loss,,NY,Hallton,1.0,2.0,4.0,5.0,Yes,18422.31,16602.66,Y
+POL104286,CA,500.0,1186.5,55.0,OTHER,High School,Doctor,chess,2024-04-27,Vehicle Theft,Side,Total Loss,Ambulance,FL,North Aaron,18.0,3.0,0.0,0.0,No,6362.81,6933.32,Y
+POL107231,NC,200.0,681.13,65.0,FEMALE,Masters,Technician,paintball,2025-10-26,Vehicle Theft,Front,Major Damage,Fire,FL,Lake Trevor,1.0,4.0,3.0,1.0,Yes,2885.83,4546.59,N
+POL112594,TX,400.0,1216.21,34.0,OTHER,High School,Engineer,camping,2025-10-10,Parked Car,Side,Minor Damage,Fire,FL,Jamesberg,11.0,4.0,0.0,4.0,No,22756.42,21166.34,N
+POL110359,MI,400.0,844.94,32.0,MALE,Masters,Technician,reading,2024-10-15,Single Vehicle Collision,Side,Major Damage,Ambulance,NY,West Tinaburgh,17.0,3.0,3.0,0.0,Yes,12875.03,10952.34,N
+POL120794,TX,500.0,810.94,72.0,FEMALE,PhD,Manager,movies,2023-12-27,Multi-vehicle Collision,Rear,Total Loss,Ambulance,NC,North Ginabury,9.0,4.0,4.0,2.0,No,14507.43,18046.84,N
+POL128475,OH,800.0,1103.23,74.0,OTHER,College,Lawyer,chess,2025-04-15,Vehicle Theft,Front,Total Loss,Ambulance,OH,West Steven,1.0,4.0,1.0,3.0,No,2689.24,2527.25,N
+POL101109,PA,200.0,1372.14,69.0,OTHER,PhD,Technician,camping,2024-12-12,Multi-vehicle Collision,Rear,Minor Damage,Ambulance,PA,Danielletown,10.0,1.0,1.0,3.0,Yes,16473.86,19473.65,N
+POL126880,FL,1000.0,748.39,38.0,FEMALE,PhD,Technician,chess,2025-07-20,Single Vehicle Collision,Rear,Total Loss,Police,PA,Courtneyberg,11.0,1.0,0.0,1.0,No,465.06,767.75,N
+POL119319,IL,500.0,1077.31,30.0,MALE,College,Manager,camping,2024-11-14,Parked Car,Side,Major Damage,Police,PA,Michellehaven,6.0,3.0,1.0,3.0,Yes,9965.46,19128.31,N
+POL107534,OH,200.0,682.41,69.0,FEMALE,PhD,Teacher,movies,2024-02-04,Vehicle Theft,Side,Minor Damage,Fire,PA,Cherylberg,4.0,4.0,1.0,2.0,No,23164.54,20514.59,N
+POL111248,GA,500.0,782.22,34.0,OTHER,High School,Doctor,paintball,2025-09-09,Multi-vehicle Collision,Unknown,Total Loss,,OH,West Kennethton,21.0,3.0,2.0,4.0,Yes,16846.46,20637.26,N
+POL124572,TX,1000.0,1266.71,48.0,FEMALE,Masters,Doctor,chess,2024-02-01,Vehicle Theft,Rear,Minor Damage,Fire,FL,Curtisshire,16.0,2.0,0.0,1.0,No,3841.68,3999.57,N
+POL126857,NC,1000.0,740.83,44.0,MALE,Masters,Doctor,chess,2025-06-11,Single Vehicle Collision,Side,Major Damage,Ambulance,CA,Sampsonchester,22.0,1.0,3.0,1.0,No,9526.39,17545.81,N
+POL117315,PA,600.0,675.91,36.0,FEMALE,Masters,Manager,camping,2024-09-13,Multi-vehicle Collision,Side,Major Damage,Ambulance,NY,Lisachester,2.0,4.0,1.0,5.0,Yes,25823.51,24369.04,N
+POL128285,NC,1000.0,1246.83,44.0,FEMALE,PhD,Clerk,paintball,2024-11-18,Parked Car,Front,Minor Damage,,MI,North Mary,21.0,3.0,4.0,3.0,Yes,12681.86,15294.86,N
+POL112953,IL,800.0,661.31,25.0,FEMALE,High School,Sales,camping,2025-07-23,Multi-vehicle Collision,Side,Major Damage,,MI,Carrview,8.0,2.0,0.0,1.0,Yes,10098.33,15998.3,N
+POL109565,FL,400.0,783.62,56.0,OTHER,College,Doctor,movies,2024-10-23,Single Vehicle Collision,Front,Major Damage,,CA,New Christopher,6.0,3.0,2.0,0.0,Yes,4153.27,5748.11,N
+POL112623,GA,300.0,1390.79,38.0,MALE,PhD,Doctor,hiking,2025-08-17,Multi-vehicle Collision,Side,Total Loss,Fire,GA,Bowersport,13.0,1.0,3.0,3.0,Yes,12652.63,24173.08,N
+POL127926,CA,400.0,1081.13,30.0,MALE,High School,Engineer,yachting,2024-03-21,Vehicle Theft,Side,Total Loss,,CA,South Amber,14.0,4.0,1.0,1.0,Yes,18087.68,15825.98,Y
+POL122747,NY,300.0,1095.12,62.0,MALE,College,Clerk,hiking,2025-06-23,Multi-vehicle Collision,Side,Total Loss,Ambulance,MI,West Jeffreyshire,3.0,2.0,1.0,5.0,No,21723.76,23192.03,N
+POL120327,MI,300.0,1025.23,26.0,OTHER,College,Technician,movies,2024-01-14,Multi-vehicle Collision,Rear,Minor Damage,,PA,Brendabury,14.0,2.0,1.0,3.0,Yes,23278.64,19942.5,Y
+POL123483,FL,199.15372984494743,757.8742390342628,74.9180192189356,MALE,Masters,Clerk,chess,2024-07-30,Multi-vehicle Collision,Front,Major Damage,Ambulance,GA,North Dillonstad,19.918670107715933,4.006074063345231,3.009372938703137,-0.0095056515421473,No,773.0092685555079,796.0843121364388,N
+POL116553,PA,800.0,1262.16,29.0,OTHER,PhD,Engineer,yachting,2025-08-16,Parked Car,Unknown,Major Damage,Ambulance,NC,West Andretown,21.0,4.0,0.0,3.0,No,3231.53,4921.58,N
+POL120033,NC,1000.0,1355.6,42.0,FEMALE,College,Manager,hiking,2024-11-26,Single Vehicle Collision,Rear,Major Damage,Police,CA,South Allen,2.0,2.0,3.0,2.0,No,10720.71,11325.07,N
+POL110030,CA,300.0,778.51,45.0,MALE,College,Doctor,camping,2025-10-20,Multi-vehicle Collision,Unknown,Minor Damage,Fire,FL,Maxwellview,23.0,1.0,2.0,3.0,No,1907.31,3159.11,N
+POL107571,CA,200.0,792.43,47.0,FEMALE,Masters,Lawyer,camping,2024-07-15,Parked Car,Front,Major Damage,Ambulance,GA,New Johnmouth,11.0,2.0,1.0,2.0,Yes,7735.38,10089.51,N
+POL117981,GA,800.0,619.53,33.0,MALE,High School,Engineer,camping,2024-01-18,Vehicle Theft,Rear,Major Damage,Police,OH,Port Brooke,22.0,3.0,1.0,2.0,No,558.73,725.67,N
+POL110054,PA,300.0,605.31,55.0,MALE,PhD,Technician,hiking,2024-10-16,Vehicle Theft,Unknown,Minor Damage,,PA,Oconnorton,9.0,1.0,1.0,5.0,Yes,7521.48,12897.89,N
+POL107267,TX,700.0,1187.3,36.0,FEMALE,High School,Doctor,hiking,2024-09-27,Parked Car,Side,Major Damage,Ambulance,GA,North Victor,8.0,3.0,3.0,3.0,No,15729.32,23900.26,N
+POL127389,CA,300.0,720.6,46.0,FEMALE,Masters,Engineer,chess,2024-02-27,Single Vehicle Collision,Side,Total Loss,Police,FL,Lake Tina,9.0,2.0,1.0,3.0,Yes,22835.58,19330.55,Y
+POL116563,MI,600.0,1134.23,68.0,MALE,PhD,Sales,yachting,2025-08-05,Parked Car,Side,Major Damage,Fire,OH,South Mariachester,2.0,1.0,3.0,5.0,Yes,9187.36,16598.34,N
+POL106620,CA,200.0,1490.42,55.0,OTHER,Masters,Lawyer,yachting,2024-01-01,Single Vehicle Collision,Front,Total Loss,Fire,OH,Lake Catherinebury,15.0,3.0,3.0,2.0,No,8348.33,6963.02,N
+POL100806,MI,497.1220975318292,978.1407691047722,74.07219670003684,MALE,PhD,Clerk,hiking,2024-10-29,Parked Car,Front,Major Damage,Police,OH,East Charleston,7.938199463384505,2.0133135103576247,-0.0019539111468885,1.0275999787668475,Yes,745.5773828489167,1321.0909600173309,N
+POL100733,TX,1000.0,818.16,23.0,FEMALE,PhD,Teacher,yachting,2025-04-05,Vehicle Theft,Front,Total Loss,,NC,Wellsland,17.0,1.0,1.0,5.0,No,12363.29,16324.01,N
+POL107964,OH,800.0,1462.66,20.0,OTHER,College,Technician,hiking,2024-11-02,Multi-vehicle Collision,Rear,Major Damage,Fire,CA,East Michelle,10.0,1.0,0.0,1.0,No,26393.02,22548.88,N
+POL115344,IL,500.0,1234.09,22.0,FEMALE,PhD,Sales,movies,2024-09-08,Parked Car,Rear,Total Loss,Police,CA,North Annetteville,11.0,1.0,1.0,1.0,Yes,1162.69,1765.02,N
+POL125542,FL,600.0,1215.72,21.0,OTHER,High School,Doctor,reading,2024-07-30,Parked Car,Side,Total Loss,Police,NY,Jacobland,11.0,1.0,4.0,5.0,No,17133.29,14515.46,N
+POL102357,MI,298.26606134307565,1472.3975582153255,58.12181560891,MALE,Masters,Engineer,movies,2025-11-03,Parked Car,Rear,Total Loss,Fire,PA,Karenbury,10.926688430296238,4.004304913228793,3.9976476751764327,0.9772598267763192,Yes,16309.826588345888,15887.046092899673,N
+POL104448,NY,700.0,979.6,27.0,MALE,PhD,Teacher,paintball,2025-04-16,Parked Car,Unknown,Total Loss,,TX,Vegafurt,10.0,2.0,4.0,0.0,Yes,14287.17,23771.14,N
+POL103378,GA,800.0,1388.05,46.0,OTHER,Masters,Technician,camping,2025-10-14,Single Vehicle Collision,Side,Minor Damage,Police,OH,Dianashire,23.0,2.0,1.0,5.0,No,11328.11,14873.2,N
+POL105172,NY,1000.0,730.48,41.0,FEMALE,PhD,Clerk,reading,2025-02-17,Vehicle Theft,Front,Major Damage,Ambulance,NC,East Chelseafort,4.0,3.0,3.0,5.0,Yes,3958.74,7293.3,N
+POL118999,FL,300.0,1155.18,72.0,MALE,Masters,Manager,yachting,2025-01-30,Parked Car,Rear,Minor Damage,Ambulance,GA,Wayneside,17.0,1.0,3.0,3.0,Yes,919.95,785.14,Y
+POL106916,NC,1000.0,1462.34,20.0,FEMALE,College,Clerk,chess,2023-11-15,Vehicle Theft,Rear,Major Damage,Police,CA,Lake Robertside,4.0,2.0,3.0,1.0,Yes,7772.39,10781.81,N
+POL105777,MI,300.0,1179.15,51.0,FEMALE,Masters,Doctor,reading,2024-05-05,Multi-vehicle Collision,Side,Total Loss,Fire,GA,Port Tracystad,21.0,1.0,4.0,3.0,Yes,8147.32,13223.78,N
+POL113955,OH,600.0,893.03,68.0,MALE,College,Technician,movies,2025-01-10,Multi-vehicle Collision,Front,Major Damage,Fire,PA,South Jeremy,8.0,2.0,4.0,4.0,Yes,6128.26,9270.14,N
+POL100279,GA,300.0,884.69,61.0,OTHER,College,Teacher,camping,2024-06-23,Multi-vehicle Collision,Rear,Total Loss,Police,IL,South Edwardmouth,14.0,1.0,3.0,5.0,Yes,8598.41,7222.87,N
+POL107893,MI,600.0,1134.53,40.0,FEMALE,PhD,Clerk,yachting,2025-09-05,Parked Car,Unknown,Total Loss,Police,IL,Bowmanbury,18.0,4.0,4.0,1.0,Yes,7656.21,10151.26,N
+POL117171,PA,300.0,1265.05,67.0,MALE,High School,Clerk,hiking,2025-08-22,Vehicle Theft,Unknown,Minor Damage,Ambulance,PA,Lake Jonathanchester,7.0,3.0,1.0,3.0,Yes,2169.61,4335.74,N
+POL116290,MI,700.0,1235.98,43.0,MALE,High School,Manager,camping,2024-06-21,Parked Car,Rear,Major Damage,Ambulance,CA,Pereztown,12.0,2.0,3.0,1.0,No,17033.3,23637.61,N
+POL106332,CA,300.0,975.72,56.0,MALE,High School,Lawyer,paintball,2024-08-13,Vehicle Theft,Unknown,Total Loss,Ambulance,CA,East Robert,1.0,2.0,2.0,0.0,Yes,5014.71,9949.95,N
+POL105220,MI,300.0,938.53,46.0,MALE,Masters,Teacher,paintball,2025-10-17,Vehicle Theft,Rear,Minor Damage,Ambulance,NC,Harrisfort,20.0,2.0,1.0,1.0,No,17946.49,19226.43,Y
+POL112695,CA,400.0,706.86,20.0,OTHER,PhD,Clerk,hiking,2024-11-12,Multi-vehicle Collision,Front,Minor Damage,Fire,NY,East Davidfurt,6.0,1.0,2.0,2.0,No,23580.56,21821.12,N
+POL127079,TX,800.0,1066.59,73.0,MALE,PhD,Doctor,chess,2024-08-12,Parked Car,Front,Major Damage,Ambulance,OH,West Christopherborough,20.0,1.0,4.0,4.0,Yes,20378.24,21197.0,N
+POL103132,PA,800.0,1064.18,75.0,OTHER,PhD,Doctor,hiking,2024-12-17,Single Vehicle Collision,Front,Major Damage,Fire,NC,Matthewland,9.0,2.0,2.0,0.0,No,13469.87,11555.42,N
+POL101530,NC,1000.0,1346.03,41.0,MALE,College,Lawyer,yachting,2024-02-28,Multi-vehicle Collision,Rear,Minor Damage,Police,NC,South Dianeport,18.0,1.0,1.0,0.0,Yes,13746.39,11589.55,N
+POL113064,GA,400.0,1010.3,56.0,MALE,Masters,Teacher,paintball,2024-01-05,Parked Car,Unknown,Minor Damage,,OH,Cabreraport,7.0,1.0,4.0,5.0,Yes,14670.77,12911.95,N
+POL116809,NC,800.0,901.71,68.0,MALE,College,Sales,yachting,2025-07-20,Parked Car,Front,Total Loss,Police,TX,North Kathrynfort,2.0,4.0,3.0,0.0,Yes,14811.83,23047.34,N
+POL113720,NY,700.0,1008.31,59.0,OTHER,College,Engineer,paintball,2024-09-02,Vehicle Theft,Rear,Minor Damage,,OH,North Rodney,18.0,4.0,3.0,3.0,Yes,5077.38,9896.65,N
+POL121151,CA,300.0,1238.43,73.0,FEMALE,PhD,Doctor,camping,2025-08-13,Single Vehicle Collision,Front,Minor Damage,Police,NY,New Kenneth,3.0,3.0,3.0,4.0,No,4315.46,7929.91,N
+POL127797,OH,1000.0,1241.3,54.0,OTHER,Masters,Clerk,reading,2024-02-19,Multi-vehicle Collision,Unknown,Major Damage,Police,PA,East Austin,20.0,1.0,2.0,3.0,Yes,8886.13,11300.42,N
+POL103286,GA,500.0,943.58,45.0,OTHER,High School,Manager,movies,2025-07-06,Parked Car,Side,Minor Damage,Fire,GA,Garciaton,15.0,4.0,3.0,0.0,No,10913.26,11293.36,N
+POL117663,IL,400.0,807.11,24.0,OTHER,Masters,Clerk,reading,2024-11-18,Multi-vehicle Collision,Front,Minor Damage,Police,FL,Lake Allisonburgh,0.0,2.0,1.0,2.0,Yes,24575.69,23606.13,N
+POL114920,GA,700.0,1078.33,51.0,FEMALE,Masters,Clerk,movies,2025-07-04,Multi-vehicle Collision,Front,Major Damage,Police,GA,Ralphchester,3.0,3.0,2.0,5.0,No,1516.27,1753.91,N
+POL125004,CA,600.0,1078.87,62.0,MALE,Masters,Manager,paintball,2024-01-21,Parked Car,Front,Total Loss,Ambulance,FL,Larrymouth,20.0,3.0,4.0,0.0,No,6622.26,5672.36,Y
+POL102229,TX,500.0,909.87,35.0,OTHER,PhD,Engineer,reading,2025-09-18,Parked Car,Rear,Minor Damage,Fire,GA,South Mariahstad,15.0,1.0,3.0,2.0,No,26476.8,23685.43,N
+POL115440,FL,600.0,1226.57,48.0,OTHER,PhD,Teacher,movies,2025-08-14,Parked Car,Side,Total Loss,Ambulance,CA,Charlesburgh,3.0,1.0,1.0,1.0,Yes,5068.5,4985.27,N
+POL119043,FL,400.0,870.54,24.0,OTHER,High School,Engineer,chess,2025-02-24,Vehicle Theft,Side,Major Damage,Fire,NC,Lake Carolynberg,10.0,2.0,3.0,0.0,Yes,5348.88,4866.73,N
+POL116745,OH,700.0,832.2,60.0,FEMALE,College,Doctor,camping,2025-05-24,Vehicle Theft,Unknown,Total Loss,Fire,FL,Griffinton,5.0,1.0,4.0,1.0,No,12933.67,22116.24,N
+POL112369,IL,600.0,890.91,64.0,FEMALE,PhD,Manager,chess,2024-02-08,Parked Car,Front,Major Damage,Ambulance,OH,Terryfort,14.0,2.0,2.0,0.0,Yes,7139.4,13930.41,N
+POL106635,CA,400.0,1012.81,33.0,MALE,College,Lawyer,camping,2025-03-02,Parked Car,Unknown,Major Damage,Police,NC,Allenmouth,3.0,4.0,0.0,3.0,No,3596.19,6729.39,N
+POL115805,NY,200.0,655.83,55.0,MALE,High School,Lawyer,movies,2024-08-14,Vehicle Theft,Rear,Major Damage,Fire,PA,Carolfort,17.0,4.0,2.0,1.0,Yes,4342.16,5147.27,N
+POL109149,GA,300.0,943.95,47.0,FEMALE,Masters,Clerk,yachting,2024-03-19,Multi-vehicle Collision,Unknown,Major Damage,Police,IL,New Charles,17.0,2.0,4.0,4.0,No,18101.94,15426.7,Y
+POL102168,MI,500.0,1117.95,74.0,FEMALE,College,Doctor,camping,2025-06-19,Multi-vehicle Collision,Front,Major Damage,Ambulance,TX,South Jimville,4.0,3.0,0.0,0.0,No,21343.45,20297.11,N
+POL115820,FL,800.0,814.74,29.0,MALE,College,Sales,reading,2025-05-31,Single Vehicle Collision,Rear,Total Loss,,NY,Paigemouth,20.0,1.0,2.0,2.0,Yes,18436.84,18269.63,Y
+POL103829,OH,800.0,1215.56,24.0,FEMALE,College,Doctor,paintball,2025-01-19,Multi-vehicle Collision,Side,Minor Damage,Police,CA,South Jenniferchester,19.0,2.0,0.0,1.0,Yes,20996.9,24159.7,N
+POL109928,CA,500.0,1386.42,28.0,FEMALE,Masters,Clerk,paintball,2024-10-12,Single Vehicle Collision,Unknown,Minor Damage,,OH,Christopherburgh,21.0,2.0,3.0,2.0,Yes,16792.78,14864.14,N
+POL127734,PA,600.0,1014.04,19.0,FEMALE,Masters,Lawyer,movies,2025-05-22,Multi-vehicle Collision,Rear,Minor Damage,Fire,OH,Christinaport,7.0,3.0,3.0,0.0,Yes,11246.53,15889.5,N
+POL113416,OH,200.0,896.55,67.0,MALE,High School,Teacher,chess,2024-05-11,Single Vehicle Collision,Front,Major Damage,Ambulance,NC,Monicamouth,7.0,1.0,4.0,5.0,No,11488.38,10248.04,N
+POL103394,NC,700.0,1100.14,44.0,MALE,College,Doctor,camping,2024-12-17,Parked Car,Unknown,Minor Damage,Police,PA,Robinside,10.0,1.0,1.0,4.0,No,18796.62,17096.1,N
+POL127835,IL,200.0,765.03,51.0,FEMALE,High School,Manager,yachting,2025-06-09,Vehicle Theft,Unknown,Minor Damage,,FL,Glovershire,10.0,3.0,0.0,5.0,Yes,5153.25,8699.92,N
+POL124456,GA,700.0,799.89,42.0,MALE,PhD,Teacher,hiking,2024-10-12,Multi-vehicle Collision,Front,Total Loss,Ambulance,NC,Jenniferborough,8.0,3.0,4.0,4.0,Yes,10194.75,11914.77,N
+POL108241,MI,1000.0,671.51,41.0,OTHER,Masters,Lawyer,camping,2025-06-19,Multi-vehicle Collision,Front,Major Damage,,PA,New Todd,23.0,1.0,1.0,5.0,Yes,8177.22,10701.94,N
+POL116030,GA,700.0,1160.62,42.0,MALE,High School,Lawyer,yachting,2025-01-26,Multi-vehicle Collision,Rear,Major Damage,,CA,Nicholechester,15.0,1.0,0.0,1.0,Yes,10404.49,12300.68,N
+POL106758,NY,200.0,836.54,72.0,OTHER,High School,Clerk,paintball,2025-06-20,Multi-vehicle Collision,Unknown,Minor Damage,,FL,East Ivan,17.0,4.0,3.0,5.0,No,775.91,913.85,N
+POL115286,IL,700.0,1250.14,53.0,OTHER,Masters,Clerk,hiking,2025-08-26,Single Vehicle Collision,Unknown,Minor Damage,Fire,PA,Arroyochester,6.0,4.0,3.0,0.0,No,2757.08,2528.3,N
+POL117900,PA,500.0,1192.37,61.0,OTHER,PhD,Manager,camping,2024-10-22,Single Vehicle Collision,Unknown,Major Damage,,PA,East Danielmouth,11.0,2.0,3.0,3.0,No,25562.63,23386.03,Y
+POL102140,OH,800.0,986.98,75.0,FEMALE,Masters,Technician,hiking,2025-02-19,Vehicle Theft,Side,Minor Damage,Ambulance,MI,Thomasstad,4.0,4.0,2.0,0.0,No,824.66,775.74,N
+POL111256,TX,800.0,1093.23,45.0,FEMALE,College,Lawyer,reading,2024-07-15,Vehicle Theft,Unknown,Major Damage,Police,TX,New Stacystad,23.0,1.0,0.0,2.0,Yes,10747.47,15563.63,N
+POL115016,PA,300.0,730.82,32.0,FEMALE,College,Manager,reading,2025-06-10,Parked Car,Front,Minor Damage,Ambulance,GA,Port Regina,1.0,4.0,2.0,5.0,No,15185.61,20944.15,N
+POL121405,GA,800.0,1312.86,53.0,OTHER,PhD,Engineer,hiking,2024-11-19,Vehicle Theft,Front,Minor Damage,Fire,TX,Michaelside,17.0,1.0,3.0,1.0,No,2800.4,4424.89,N
+POL115294,GA,600.0,1108.19,48.0,MALE,High School,Sales,yachting,2025-09-02,Single Vehicle Collision,Rear,Minor Damage,Fire,TX,Jameston,7.0,4.0,4.0,5.0,Yes,2703.95,4323.23,N
+POL114470,IL,400.0,962.39,32.0,OTHER,PhD,Lawyer,chess,2024-10-31,Vehicle Theft,Unknown,Major Damage,Fire,NY,Port Brittany,18.0,4.0,1.0,2.0,No,11397.65,11905.56,N
+POL105176,PA,699.4473077340027,1109.2156186885672,52.1594631524184,FEMALE,High School,Clerk,chess,2024-12-12,Parked Car,Rear,Major Damage,Ambulance,PA,Lake Ashley,1.1756380680872354,2.0054109273692102,2.0275474850765947,-0.0254744180210618,No,2088.985224335403,3161.079309750746,N
+POL107785,IL,1000.0,1025.59,72.0,OTHER,Masters,Manager,hiking,2023-12-24,Parked Car,Side,Total Loss,Police,MI,East Hannahville,23.0,1.0,1.0,3.0,No,7633.34,10304.12,N
+POL111947,TX,700.0,934.99,36.0,MALE,High School,Sales,yachting,2024-08-21,Parked Car,Rear,Major Damage,Police,PA,West Patricia,3.0,4.0,2.0,5.0,Yes,2532.79,2312.39,N
+POL126188,OH,600.0,624.21,20.0,OTHER,College,Lawyer,reading,2025-08-12,Vehicle Theft,Rear,Major Damage,Ambulance,TX,North Timothyton,22.0,1.0,1.0,0.0,No,14276.73,13312.24,N
+POL102320,NY,300.0,899.81,37.0,OTHER,PhD,Engineer,paintball,2025-06-05,Multi-vehicle Collision,Front,Minor Damage,,PA,Port Timothyfort,8.0,1.0,1.0,4.0,No,7752.4,9306.32,N
+POL117995,FL,400.0,1477.4,47.0,MALE,College,Clerk,paintball,2025-05-11,Parked Car,Side,Minor Damage,,FL,Vanessaport,6.0,4.0,1.0,1.0,Yes,644.66,1009.59,N
+POL101786,CA,600.0,890.54,40.0,FEMALE,Masters,Lawyer,hiking,2024-07-05,Parked Car,Unknown,Major Damage,Police,TX,West Ann,8.0,2.0,0.0,5.0,Yes,13283.56,14912.02,N
+POL102900,OH,200.0,741.84,25.0,OTHER,College,Lawyer,reading,2025-06-03,Vehicle Theft,Unknown,Major Damage,,FL,Jeanetteburgh,17.0,1.0,2.0,0.0,Yes,14749.61,17353.77,N
+POL126101,IL,500.0,1124.39,71.0,MALE,Masters,Sales,camping,2024-12-16,Parked Car,Unknown,Major Damage,Fire,NY,West Jonathanborough,12.0,3.0,2.0,2.0,No,3410.97,3834.35,N
+POL120032,MI,500.0,1163.36,70.0,OTHER,Masters,Lawyer,reading,2024-04-12,Parked Car,Unknown,Minor Damage,Ambulance,TX,Jennifershire,5.0,1.0,3.0,3.0,No,4149.56,6197.21,N
+POL111444,OH,1000.0,602.64,64.0,OTHER,PhD,Teacher,camping,2024-05-31,Parked Car,Rear,Total Loss,Fire,MI,East Georgeborough,23.0,4.0,1.0,4.0,Yes,10110.86,16613.84,N
+POL119364,PA,600.0,821.75,29.0,MALE,High School,Manager,yachting,2024-05-15,Single Vehicle Collision,Rear,Total Loss,Police,PA,Marymouth,6.0,3.0,0.0,5.0,No,4639.74,7375.59,N
+POL121489,NC,800.0,1434.85,40.0,MALE,College,Doctor,yachting,2023-12-23,Parked Car,Front,Total Loss,,PA,Piercechester,22.0,2.0,0.0,0.0,Yes,20477.62,24407.07,N
+POL103045,TX,300.0,626.86,31.0,FEMALE,High School,Clerk,yachting,2025-01-24,Multi-vehicle Collision,Front,Minor Damage,Ambulance,NY,New Melindaside,5.0,4.0,4.0,0.0,Yes,12210.21,13834.91,N
+POL129817,NC,600.0,1133.93,40.0,OTHER,PhD,Teacher,paintball,2024-11-18,Vehicle Theft,Unknown,Total Loss,,FL,South Shawn,10.0,3.0,2.0,1.0,Yes,11652.18,21264.7,N
+POL126856,MI,500.0,1278.92,21.0,FEMALE,PhD,Engineer,movies,2025-02-10,Parked Car,Rear,Minor Damage,,OH,Halltown,19.0,3.0,1.0,3.0,No,9999.85,11640.28,N
+POL112754,GA,500.0,1127.9,23.0,OTHER,College,Sales,chess,2025-07-08,Multi-vehicle Collision,Unknown,Minor Damage,Ambulance,IL,South Richard,16.0,4.0,0.0,4.0,Yes,10334.41,15659.05,N
+POL109620,CA,500.0,834.51,74.0,MALE,Masters,Teacher,chess,2025-04-20,Single Vehicle Collision,Front,Total Loss,Ambulance,FL,West April,9.0,1.0,1.0,2.0,Yes,19193.2,24613.96,N
+POL118457,GA,600.0,856.77,61.0,OTHER,High School,Engineer,camping,2024-02-07,Vehicle Theft,Side,Major Damage,,CA,Alexside,17.0,2.0,3.0,1.0,No,6620.0,12425.09,N
+POL116520,TX,1000.0,1180.82,66.0,FEMALE,High School,Sales,paintball,2024-03-11,Multi-vehicle Collision,Rear,Minor Damage,Ambulance,NC,Wrightville,6.0,1.0,0.0,3.0,Yes,526.31,514.52,N
+POL100928,PA,300.0,1126.38,39.0,FEMALE,College,Teacher,yachting,2025-04-19,Parked Car,Front,Major Damage,Ambulance,CA,Christineton,19.0,3.0,0.0,3.0,No,20178.72,22090.68,N
+POL117135,TX,1000.0,1224.18,65.0,FEMALE,High School,Technician,reading,2024-05-19,Parked Car,Unknown,Major Damage,,IL,Penaport,15.0,2.0,0.0,0.0,Yes,10826.37,12751.18,N
+POL106863,PA,300.0,1392.43,74.0,OTHER,Masters,Clerk,reading,2024-08-21,Vehicle Theft,Unknown,Total Loss,Fire,PA,East Sonya,21.0,4.0,3.0,2.0,No,20173.96,20674.78,N
+POL116470,TX,200.0,1171.33,22.0,OTHER,College,Manager,yachting,2025-07-07,Parked Car,Front,Major Damage,Fire,NC,Port Davidhaven,6.0,2.0,4.0,1.0,Yes,9088.42,12150.48,N
+POL107947,OH,700.0,881.48,67.0,FEMALE,Masters,Teacher,paintball,2024-07-01,Multi-vehicle Collision,Unknown,Major Damage,Fire,OH,Kellyland,13.0,4.0,4.0,1.0,Yes,21201.6,19523.63,N
+POL129931,MI,400.0,1144.12,58.0,MALE,High School,Clerk,yachting,2025-11-05,Multi-vehicle Collision,Front,Minor Damage,Fire,NC,Summersville,11.0,3.0,3.0,5.0,Yes,20515.21,20007.87,N
+POL119424,PA,700.0,607.6,72.0,FEMALE,Masters,Manager,movies,2024-04-19,Vehicle Theft,Front,Major Damage,Ambulance,IL,East Robert,5.0,3.0,2.0,3.0,No,6491.12,8799.05,N
+POL115866,CA,598.5484477745695,1012.5612648966534,51.81782896609861,MALE,High School,Engineer,paintball,2025-01-06,Vehicle Theft,Side,Total Loss,Police,IL,North Robertport,15.939914834312956,2.012158101804166,2.0053401484142297,1.0027031479060082,Yes,4277.756552180738,3740.878480759157,N
+POL101122,GA,200.0,611.85,31.0,OTHER,High School,Doctor,movies,2024-05-22,Vehicle Theft,Rear,Total Loss,Police,PA,Port Jessicaport,0.0,1.0,4.0,5.0,No,9283.16,16292.66,N
+POL115601,NY,800.0,606.33,44.0,MALE,High School,Engineer,reading,2025-05-15,Single Vehicle Collision,Side,Minor Damage,,TX,East Tomside,8.0,3.0,3.0,1.0,No,8184.98,8600.16,N
+POL100250,PA,200.0,780.53,49.0,MALE,PhD,Manager,hiking,2025-03-25,Parked Car,Rear,Minor Damage,Fire,NC,Lake Dianaport,21.0,2.0,1.0,1.0,No,28519.74,24213.16,N
+POL126004,GA,300.0,1017.1,21.0,MALE,High School,Teacher,chess,2025-05-31,Single Vehicle Collision,Rear,Major Damage,Ambulance,PA,Barbaraland,18.0,4.0,2.0,2.0,Yes,16388.46,21218.97,N
+POL110365,MI,300.0,1147.58,74.0,MALE,PhD,Sales,camping,2024-07-27,Single Vehicle Collision,Unknown,Total Loss,Police,PA,Lake Susanbury,13.0,2.0,4.0,4.0,Yes,7154.01,7787.14,N
+POL127047,MI,300.0,1472.29,40.0,MALE,Masters,Lawyer,camping,2024-09-30,Vehicle Theft,Front,Total Loss,Fire,CA,Danaville,13.0,1.0,3.0,3.0,No,12498.59,16367.53,N
+POL107822,IL,200.0,1034.61,36.0,OTHER,High School,Technician,reading,2024-08-26,Multi-vehicle Collision,Unknown,Minor Damage,Police,NC,Rasmussenburgh,3.0,3.0,2.0,2.0,Yes,17246.45,23389.22,N
+POL118130,IL,800.0,794.88,63.0,OTHER,Masters,Doctor,chess,2024-04-09,Multi-vehicle Collision,Side,Total Loss,Ambulance,MI,Barrhaven,21.0,3.0,2.0,5.0,Yes,897.61,1620.63,N
+POL101520,CA,600.0,1156.84,36.0,OTHER,High School,Sales,chess,2024-06-12,Single Vehicle Collision,Unknown,Minor Damage,Ambulance,PA,Jayport,16.0,2.0,4.0,1.0,No,3037.61,3412.58,N
+POL116510,TX,600.0,1411.0,73.0,FEMALE,College,Doctor,yachting,2024-04-09,Single Vehicle Collision,Rear,Major Damage,Ambulance,FL,East Victoriamouth,11.0,4.0,1.0,3.0,No,5766.79,10456.67,N
+POL109103,GA,600.0,1095.19,57.0,MALE,PhD,Lawyer,camping,2024-11-09,Vehicle Theft,Front,Total Loss,,IL,North Roger,16.0,3.0,4.0,4.0,No,16235.71,21725.81,N
+POL125748,PA,500.0,1107.63,52.0,OTHER,College,Doctor,yachting,2024-09-15,Multi-vehicle Collision,Unknown,Major Damage,Ambulance,CA,Port Michaelmouth,18.0,4.0,4.0,5.0,Yes,2828.53,5642.3,N
+POL108487,OH,300.0,843.07,25.0,OTHER,Masters,Sales,chess,2024-12-14,Parked Car,Side,Total Loss,Fire,NC,Michaelland,17.0,2.0,0.0,4.0,No,5986.11,8543.17,N
+POL111792,NC,400.0,630.05,39.0,FEMALE,College,Manager,hiking,2025-06-03,Parked Car,Side,Minor Damage,Police,IL,Campbellfort,5.0,3.0,3.0,2.0,No,3580.77,6281.94,N
+POL129940,TX,500.0,956.5,27.0,FEMALE,High School,Clerk,camping,2024-03-03,Vehicle Theft,Front,Total Loss,Police,IL,Jamesborough,20.0,3.0,4.0,0.0,No,10942.22,17042.16,N
+POL112455,OH,300.0,896.17,62.0,FEMALE,PhD,Doctor,hiking,2025-11-05,Parked Car,Unknown,Major Damage,Ambulance,TX,West Joshualand,17.0,4.0,2.0,0.0,Yes,7501.65,9651.24,N
+POL106650,GA,800.0,1088.17,44.0,OTHER,College,Teacher,movies,2024-05-21,Parked Car,Side,Minor Damage,Police,MI,West Jonshire,23.0,1.0,0.0,3.0,No,12073.46,11864.62,N
+POL117293,CA,300.0,1459.13,62.0,MALE,College,Engineer,camping,2025-03-11,Single Vehicle Collision,Rear,Minor Damage,Ambulance,NC,New Melissa,14.0,2.0,4.0,4.0,No,12502.15,19209.14,N
+POL119367,CA,600.0,869.52,42.0,MALE,Masters,Teacher,movies,2025-06-14,Parked Car,Side,Major Damage,Ambulance,CA,West Kevinfort,18.0,3.0,3.0,0.0,No,16165.59,16845.78,N
+POL113143,PA,200.0,1030.98,25.0,FEMALE,High School,Manager,reading,2025-07-03,Multi-vehicle Collision,Side,Total Loss,,OH,Nunezville,3.0,2.0,1.0,2.0,No,14672.99,23679.12,N
+POL124208,MI,1000.0,1124.77,58.0,MALE,Masters,Clerk,movies,2025-08-15,Multi-vehicle Collision,Unknown,Major Damage,Ambulance,PA,East Travisfurt,2.0,2.0,4.0,3.0,Yes,779.97,1082.57,Y
+POL120903,NC,500.0,751.59,53.0,FEMALE,Masters,Technician,hiking,2025-03-13,Single Vehicle Collision,Rear,Total Loss,Fire,FL,Jamesburgh,2.0,4.0,4.0,1.0,No,19927.36,24099.48,N
+POL117986,PA,200.0,1463.05,68.0,FEMALE,PhD,Doctor,camping,2025-09-22,Vehicle Theft,Unknown,Total Loss,Fire,NY,East Kristopher,10.0,2.0,0.0,3.0,Yes,6661.43,11425.18,N
+POL114601,IL,400.0,658.71,47.0,MALE,College,Sales,hiking,2025-06-10,Vehicle Theft,Rear,Major Damage,,NC,South Lisa,9.0,3.0,0.0,3.0,Yes,22068.34,22015.94,Y
+POL116677,CA,1000.0,603.75,31.0,FEMALE,College,Technician,chess,2024-04-15,Parked Car,Front,Minor Damage,Police,PA,South Jessicaborough,9.0,2.0,4.0,4.0,No,7592.21,7362.79,N
+POL114906,OH,500.0,986.77,28.0,FEMALE,PhD,Manager,movies,2024-11-04,Single Vehicle Collision,Rear,Major Damage,,CA,Port Michael,1.0,3.0,4.0,0.0,No,1922.8,2124.82,N
+POL126830,TX,296.8607305583567,894.3746453615253,34.892093196684755,FEMALE,College,Clerk,movies,2024-11-29,Parked Car,Rear,Minor Damage,Police,FL,East Kenneth,6.103938598712213,3.000674561561318,2.0148068153452368,5.011401252024262,Yes,5452.6582982962,10773.600335347555,N
+POL101023,GA,800.0,864.35,68.0,MALE,PhD,Sales,chess,2024-01-08,Vehicle Theft,Side,Total Loss,Ambulance,NC,Byrdside,14.0,2.0,1.0,2.0,Yes,6086.17,7260.05,N
+POL102992,FL,500.0,1086.01,55.0,OTHER,College,Lawyer,movies,2024-07-30,Parked Car,Side,Total Loss,,NY,Port Catherine,21.0,4.0,3.0,0.0,No,1970.81,3201.24,N
+POL127164,PA,500.0,1385.36,61.0,FEMALE,High School,Clerk,movies,2025-04-05,Parked Car,Unknown,Major Damage,,CA,Martinside,17.0,2.0,2.0,0.0,Yes,4728.28,8362.48,N
+POL121893,GA,1000.0,972.86,47.0,FEMALE,Masters,Clerk,yachting,2025-06-29,Single Vehicle Collision,Front,Total Loss,Police,NY,Ashleyland,6.0,3.0,2.0,4.0,Yes,9123.2,10500.06,N
+POL102874,PA,600.0,1488.3,63.0,FEMALE,Masters,Manager,reading,2024-01-30,Parked Car,Rear,Total Loss,,NC,Santiagoshire,6.0,4.0,4.0,2.0,Yes,12170.73,20862.46,N
+POL101247,TX,500.0,765.26,44.0,FEMALE,College,Doctor,camping,2025-01-08,Multi-vehicle Collision,Rear,Minor Damage,,PA,Turnermouth,2.0,3.0,1.0,1.0,Yes,22182.83,23415.88,N
+POL122750,GA,600.0,692.59,72.0,MALE,PhD,Manager,paintball,2024-07-17,Vehicle Theft,Rear,Minor Damage,Police,NY,New Lisachester,12.0,3.0,4.0,1.0,Yes,16888.46,18628.59,N
+POL108890,MI,600.0,1062.27,42.0,FEMALE,PhD,Clerk,reading,2024-08-18,Vehicle Theft,Unknown,Total Loss,Police,IL,Nicholasmouth,1.0,4.0,2.0,5.0,No,1767.42,1487.19,N
+POL109328,TX,700.0,1430.74,65.0,OTHER,Masters,Manager,yachting,2023-11-24,Single Vehicle Collision,Side,Total Loss,Ambulance,MI,Port Russellborough,10.0,3.0,2.0,1.0,No,3816.38,6132.62,N
+POL110919,MI,1000.0,772.47,24.0,OTHER,Masters,Teacher,reading,2024-12-08,Single Vehicle Collision,Rear,Major Damage,,GA,East Douglashaven,6.0,1.0,0.0,5.0,Yes,13259.82,13968.45,Y
+POL123517,IL,800.0,1463.33,72.0,FEMALE,College,Doctor,reading,2025-08-15,Parked Car,Front,Major Damage,Police,IL,Cunninghamland,23.0,1.0,3.0,2.0,Yes,9872.9,19623.13,N
+POL111679,FL,600.0,863.02,72.0,MALE,High School,Manager,paintball,2023-12-19,Vehicle Theft,Front,Minor Damage,Fire,OH,Chandlerfurt,10.0,2.0,4.0,3.0,Yes,5702.61,8213.32,N
+POL100624,MI,300.0,1083.42,28.0,OTHER,Masters,Doctor,reading,2024-05-29,Parked Car,Front,Total Loss,Police,CA,Lake Christopherside,22.0,4.0,4.0,2.0,No,1077.39,1190.77,N
+POL126298,PA,800.0,1008.43,24.0,OTHER,High School,Lawyer,paintball,2025-08-21,Vehicle Theft,Rear,Total Loss,Ambulance,CA,North Adrianstad,16.0,2.0,3.0,5.0,No,9573.93,14207.83,N
+POL126920,NY,200.0,1203.63,53.0,MALE,Masters,Manager,reading,2024-06-17,Single Vehicle Collision,Front,Minor Damage,Ambulance,TX,Lake Garychester,6.0,1.0,0.0,4.0,Yes,8464.1,16084.22,N
+POL103518,GA,1000.0,1167.53,40.0,OTHER,High School,Lawyer,movies,2025-01-22,Parked Car,Unknown,Total Loss,,NY,Deborahmouth,2.0,2.0,2.0,5.0,No,25465.0,24758.23,N
+POL101684,PA,500.0,1140.45,27.0,MALE,College,Manager,hiking,2024-03-26,Multi-vehicle Collision,Front,Minor Damage,Police,NY,Russellland,15.0,3.0,3.0,1.0,Yes,4948.38,4236.76,N
+POL104404,PA,800.0,684.53,53.0,OTHER,College,Manager,paintball,2024-05-12,Multi-vehicle Collision,Front,Major Damage,Fire,FL,Lake Sonyatown,9.0,3.0,2.0,4.0,Yes,8009.26,9741.07,N
+POL111661,OH,1000.0,1159.89,50.0,MALE,High School,Clerk,yachting,2024-01-24,Parked Car,Front,Minor Damage,Ambulance,PA,North Megan,10.0,1.0,4.0,0.0,No,13972.64,13831.39,N
+POL100217,NY,600.0,993.74,25.0,OTHER,College,Manager,reading,2024-09-25,Parked Car,Side,Minor Damage,Police,FL,Yorkchester,7.0,2.0,3.0,2.0,Yes,14438.04,23930.67,N
+POL116261,IL,600.0,700.54,44.0,MALE,PhD,Lawyer,yachting,2025-03-19,Vehicle Theft,Rear,Total Loss,,MI,Johnborough,12.0,4.0,4.0,2.0,Yes,2609.07,4576.74,N
+POL115571,PA,400.0,1453.79,74.0,MALE,High School,Sales,hiking,2024-07-03,Parked Car,Side,Major Damage,,PA,Warebury,18.0,1.0,3.0,4.0,Yes,3431.51,3292.03,N
+POL118960,CA,400.0,1135.1,29.0,OTHER,Masters,Sales,paintball,2024-06-14,Parked Car,Side,Major Damage,Fire,OH,East Natasha,3.0,4.0,1.0,4.0,Yes,884.99,918.47,N
+POL105343,PA,500.0,645.68,74.0,MALE,Masters,Manager,hiking,2025-07-30,Single Vehicle Collision,Rear,Major Damage,Ambulance,OH,South Briannaside,12.0,3.0,0.0,4.0,No,1093.53,930.21,N
+POL112230,OH,300.0,883.42,40.0,FEMALE,PhD,Technician,camping,2025-09-04,Parked Car,Front,Minor Damage,,OH,Bellborough,3.0,2.0,4.0,0.0,Yes,12942.78,22700.69,N
+POL118197,MI,1000.0,936.05,67.0,MALE,College,Sales,paintball,2025-06-07,Multi-vehicle Collision,Front,Minor Damage,Ambulance,NC,Christophermouth,18.0,4.0,3.0,0.0,No,11986.58,10249.96,N
+POL110982,NC,600.0,1122.49,42.0,MALE,College,Sales,reading,2024-05-06,Single Vehicle Collision,Front,Major Damage,Ambulance,NC,Harmonchester,16.0,1.0,2.0,4.0,No,12645.78,20384.45,N
+POL111135,MI,1000.0,1014.42,52.0,FEMALE,High School,Manager,chess,2024-03-22,Parked Car,Front,Major Damage,Police,NC,Morganfort,9.0,4.0,1.0,2.0,No,5522.62,7006.9,N
+POL127341,OH,200.0,891.09,54.0,OTHER,High School,Lawyer,reading,2024-05-24,Vehicle Theft,Unknown,Major Damage,Ambulance,OH,Adamsborough,20.0,1.0,4.0,4.0,Yes,6246.22,12213.09,N
+POL111052,MI,400.0,702.78,42.0,FEMALE,Masters,Technician,camping,2024-10-25,Parked Car,Unknown,Major Damage,Fire,PA,North Timothy,14.0,2.0,3.0,0.0,Yes,4949.31,5685.6,N
+POL129782,NY,1000.0,903.42,61.0,FEMALE,Masters,Engineer,hiking,2024-10-31,Single Vehicle Collision,Unknown,Minor Damage,Ambulance,FL,Alanhaven,19.0,3.0,2.0,0.0,No,13167.56,12954.8,N
+POL118676,OH,800.0,1157.78,31.0,OTHER,PhD,Clerk,paintball,2023-11-10,Vehicle Theft,Side,Minor Damage,Fire,IL,Quinnshire,21.0,3.0,2.0,5.0,No,16337.31,17164.08,N
+POL127773,NY,200.0,907.47,72.0,MALE,College,Lawyer,camping,2024-04-11,Parked Car,Unknown,Total Loss,,NC,Darrenborough,11.0,2.0,2.0,1.0,No,14761.6,24945.19,N
+POL121093,PA,600.0,1278.99,31.0,FEMALE,PhD,Doctor,camping,2024-10-17,Multi-vehicle Collision,Side,Major Damage,Ambulance,OH,East Michael,15.0,1.0,1.0,4.0,Yes,17832.74,15075.33,N
+POL105697,GA,400.0,921.85,24.0,FEMALE,PhD,Engineer,yachting,2024-07-12,Multi-vehicle Collision,Side,Total Loss,,TX,West Stevenberg,8.0,2.0,3.0,2.0,No,22266.54,19294.93,N
+POL101426,IL,500.0,1378.28,62.0,OTHER,PhD,Engineer,hiking,2025-04-03,Single Vehicle Collision,Front,Major Damage,Police,NC,South Georgebury,0.0,4.0,0.0,3.0,No,11822.58,15925.87,N
+POL103027,TX,700.0,1286.89,33.0,OTHER,High School,Manager,reading,2024-08-26,Single Vehicle Collision,Unknown,Minor Damage,Fire,GA,Jacobsland,11.0,1.0,3.0,4.0,Yes,8554.24,9537.41,N
+POL102266,NY,800.0,816.83,31.0,OTHER,Masters,Teacher,yachting,2025-04-15,Vehicle Theft,Front,Minor Damage,Police,MI,Knightview,8.0,1.0,3.0,2.0,No,4076.02,4156.55,N
+POL116908,FL,1000.0,1129.43,42.0,MALE,High School,Sales,paintball,2025-10-25,Single Vehicle Collision,Side,Total Loss,Police,OH,Port Sara,6.0,4.0,2.0,5.0,Yes,1964.84,2707.4,N
+POL112513,NY,1000.0,1404.55,40.0,FEMALE,Masters,Teacher,hiking,2024-03-05,Multi-vehicle Collision,Side,Minor Damage,Fire,MI,Huntmouth,7.0,3.0,2.0,1.0,No,3182.26,3689.37,N
+POL125103,GA,200.0,1385.56,68.0,OTHER,High School,Doctor,hiking,2023-11-25,Single Vehicle Collision,Rear,Major Damage,Police,PA,Bobbyberg,6.0,4.0,1.0,4.0,No,5398.69,6045.02,Y
+POL107708,OH,700.0,898.05,64.0,OTHER,High School,Manager,reading,2024-04-28,Vehicle Theft,Front,Total Loss,Police,PA,Claytonville,19.0,1.0,4.0,3.0,No,21566.67,19936.71,N
+POL114579,NY,200.0,847.69,40.0,FEMALE,Masters,Doctor,paintball,2025-05-13,Multi-vehicle Collision,Rear,Total Loss,Fire,NC,Rhondaburgh,3.0,1.0,1.0,0.0,No,11498.13,18419.15,N
+POL121238,CA,800.0,1243.06,23.0,MALE,College,Clerk,camping,2025-02-11,Single Vehicle Collision,Front,Major Damage,Fire,NC,New Tarahaven,13.0,2.0,2.0,4.0,Yes,6004.66,5200.93,N
+POL129643,MI,700.0,1470.54,37.0,MALE,High School,Manager,reading,2024-04-16,Multi-vehicle Collision,Front,Minor Damage,Police,GA,South Annette,2.0,3.0,2.0,2.0,No,17832.94,22520.13,N
+POL128058,MI,800.0,877.71,44.0,MALE,PhD,Clerk,yachting,2024-05-25,Parked Car,Unknown,Minor Damage,,FL,Hebertview,11.0,2.0,3.0,0.0,Yes,19887.41,22898.87,N
+POL114614,OH,200.0,765.29,39.0,OTHER,PhD,Sales,camping,2024-09-24,Multi-vehicle Collision,Side,Minor Damage,Police,NY,Jenniferberg,15.0,1.0,4.0,0.0,Yes,2429.33,2849.04,N
+POL124641,PA,1000.0,1197.14,73.0,OTHER,College,Manager,movies,2025-02-11,Single Vehicle Collision,Front,Total Loss,Ambulance,TX,Annashire,18.0,4.0,2.0,3.0,No,13222.33,20659.56,N
+POL103710,PA,700.0,1498.83,37.0,MALE,High School,Lawyer,camping,2024-03-09,Vehicle Theft,Unknown,Total Loss,Ambulance,IL,Lake Robertbury,5.0,1.0,0.0,5.0,Yes,6712.46,13172.32,N
+POL116764,PA,700.0,897.21,48.0,OTHER,PhD,Teacher,reading,2025-04-30,Multi-vehicle Collision,Rear,Total Loss,Ambulance,CA,Adriennemouth,14.0,3.0,3.0,4.0,Yes,17976.3,23982.31,N
+POL102754,MI,200.0,1361.15,47.0,MALE,College,Doctor,yachting,2024-01-17,Parked Car,Side,Total Loss,Police,IL,Fryechester,9.0,4.0,1.0,0.0,Yes,1967.48,3127.26,Y
+POL109233,NC,400.0,1312.25,47.0,FEMALE,High School,Engineer,chess,2024-12-15,Multi-vehicle Collision,Unknown,Total Loss,Ambulance,NY,West Hannah,18.0,1.0,1.0,5.0,No,7279.68,6720.21,N
+POL112814,OH,300.0,1099.33,37.0,MALE,Masters,Manager,chess,2024-07-28,Parked Car,Rear,Minor Damage,Police,GA,Port Susanburgh,23.0,3.0,0.0,5.0,No,12180.09,12742.83,N
+POL125810,FL,800.0,1418.76,70.0,MALE,Masters,Sales,yachting,2025-02-02,Multi-vehicle Collision,Rear,Minor Damage,Fire,NY,West Jeffrey,9.0,4.0,1.0,1.0,Yes,9688.98,14173.24,N
+POL111869,PA,1000.0,804.72,20.0,OTHER,PhD,Sales,hiking,2024-04-08,Vehicle Theft,Rear,Minor Damage,Ambulance,TX,Christineport,4.0,2.0,3.0,3.0,No,10767.65,11001.6,N
+POL112160,FL,800.0,641.31,73.0,FEMALE,PhD,Engineer,yachting,2024-02-13,Vehicle Theft,Front,Minor Damage,Fire,GA,Lake Lisa,12.0,4.0,2.0,0.0,No,28032.39,24775.76,N
+POL106399,FL,700.0,853.84,28.0,FEMALE,Masters,Engineer,movies,2024-02-08,Multi-vehicle Collision,Side,Total Loss,Fire,GA,West Michelle,7.0,4.0,3.0,2.0,No,10084.23,10073.69,N
+POL107100,GA,600.0,1135.92,70.0,MALE,High School,Doctor,hiking,2023-12-08,Parked Car,Side,Total Loss,Police,GA,Brandonfort,11.0,4.0,2.0,5.0,No,6372.31,12333.74,N
+POL117466,NY,600.0,1322.14,32.0,OTHER,PhD,Doctor,yachting,2025-01-26,Parked Car,Rear,Major Damage,Police,MI,North Amanda,12.0,2.0,4.0,1.0,Yes,27904.94,23361.97,N
+POL106258,MI,1000.0,971.17,32.0,MALE,Masters,Lawyer,hiking,2024-07-04,Multi-vehicle Collision,Front,Minor Damage,Police,PA,Matthewville,11.0,3.0,3.0,0.0,Yes,2639.34,5161.2,N
+POL102858,MI,800.0,1440.86,30.0,FEMALE,Masters,Lawyer,yachting,2025-10-24,Single Vehicle Collision,Side,Total Loss,Ambulance,NC,Solomonfort,5.0,4.0,0.0,4.0,No,6907.18,9475.39,N
+POL102111,FL,800.0,1107.73,71.0,FEMALE,High School,Technician,chess,2025-04-18,Single Vehicle Collision,Side,Total Loss,Fire,FL,Fosterburgh,9.0,2.0,0.0,0.0,No,23305.61,21949.97,Y
+POL124583,GA,800.0,616.51,24.0,MALE,High School,Teacher,hiking,2024-01-13,Parked Car,Unknown,Minor Damage,Police,CA,New Judithchester,10.0,4.0,1.0,2.0,No,7047.61,11468.18,Y
+POL114185,OH,1000.0,957.34,49.0,OTHER,College,Clerk,yachting,2024-08-05,Single Vehicle Collision,Side,Major Damage,,NY,Pollardview,6.0,2.0,0.0,4.0,No,8586.91,13310.33,N
+POL107937,PA,1000.0,1363.59,62.0,OTHER,High School,Clerk,yachting,2024-05-29,Parked Car,Rear,Minor Damage,Fire,NC,East Pamela,2.0,3.0,1.0,4.0,Yes,7075.58,9875.7,N
+POL121433,TX,800.0,1424.02,25.0,FEMALE,College,Manager,yachting,2025-06-21,Vehicle Theft,Front,Minor Damage,Ambulance,MI,Port Monica,6.0,3.0,2.0,4.0,No,15432.2,22452.82,N
+POL125930,GA,400.0,1009.05,57.0,FEMALE,College,Sales,chess,2025-07-08,Multi-vehicle Collision,Front,Major Damage,Police,NC,Lake Joshua,12.0,4.0,0.0,4.0,No,9731.21,12444.4,N
+POL113867,IL,800.0,990.57,39.0,OTHER,PhD,Technician,yachting,2024-11-28,Parked Car,Unknown,Major Damage,Police,IL,East Melissaburgh,17.0,1.0,4.0,1.0,No,10845.46,13298.76,N
+POL106000,FL,800.0,774.7,72.0,FEMALE,College,Technician,paintball,2025-01-09,Single Vehicle Collision,Side,Total Loss,Fire,NC,Sarahstad,7.0,4.0,0.0,3.0,Yes,16758.61,16770.4,Y
+POL125048,GA,700.0,1025.77,21.0,MALE,Masters,Teacher,chess,2024-08-09,Vehicle Theft,Side,Minor Damage,,NC,Johnstad,1.0,2.0,0.0,1.0,Yes,7706.58,7005.54,N
+POL117904,IL,1000.0,1254.11,36.0,OTHER,Masters,Doctor,movies,2025-01-11,Multi-vehicle Collision,Unknown,Total Loss,Ambulance,FL,South Richard,13.0,2.0,1.0,3.0,No,5766.3,6616.43,N
+POL115388,PA,400.0,1264.1,44.0,FEMALE,College,Doctor,chess,2024-01-25,Parked Car,Front,Major Damage,,IL,Bonillaview,3.0,1.0,0.0,0.0,Yes,9687.43,13510.86,N
+POL113252,GA,599.5520530258132,682.6403057263052,41.153529237429474,OTHER,PhD,Manager,movies,2024-09-23,Vehicle Theft,Rear,Total Loss,,GA,Brownland,9.973881360904532,1.016105766382284,0.9835329257681702,4.9767280725023975,Yes,14852.236227455907,15812.735370024287,Y
+POL124912,FL,500.0,865.97,68.0,OTHER,Masters,Manager,hiking,2025-05-25,Vehicle Theft,Front,Minor Damage,Ambulance,IL,West Kimberly,6.0,2.0,3.0,2.0,No,11532.69,17413.82,N
+POL118069,MI,600.0,783.99,38.0,MALE,High School,Doctor,yachting,2024-01-16,Multi-vehicle Collision,Side,Total Loss,Police,NC,Jilltown,21.0,1.0,1.0,4.0,No,12352.34,24123.45,N
+POL128924,FL,700.0,846.79,71.0,OTHER,High School,Sales,chess,2025-01-05,Parked Car,Unknown,Total Loss,Ambulance,PA,Brownchester,9.0,2.0,2.0,0.0,No,3384.1,3166.66,N
+POL105883,IL,800.0,1249.14,50.0,MALE,PhD,Sales,camping,2025-10-10,Multi-vehicle Collision,Unknown,Major Damage,Fire,CA,Jessicaside,5.0,1.0,2.0,0.0,Yes,8800.94,13037.17,N
+POL115875,FL,700.0,1195.42,32.0,MALE,High School,Doctor,chess,2023-12-29,Parked Car,Side,Total Loss,Fire,FL,South Mitchellmouth,22.0,3.0,0.0,3.0,Yes,5597.0,5634.79,N
+POL118698,NY,700.0,1467.15,20.0,MALE,High School,Manager,reading,2024-04-07,Multi-vehicle Collision,Unknown,Minor Damage,,OH,Kimberlyfort,0.0,3.0,1.0,3.0,No,13580.96,23487.62,N
+POL127949,GA,700.0,1339.86,26.0,FEMALE,Masters,Sales,reading,2024-08-17,Vehicle Theft,Front,Total Loss,Ambulance,MI,Huntertown,2.0,3.0,1.0,3.0,No,13913.41,23602.57,N
+POL120993,TX,500.0,1035.24,41.0,MALE,Masters,Lawyer,paintball,2024-06-27,Parked Car,Unknown,Minor Damage,,CA,Lake Kristinaborough,18.0,3.0,2.0,4.0,No,12913.72,23313.74,N
+POL118572,TX,800.0,1420.53,19.0,MALE,PhD,Clerk,camping,2025-03-01,Parked Car,Rear,Total Loss,,TX,Jennifermouth,14.0,2.0,1.0,1.0,No,9709.04,12794.76,N
+POL119100,OH,400.0,1379.21,35.0,FEMALE,Masters,Sales,camping,2024-10-02,Vehicle Theft,Unknown,Total Loss,Ambulance,NC,Sanchezfort,9.0,4.0,2.0,2.0,No,6377.97,11752.08,N
+POL129086,CA,600.0,704.96,67.0,FEMALE,Masters,Technician,paintball,2024-02-22,Multi-vehicle Collision,Front,Total Loss,Police,NY,Colleenton,1.0,2.0,0.0,1.0,Yes,6276.18,10570.21,N
+POL113967,IL,200.0,1386.24,66.0,FEMALE,Masters,Manager,paintball,2024-05-18,Vehicle Theft,Unknown,Minor Damage,,NC,East Jasonchester,5.0,3.0,3.0,1.0,Yes,1949.27,2227.61,N
+POL128652,CA,800.0,1157.22,34.0,OTHER,High School,Lawyer,hiking,2024-02-20,Multi-vehicle Collision,Side,Total Loss,Fire,NC,New Gregory,15.0,1.0,3.0,3.0,No,10727.88,9796.89,N
+POL128325,NC,796.6120663445002,1368.1512042572265,44.44509683789612,OTHER,College,Manager,yachting,2023-11-30,Single Vehicle Collision,Unknown,Major Damage,,MI,Matthewville,7.922799243949238,2.987327285618499,4.028153279421276,3.008471464235852,No,17587.443815400482,14841.372901777671,N
+POL125030,NY,700.0,672.8,47.0,FEMALE,High School,Clerk,yachting,2025-06-02,Parked Car,Rear,Minor Damage,,PA,Frankland,15.0,4.0,2.0,4.0,No,21697.95,21967.46,N
+POL121010,IL,300.0,702.31,52.0,OTHER,Masters,Clerk,paintball,2024-04-17,Parked Car,Unknown,Major Damage,,MI,Lake Edward,4.0,3.0,0.0,4.0,No,12794.39,11341.48,N
+POL121033,IL,1000.0,723.34,63.0,MALE,PhD,Doctor,hiking,2025-04-13,Vehicle Theft,Rear,Minor Damage,,TX,North Samanthastad,16.0,3.0,3.0,2.0,Yes,17181.66,15514.87,Y
+POL110761,TX,400.0,1061.8,61.0,MALE,PhD,Manager,reading,2025-05-16,Parked Car,Side,Minor Damage,,FL,East Scottfort,7.0,1.0,4.0,4.0,Yes,27421.38,23292.58,Y
+POL103789,PA,600.0,1487.33,66.0,FEMALE,PhD,Clerk,movies,2025-11-08,Parked Car,Unknown,Total Loss,Fire,IL,North Danielle,1.0,3.0,3.0,1.0,Yes,5289.04,6865.92,N
+POL113377,CA,1000.0,1382.28,75.0,MALE,High School,Technician,reading,2024-11-11,Multi-vehicle Collision,Rear,Total Loss,Fire,MI,Port Larryville,0.0,3.0,0.0,3.0,No,9058.6,9782.91,N
+POL113019,PA,200.0,789.69,64.0,MALE,Masters,Lawyer,chess,2025-04-01,Vehicle Theft,Front,Total Loss,Fire,NC,Andersonbury,3.0,2.0,2.0,2.0,Yes,15175.79,15476.24,Y
+POL125625,NY,500.0,1100.85,50.0,FEMALE,PhD,Teacher,camping,2024-10-01,Parked Car,Unknown,Major Damage,,GA,Sydneyhaven,13.0,1.0,4.0,3.0,No,28080.38,24397.61,N
+POL114384,FL,200.0,1460.35,48.0,OTHER,College,Teacher,camping,2025-06-06,Multi-vehicle Collision,Rear,Minor Damage,Police,TX,Steinfort,21.0,3.0,0.0,5.0,Yes,2557.91,3164.75,N
+POL126635,NY,500.0,714.14,64.0,FEMALE,High School,Engineer,camping,2024-08-31,Vehicle Theft,Rear,Minor Damage,Fire,IL,Port Matthew,17.0,4.0,3.0,5.0,No,2531.68,2898.47,N
+POL108340,IL,300.0,1372.06,55.0,FEMALE,Masters,Manager,movies,2025-04-07,Single Vehicle Collision,Side,Minor Damage,,MI,Paulastad,20.0,3.0,4.0,5.0,Yes,965.5,1388.24,N
+POL104227,GA,400.0,658.71,62.0,MALE,High School,Lawyer,yachting,2024-05-04,Multi-vehicle Collision,Side,Minor Damage,Police,NC,Jamesfurt,11.0,3.0,1.0,4.0,Yes,6286.53,9288.41,Y
+POL113413,MI,200.0,680.87,65.0,OTHER,College,Engineer,camping,2024-10-26,Multi-vehicle Collision,Front,Total Loss,,FL,Brendanbury,11.0,3.0,2.0,1.0,Yes,27141.67,23031.26,N
+POL129036,NC,1000.0,1035.38,66.0,FEMALE,Masters,Manager,reading,2024-08-08,Parked Car,Side,Minor Damage,,TX,Samanthamouth,0.0,1.0,3.0,1.0,No,3001.62,2877.82,N
+POL114918,FL,600.0,853.08,49.0,FEMALE,Masters,Sales,paintball,2025-06-26,Vehicle Theft,Unknown,Total Loss,,OH,Schmidtmouth,23.0,4.0,1.0,0.0,No,14514.05,23550.78,N
+POL106977,GA,200.0,1109.62,74.0,OTHER,PhD,Lawyer,reading,2025-02-20,Multi-vehicle Collision,Unknown,Major Damage,Fire,TX,Jennifermouth,10.0,2.0,1.0,1.0,No,21915.53,19802.19,N
+POL125081,FL,800.0,932.48,33.0,FEMALE,PhD,Manager,paintball,2023-12-04,Vehicle Theft,Unknown,Major Damage,Fire,GA,Travismouth,11.0,1.0,0.0,4.0,Yes,7812.68,8242.8,N
+POL127505,MI,300.0,822.72,40.0,FEMALE,College,Lawyer,chess,2025-08-12,Vehicle Theft,Unknown,Major Damage,Ambulance,OH,South Dianaville,22.0,4.0,1.0,0.0,Yes,14665.31,22922.0,N
+POL100742,CA,500.0,959.13,45.0,OTHER,PhD,Engineer,reading,2025-04-15,Vehicle Theft,Unknown,Minor Damage,Fire,CA,Port Michael,1.0,4.0,2.0,2.0,Yes,1409.53,2325.32,N
+POL127258,NY,1000.0,608.29,22.0,OTHER,High School,Clerk,yachting,2023-11-27,Multi-vehicle Collision,Side,Minor Damage,,IL,New Kristinabury,9.0,3.0,4.0,2.0,No,6691.68,12503.69,N
+POL125480,IL,700.0,1469.55,63.0,MALE,Masters,Lawyer,paintball,2025-01-16,Vehicle Theft,Unknown,Major Damage,,NY,Barbaramouth,18.0,3.0,2.0,1.0,No,9961.71,14612.52,Y
+POL113687,MI,600.0,849.4,70.0,OTHER,College,Doctor,movies,2024-02-01,Single Vehicle Collision,Front,Minor Damage,Ambulance,TX,Port William,18.0,1.0,0.0,4.0,No,11969.89,15039.52,N
+POL114095,OH,203.996570681333,1291.5450754011197,63.23310675773488,OTHER,College,Clerk,paintball,2025-06-06,Multi-vehicle Collision,Side,Major Damage,Police,CA,Garciafort,18.050410593646504,1.009211842963428,1.995297918554909,5.003303656902784,Yes,17436.652274484306,23471.78598062245,N
+POL121610,PA,300.0,1476.67,42.0,MALE,PhD,Manager,chess,2025-07-30,Parked Car,Front,Total Loss,Fire,NY,Brendashire,16.0,3.0,3.0,2.0,No,6424.91,12204.76,N
+POL107092,CA,500.0,1472.6,33.0,MALE,College,Technician,yachting,2024-03-26,Vehicle Theft,Rear,Major Damage,,IL,North Christopher,16.0,2.0,2.0,5.0,Yes,18253.6,24250.24,N
+POL107451,CA,800.0,1276.47,67.0,OTHER,PhD,Teacher,movies,2023-11-30,Parked Car,Rear,Total Loss,Fire,PA,Marychester,3.0,2.0,3.0,5.0,No,10191.68,11252.11,N
+POL102404,PA,600.0,1417.28,59.0,OTHER,Masters,Technician,reading,2025-06-03,Single Vehicle Collision,Side,Total Loss,,CA,Port Colintown,17.0,2.0,1.0,2.0,No,15737.44,19608.95,N
+POL111011,NC,400.0,1126.89,23.0,FEMALE,College,Technician,reading,2025-01-09,Parked Car,Side,Major Damage,Ambulance,FL,East Joshuamouth,20.0,1.0,2.0,0.0,No,17081.81,17476.24,N
+POL111215,NC,300.0,798.82,39.0,MALE,PhD,Doctor,hiking,2025-10-28,Vehicle Theft,Front,Total Loss,Police,TX,Staceystad,9.0,4.0,1.0,2.0,No,6760.58,5775.02,N
+POL116830,PA,400.0,628.17,33.0,OTHER,PhD,Technician,yachting,2024-07-16,Single Vehicle Collision,Front,Minor Damage,Fire,GA,Nelsonmouth,10.0,3.0,1.0,3.0,No,18241.74,19624.28,N
+POL107552,MI,403.0747695248408,1243.8970888911986,74.99036543946507,FEMALE,High School,Sales,paintball,2024-08-03,Multi-vehicle Collision,Rear,Major Damage,,TX,North Kenneth,22.10703153039312,2.997209811858328,4.008312165816019,2.0067970917363507,Yes,5712.231775155908,7532.301836802048,N
+POL116746,MI,600.0,1458.31,74.0,MALE,PhD,Teacher,camping,2024-01-25,Multi-vehicle Collision,Front,Minor Damage,Ambulance,OH,Port Jasonberg,13.0,3.0,3.0,1.0,Yes,5156.32,6509.95,N
+POL119594,CA,600.0,1306.45,58.0,FEMALE,High School,Clerk,reading,2023-12-18,Parked Car,Unknown,Total Loss,Fire,NC,West Steven,23.0,4.0,2.0,1.0,No,18576.18,17932.77,N
+POL110337,NY,400.0,729.46,51.0,OTHER,College,Clerk,camping,2024-01-04,Multi-vehicle Collision,Rear,Total Loss,Ambulance,CA,Spencerton,22.0,1.0,4.0,3.0,Yes,26263.12,24312.25,N
+POL112608,CA,300.0,682.82,40.0,FEMALE,Masters,Sales,movies,2024-10-15,Single Vehicle Collision,Rear,Minor Damage,Ambulance,GA,Brownville,12.0,3.0,1.0,4.0,Yes,24811.05,22828.78,N
+POL127655,PA,800.0,1258.8,48.0,MALE,College,Teacher,yachting,2024-01-26,Vehicle Theft,Rear,Total Loss,Police,CA,Port Shannon,22.0,1.0,0.0,0.0,Yes,4499.33,4183.95,Y
+POL121383,PA,700.0,1356.36,25.0,OTHER,College,Clerk,hiking,2025-07-13,Single Vehicle Collision,Unknown,Minor Damage,,NY,North Jeremy,20.0,3.0,3.0,3.0,Yes,4136.32,6685.71,N
+POL116264,FL,400.0,966.01,46.0,FEMALE,Masters,Engineer,reading,2024-07-08,Vehicle Theft,Side,Minor Damage,,NY,Hillberg,1.0,1.0,0.0,4.0,Yes,1143.96,1222.74,Y
+POL117997,NC,300.0,933.74,22.0,FEMALE,PhD,Teacher,hiking,2024-05-01,Parked Car,Rear,Total Loss,Ambulance,TX,East Ann,20.0,3.0,0.0,4.0,No,8013.17,13890.48,N
+POL103402,GA,200.0,1001.77,60.0,FEMALE,Masters,Doctor,reading,2024-09-01,Multi-vehicle Collision,Side,Major Damage,Police,IL,West Stephanie,2.0,4.0,4.0,1.0,Yes,9791.94,16497.14,N
+POL128258,TX,600.0,933.58,30.0,OTHER,Masters,Sales,yachting,2025-10-28,Parked Car,Side,Total Loss,Ambulance,NY,Martinezhaven,4.0,1.0,1.0,3.0,Yes,16596.68,20071.12,N
+POL103349,OH,500.0,1432.9,57.0,OTHER,College,Technician,camping,2025-01-31,Vehicle Theft,Front,Major Damage,Ambulance,FL,Jacksontown,18.0,2.0,4.0,5.0,No,8228.05,11439.24,N
+POL124824,GA,700.0,1112.15,34.0,FEMALE,Masters,Sales,paintball,2025-03-10,Vehicle Theft,Side,Major Damage,Police,TX,East Kimberly,12.0,3.0,3.0,3.0,Yes,1050.26,1927.76,N
+POL107884,NC,500.0,1295.36,53.0,FEMALE,High School,Teacher,camping,2024-01-28,Single Vehicle Collision,Side,Total Loss,Police,MI,Lake Tracie,19.0,1.0,3.0,1.0,Yes,14485.21,16216.55,N
+POL115494,MI,500.0,883.85,32.0,MALE,Masters,Clerk,reading,2025-07-17,Multi-vehicle Collision,Side,Minor Damage,Fire,FL,West Justinmouth,23.0,3.0,2.0,4.0,Yes,15819.92,14532.64,N
+POL129002,TX,600.0,836.82,44.0,MALE,High School,Technician,movies,2025-05-19,Multi-vehicle Collision,Unknown,Major Damage,Ambulance,TX,West Kelly,21.0,2.0,4.0,3.0,Yes,6609.2,7960.82,N
+POL122046,FL,400.0,691.69,64.0,OTHER,PhD,Manager,camping,2024-08-26,Parked Car,Rear,Total Loss,Police,NC,Lake Paulview,15.0,4.0,1.0,3.0,Yes,19182.27,21498.13,Y
+POL124494,MI,1000.0,984.04,27.0,MALE,High School,Engineer,chess,2024-12-28,Parked Car,Side,Minor Damage,,MI,Barryton,19.0,2.0,1.0,1.0,Yes,9531.46,9583.66,N
+POL113925,CA,400.0,1393.53,32.0,FEMALE,High School,Engineer,yachting,2024-02-13,Parked Car,Rear,Total Loss,Police,NY,Joshualand,0.0,1.0,3.0,3.0,No,10542.68,15813.09,N
+POL109642,TX,300.0,936.21,25.0,MALE,Masters,Sales,reading,2025-04-06,Multi-vehicle Collision,Side,Minor Damage,Police,IL,Hernandezmouth,15.0,2.0,2.0,2.0,No,5053.45,9464.43,N
+POL121440,PA,500.0,707.52,36.0,MALE,High School,Sales,camping,2025-08-29,Parked Car,Rear,Major Damage,Fire,OH,Jacksontown,7.0,3.0,2.0,2.0,No,9471.22,10344.83,N
+POL111129,FL,200.0,688.26,51.0,FEMALE,PhD,Lawyer,yachting,2025-07-23,Vehicle Theft,Front,Major Damage,,TX,Lake Jonathan,17.0,1.0,2.0,1.0,No,2838.02,4800.26,N
+POL129331,IL,200.0,614.94,40.0,FEMALE,High School,Sales,hiking,2025-04-27,Multi-vehicle Collision,Rear,Minor Damage,Police,NY,New David,5.0,3.0,0.0,3.0,Yes,2856.38,2937.71,N
+POL112799,TX,400.0,1314.25,19.0,MALE,Masters,Manager,camping,2025-02-01,Single Vehicle Collision,Side,Major Damage,Fire,CA,Solisborough,3.0,3.0,1.0,4.0,Yes,5099.81,6911.79,N
+POL110045,MI,200.0,718.82,72.0,OTHER,PhD,Doctor,paintball,2024-05-28,Multi-vehicle Collision,Unknown,Total Loss,Ambulance,MI,Andrewton,7.0,3.0,0.0,0.0,No,7257.99,12327.32,Y
+POL117533,CA,1000.0,711.18,42.0,FEMALE,PhD,Sales,chess,2024-11-21,Parked Car,Rear,Minor Damage,Ambulance,PA,North Lindastad,21.0,4.0,0.0,0.0,No,3646.1,3514.86,N
+POL128671,MI,600.0,1426.51,40.0,MALE,College,Lawyer,movies,2025-09-29,Single Vehicle Collision,Unknown,Major Damage,Fire,OH,North Travis,1.0,1.0,3.0,0.0,No,633.49,546.56,N
+POL128491,OH,1000.0,620.88,21.0,FEMALE,PhD,Doctor,hiking,2024-04-16,Parked Car,Unknown,Minor Damage,Fire,TX,Mcgeeburgh,16.0,1.0,3.0,3.0,Yes,2945.36,4042.81,N
+POL119761,GA,400.0,765.26,41.0,MALE,High School,Manager,paintball,2024-06-01,Parked Car,Side,Major Damage,,MI,Stephenfort,4.0,3.0,0.0,0.0,Yes,16084.3,13755.21,Y
+POL117024,NY,1000.0,1128.61,45.0,FEMALE,High School,Manager,paintball,2023-12-24,Single Vehicle Collision,Rear,Minor Damage,Fire,NY,Jorgemouth,8.0,2.0,2.0,3.0,No,19957.58,21562.38,N
+POL101598,NY,200.0,996.95,25.0,MALE,Masters,Doctor,yachting,2024-06-05,Single Vehicle Collision,Unknown,Minor Damage,Ambulance,IL,Joyburgh,15.0,3.0,3.0,3.0,Yes,11316.11,22618.42,N
+POL117335,NC,300.0,1111.7,58.0,FEMALE,College,Clerk,paintball,2025-04-02,Single Vehicle Collision,Side,Total Loss,Police,NC,North Ericmouth,3.0,2.0,3.0,5.0,No,9210.48,16494.19,N
+POL109936,GA,500.0,786.32,41.0,OTHER,PhD,Engineer,movies,2025-09-18,Parked Car,Rear,Minor Damage,Fire,GA,Rachelfurt,13.0,4.0,3.0,3.0,Yes,14316.86,24740.06,N
+POL127422,NC,400.0,1209.79,19.0,MALE,PhD,Lawyer,reading,2024-08-16,Single Vehicle Collision,Side,Total Loss,Police,FL,Port Tina,2.0,1.0,3.0,4.0,No,5921.02,6003.67,N
+POL100214,TX,200.0,1017.1,40.0,OTHER,Masters,Doctor,reading,2025-09-11,Vehicle Theft,Front,Major Damage,Fire,FL,Walshfort,8.0,4.0,1.0,2.0,No,1894.33,2546.13,N
+POL118712,CA,300.0,1343.61,22.0,MALE,PhD,Clerk,hiking,2025-09-22,Vehicle Theft,Unknown,Major Damage,,MI,North Connie,8.0,2.0,2.0,0.0,No,8908.3,14753.45,Y
+POL104438,TX,700.0,1207.99,18.0,OTHER,College,Teacher,chess,2023-11-20,Multi-vehicle Collision,Side,Minor Damage,Ambulance,CA,Jordanshire,10.0,1.0,3.0,4.0,Yes,5445.7,4713.19,N
+POL111872,MI,600.0,1365.19,70.0,OTHER,Masters,Doctor,paintball,2023-12-12,Multi-vehicle Collision,Rear,Major Damage,Fire,FL,Batesfort,4.0,2.0,2.0,1.0,Yes,3344.13,4643.04,Y
+POL109381,OH,600.0,1296.08,59.0,OTHER,High School,Doctor,reading,2025-01-21,Multi-vehicle Collision,Side,Total Loss,Fire,CA,Lisashire,10.0,4.0,1.0,2.0,No,9204.89,17522.9,N
+POL107427,NC,200.0,1037.45,56.0,FEMALE,High School,Teacher,reading,2025-09-08,Vehicle Theft,Unknown,Major Damage,Police,PA,East Bradyburgh,5.0,4.0,1.0,5.0,No,3914.03,3854.95,N
+POL124188,NY,200.44557167179423,877.2535253748763,57.82913222347243,FEMALE,College,Manager,reading,2025-09-25,Vehicle Theft,Front,Major Damage,Fire,PA,Jessicafurt,19.03559104598889,3.99980185064184,1.9951748705017696,3.9998565145484974,Yes,9868.653747084894,18945.753329733583,N
+POL114972,OH,700.0,1199.45,40.0,FEMALE,College,Teacher,reading,2024-01-28,Single Vehicle Collision,Front,Minor Damage,,NY,Williamsfort,3.0,4.0,2.0,5.0,No,25610.81,21409.4,N
+POL114401,OH,399.5297505129376,931.8126051636232,61.98392494467653,FEMALE,PhD,Teacher,paintball,2025-08-01,Vehicle Theft,Unknown,Major Damage,,IL,Dianeborough,10.038465469892015,1.9924445021706123,4.013908468878631,2.980737570692955,Yes,7047.807397156292,10502.496425015815,N
+POL118134,CA,500.0,1254.7,47.0,FEMALE,PhD,Teacher,camping,2024-08-02,Vehicle Theft,Unknown,Total Loss,Fire,NC,Coltonhaven,19.0,1.0,3.0,5.0,No,9315.47,18124.7,N
+POL110299,GA,1000.0,773.63,53.0,FEMALE,PhD,Manager,yachting,2023-12-28,Vehicle Theft,Front,Minor Damage,Fire,NC,Sanchezfort,2.0,4.0,4.0,2.0,No,19051.55,19314.24,Y
+POL114014,FL,600.0,1143.01,57.0,OTHER,College,Lawyer,hiking,2025-02-15,Multi-vehicle Collision,Side,Total Loss,Police,FL,Turnerbury,0.0,2.0,0.0,0.0,Yes,10291.47,10388.87,Y
+POL107487,MI,400.0,1012.83,34.0,FEMALE,PhD,Manager,camping,2023-11-29,Multi-vehicle Collision,Unknown,Total Loss,Fire,NC,South Sandra,4.0,3.0,3.0,0.0,No,13424.39,20244.27,N
+POL109414,CA,500.0,1153.28,27.0,OTHER,PhD,Technician,chess,2025-11-06,Single Vehicle Collision,Side,Major Damage,Ambulance,PA,Mooreview,6.0,2.0,2.0,5.0,Yes,3638.97,4764.48,N
+POL129858,OH,600.0,854.12,20.0,OTHER,High School,Clerk,reading,2024-12-11,Single Vehicle Collision,Side,Major Damage,Fire,IL,New Bruceside,21.0,2.0,1.0,3.0,No,10971.81,16210.97,Y
+POL106778,FL,300.0,1211.8,36.0,OTHER,Masters,Doctor,camping,2025-01-16,Single Vehicle Collision,Rear,Total Loss,Ambulance,OH,West Stephanie,9.0,1.0,0.0,4.0,No,8878.09,7760.21,N
+POL120905,IL,700.0,1245.11,26.0,FEMALE,College,Lawyer,reading,2025-10-04,Parked Car,Rear,Total Loss,Fire,PA,Lake Nancyburgh,2.0,4.0,0.0,4.0,Yes,20352.66,18438.75,N
+POL108145,IL,700.0,701.61,44.0,FEMALE,PhD,Engineer,reading,2024-01-09,Parked Car,Front,Major Damage,Police,IL,Lake Carl,19.0,3.0,3.0,2.0,Yes,1130.01,1392.77,N
+POL102308,NY,1000.0,1402.19,55.0,OTHER,Masters,Technician,camping,2024-11-27,Vehicle Theft,Unknown,Major Damage,,OH,Lewisside,13.0,1.0,2.0,1.0,Yes,23727.98,24996.96,N
+POL127405,FL,300.0,1482.56,74.0,MALE,College,Technician,reading,2025-01-18,Single Vehicle Collision,Front,Total Loss,Ambulance,GA,East Christine,6.0,3.0,2.0,4.0,Yes,12159.74,12242.94,N
+POL110927,FL,1000.0,1051.57,51.0,MALE,PhD,Clerk,yachting,2024-04-23,Parked Car,Front,Minor Damage,,OH,Gilbertfort,15.0,3.0,1.0,1.0,No,12216.89,18763.34,N
+POL106418,NY,400.0,887.14,27.0,MALE,High School,Engineer,paintball,2025-03-06,Single Vehicle Collision,Rear,Minor Damage,Police,NY,Port Curtis,2.0,4.0,2.0,4.0,Yes,9812.56,11065.98,N
+POL107682,PA,200.0,740.08,43.0,MALE,PhD,Clerk,movies,2024-10-06,Vehicle Theft,Side,Total Loss,Fire,NC,Mccarthyside,8.0,1.0,4.0,1.0,Yes,2712.82,2390.02,N
+POL129195,PA,600.0,783.51,35.0,OTHER,College,Lawyer,yachting,2024-03-22,Parked Car,Rear,Minor Damage,Police,NC,West Kathrynfurt,3.0,1.0,1.0,0.0,No,13402.33,11482.81,N
+POL118851,TX,500.0,1442.53,50.0,MALE,High School,Manager,hiking,2023-12-27,Single Vehicle Collision,Side,Minor Damage,,OH,West Bryanbury,8.0,1.0,1.0,2.0,No,2790.14,3212.84,Y
+POL115570,OH,300.0,664.56,47.0,OTHER,Masters,Engineer,movies,2024-09-28,Vehicle Theft,Unknown,Minor Damage,Fire,NC,Robertville,12.0,1.0,0.0,4.0,No,16721.13,18357.41,N
+POL114907,TX,300.87390115482066,1327.626857718413,50.990354353203806,MALE,High School,Engineer,movies,2025-08-17,Parked Car,Side,Total Loss,Fire,IL,Port Mary,9.963225674145995,3.990323248303077,0.0216569091439079,2.9983813031952407,No,15758.93883640574,21162.68790187645,N
+POL104520,OH,600.0,1052.45,55.0,FEMALE,High School,Manager,movies,2024-12-29,Parked Car,Front,Minor Damage,,MI,Moodyshire,0.0,1.0,0.0,4.0,Yes,10498.19,11914.57,N
+POL105915,NY,300.0,723.46,43.0,OTHER,College,Engineer,chess,2025-04-11,Vehicle Theft,Rear,Total Loss,Police,MI,Joantown,3.0,1.0,3.0,3.0,Yes,28435.05,24595.48,N
+POL119012,IL,1000.0,1261.82,41.0,FEMALE,Masters,Lawyer,paintball,2023-11-25,Single Vehicle Collision,Side,Major Damage,,TX,Saraberg,18.0,4.0,0.0,0.0,Yes,2306.93,2810.64,N
+POL117746,IL,600.0,1186.52,18.0,MALE,High School,Engineer,chess,2024-08-24,Multi-vehicle Collision,Rear,Total Loss,Ambulance,PA,Colinmouth,19.0,1.0,4.0,3.0,Yes,3583.51,3751.27,N
+POL100430,CA,800.0,700.42,70.0,MALE,Masters,Technician,yachting,2025-08-06,Multi-vehicle Collision,Front,Major Damage,Ambulance,TX,West Loretta,13.0,4.0,0.0,1.0,No,3727.74,6156.75,N
+POL103525,NY,1000.0,694.38,20.0,MALE,College,Doctor,camping,2024-07-17,Single Vehicle Collision,Unknown,Major Damage,Police,TX,Alisonville,19.0,2.0,2.0,2.0,No,3828.01,3540.78,N
+POL104871,NC,700.0,776.16,62.0,FEMALE,Masters,Engineer,hiking,2025-06-27,Parked Car,Side,Total Loss,Fire,NY,Boydbury,16.0,1.0,0.0,5.0,No,1558.31,1870.37,N
+POL104742,NC,400.0,1284.63,23.0,FEMALE,College,Doctor,camping,2024-01-16,Multi-vehicle Collision,Rear,Total Loss,Fire,TX,Port Brittanyfurt,12.0,2.0,4.0,1.0,Yes,10389.5,19139.47,N
+POL120348,IL,500.0,1144.45,38.0,OTHER,High School,Teacher,movies,2025-01-07,Multi-vehicle Collision,Rear,Total Loss,Ambulance,NY,North Gilbert,21.0,2.0,1.0,2.0,Yes,1850.26,3466.14,N
+POL104149,MI,500.0,1350.38,41.0,OTHER,Masters,Sales,hiking,2024-11-13,Vehicle Theft,Unknown,Minor Damage,Ambulance,GA,North Keithburgh,9.0,1.0,1.0,5.0,No,4658.51,9226.26,N
+POL122243,PA,500.0,1235.86,24.0,FEMALE,High School,Teacher,reading,2023-12-30,Single Vehicle Collision,Rear,Major Damage,Ambulance,NY,East Marioton,1.0,2.0,0.0,2.0,No,17810.39,21756.37,N
+POL106434,NY,300.0,946.31,66.0,MALE,College,Teacher,yachting,2023-12-19,Parked Car,Rear,Major Damage,Fire,NC,East Johnhaven,11.0,1.0,3.0,0.0,No,8714.0,15663.5,N
+POL109655,NC,500.0,733.03,42.0,FEMALE,Masters,Sales,camping,2023-11-22,Multi-vehicle Collision,Front,Minor Damage,Fire,FL,Elliottfort,4.0,3.0,4.0,3.0,Yes,303.09,589.2,N
+POL106164,CA,700.0,669.75,34.0,FEMALE,PhD,Teacher,movies,2025-02-02,Multi-vehicle Collision,Unknown,Minor Damage,Police,GA,Walterston,10.0,4.0,3.0,4.0,Yes,10982.57,10575.25,N
+POL127934,CA,300.0,1139.66,66.0,MALE,College,Lawyer,yachting,2025-04-14,Multi-vehicle Collision,Rear,Major Damage,Police,NC,New Jamesbury,22.0,1.0,2.0,4.0,No,14560.08,12401.51,N
+POL104519,CA,800.0,1368.59,52.0,OTHER,College,Lawyer,yachting,2024-11-18,Vehicle Theft,Side,Major Damage,,IL,Amandamouth,21.0,1.0,0.0,4.0,Yes,8020.66,9964.96,N
+POL120924,NY,800.0,603.75,36.0,MALE,Masters,Doctor,movies,2024-11-09,Vehicle Theft,Unknown,Minor Damage,Ambulance,TX,Alvarezville,7.0,2.0,0.0,1.0,Yes,10206.92,18664.88,N
+POL109842,IL,800.0,1201.74,48.0,FEMALE,PhD,Manager,yachting,2025-04-19,Parked Car,Rear,Minor Damage,Police,NC,West Leslie,4.0,3.0,3.0,1.0,No,8819.97,16140.6,N
+POL126487,TX,300.0,924.71,59.0,MALE,Masters,Sales,chess,2025-02-19,Parked Car,Rear,Total Loss,Fire,NC,Brownstad,1.0,4.0,4.0,3.0,No,6657.86,12212.92,N
+POL102798,NC,400.0,794.27,44.0,OTHER,Masters,Clerk,paintball,2025-02-02,Single Vehicle Collision,Front,Minor Damage,Fire,NY,Bautistahaven,20.0,3.0,4.0,1.0,Yes,11339.65,20378.37,Y
+POL122198,FL,1000.0,806.63,26.0,MALE,PhD,Teacher,chess,2025-01-23,Parked Car,Unknown,Major Damage,Ambulance,PA,West Lisatown,9.0,4.0,4.0,1.0,No,10640.5,17934.75,N
+POL110352,PA,300.0,1388.83,31.0,MALE,College,Clerk,chess,2024-05-30,Multi-vehicle Collision,Front,Major Damage,,OH,Parrishtown,17.0,1.0,0.0,2.0,Yes,1036.64,972.2,Y
+POL127227,MI,300.2971758582405,1142.205624037511,33.6833795440408,MALE,College,Sales,movies,2025-10-29,Parked Car,Side,Total Loss,Fire,IL,Ericberg,8.988847345581927,3.0106861296087994,1.999468425619847,-0.0003804842170512,No,15334.67030558446,15318.609512411876,N
+POL120160,IL,500.0,1375.17,34.0,OTHER,College,Manager,hiking,2025-10-22,Vehicle Theft,Rear,Major Damage,Police,FL,Toddview,1.0,1.0,2.0,1.0,Yes,5072.04,6028.1,N
+POL102893,OH,200.0,606.42,21.0,FEMALE,College,Manager,yachting,2025-04-05,Vehicle Theft,Side,Major Damage,Ambulance,FL,East Donald,7.0,2.0,0.0,5.0,No,16544.22,16597.65,N
+POL116278,NC,200.0,1334.36,70.0,FEMALE,College,Technician,reading,2025-04-06,Single Vehicle Collision,Rear,Major Damage,Fire,TX,North Cherylside,5.0,1.0,3.0,1.0,No,12984.71,20423.53,N
+POL129313,TX,700.0,1147.65,32.0,OTHER,Masters,Lawyer,movies,2025-04-16,Single Vehicle Collision,Unknown,Major Damage,Police,TX,New Tiffanymouth,14.0,4.0,1.0,2.0,No,5626.57,6776.18,N
+POL105114,PA,700.0,671.0,53.0,FEMALE,College,Lawyer,movies,2025-03-10,Multi-vehicle Collision,Front,Total Loss,Fire,OH,Coxside,3.0,3.0,1.0,2.0,Yes,4123.35,3737.25,N
+POL108615,IL,500.0,1283.6,51.0,FEMALE,Masters,Doctor,yachting,2025-01-28,Vehicle Theft,Unknown,Total Loss,,NC,Kellyfurt,2.0,2.0,0.0,3.0,No,15134.56,22883.98,N
+POL123086,FL,400.0,828.53,56.0,OTHER,High School,Teacher,camping,2024-06-10,Parked Car,Front,Minor Damage,Police,PA,South Kristina,16.0,3.0,1.0,2.0,Yes,7670.51,12520.36,N
+POL128008,MI,300.0,1010.04,36.0,MALE,College,Manager,camping,2023-12-18,Single Vehicle Collision,Unknown,Minor Damage,Ambulance,NY,Lake Brenda,8.0,3.0,4.0,2.0,No,4526.76,7826.25,N
+POL110944,NY,400.0,639.13,61.0,FEMALE,High School,Teacher,reading,2023-12-15,Parked Car,Side,Total Loss,Ambulance,TX,Chavezland,17.0,2.0,4.0,2.0,Yes,4210.23,5395.97,N
+POL117372,CA,400.0,896.4,23.0,FEMALE,College,Clerk,reading,2024-06-09,Vehicle Theft,Rear,Major Damage,Police,FL,Lake Brian,22.0,1.0,0.0,3.0,Yes,627.06,652.63,Y
+POL125842,NY,800.0,1309.2,47.0,FEMALE,College,Lawyer,reading,2025-10-26,Single Vehicle Collision,Front,Total Loss,Ambulance,TX,Kayleeburgh,9.0,2.0,0.0,1.0,No,12554.49,11073.16,N
+POL104197,PA,299.6981217805616,1416.2921535073228,54.89012552835676,OTHER,PhD,Clerk,yachting,2025-06-17,Parked Car,Front,Total Loss,Police,GA,Osbornview,-0.0129850453420404,0.9970626212205836,1.0248221946388023,0.9963153156361564,No,11191.300093696653,11181.2618012608,N
+POL111365,OH,600.0,846.78,22.0,FEMALE,High School,Clerk,chess,2023-12-09,Parked Car,Side,Total Loss,Police,GA,Garzaville,10.0,4.0,4.0,1.0,Yes,4685.32,6775.22,Y
+POL129142,PA,1000.0,1348.12,69.0,OTHER,College,Clerk,movies,2024-12-02,Multi-vehicle Collision,Rear,Major Damage,,IL,North Jodyfort,7.0,3.0,3.0,1.0,Yes,23757.72,24473.73,Y
+POL114613,NC,800.0,648.91,65.0,MALE,Masters,Technician,camping,2025-11-03,Parked Car,Front,Major Damage,,TX,South Sandraport,18.0,1.0,1.0,0.0,No,11205.76,9981.81,Y
+POL124460,OH,200.0,1486.97,47.0,FEMALE,High School,Doctor,reading,2025-08-02,Multi-vehicle Collision,Rear,Minor Damage,,PA,Conniemouth,0.0,4.0,4.0,3.0,No,10527.83,8975.17,N
+POL108047,IL,800.0,1065.94,50.0,OTHER,PhD,Sales,yachting,2024-03-11,Multi-vehicle Collision,Rear,Major Damage,Ambulance,OH,East Cynthia,0.0,2.0,2.0,4.0,No,15865.68,22198.82,N
+POL111623,NY,500.0,937.97,61.0,OTHER,College,Clerk,movies,2025-05-28,Multi-vehicle Collision,Unknown,Major Damage,Fire,TX,North Robertburgh,1.0,4.0,0.0,0.0,No,2189.87,2328.86,N
+POL107277,OH,800.0,1332.64,42.0,MALE,PhD,Clerk,paintball,2025-01-03,Multi-vehicle Collision,Front,Major Damage,,NC,East Mercedeshaven,9.0,3.0,2.0,3.0,No,22964.99,21321.4,Y
+POL104484,GA,300.0,653.29,53.0,FEMALE,Masters,Doctor,reading,2025-09-05,Vehicle Theft,Unknown,Major Damage,Ambulance,NC,South Kyle,22.0,4.0,4.0,2.0,No,11734.24,11902.05,N
+POL112240,GA,800.0,756.49,59.0,MALE,College,Doctor,yachting,2024-12-26,Parked Car,Side,Major Damage,Ambulance,IL,Houseberg,6.0,3.0,1.0,0.0,Yes,10332.27,17932.25,N
+POL121056,MI,200.0,1399.19,36.0,FEMALE,College,Technician,camping,2025-02-05,Single Vehicle Collision,Rear,Major Damage,Fire,CA,Mclaughlinview,19.0,4.0,0.0,4.0,No,15291.09,22610.89,N
+POL103706,IL,1000.0,1240.26,48.0,OTHER,Masters,Doctor,reading,2025-02-17,Parked Car,Rear,Major Damage,Police,OH,South Victor,6.0,1.0,4.0,0.0,Yes,19946.07,22723.85,N
+POL107705,OH,600.7044788930873,1450.8566112326669,49.10975360481133,MALE,Masters,Clerk,camping,2025-04-16,Single Vehicle Collision,Unknown,Minor Damage,Fire,GA,Beckermouth,4.969034348802571,4.000162915261006,3.980845558198725,5.003011191168206,No,12742.461684741926,14050.242636520534,N
+POL126419,OH,300.0,1098.75,38.0,FEMALE,College,Lawyer,camping,2024-10-06,Single Vehicle Collision,Unknown,Total Loss,Ambulance,FL,South Tyler,6.0,4.0,0.0,5.0,No,5503.37,4659.64,N
+POL115416,MI,200.0,674.26,19.0,OTHER,Masters,Teacher,movies,2025-06-26,Vehicle Theft,Rear,Total Loss,,PA,Pattersonborough,11.0,4.0,2.0,5.0,No,9931.43,11471.17,N
+POL120822,NY,500.0,1424.54,38.0,FEMALE,High School,Manager,paintball,2025-10-26,Parked Car,Unknown,Minor Damage,Ambulance,OH,Hintonburgh,14.0,1.0,1.0,4.0,Yes,327.57,645.72,N
+POL101487,NY,400.0,1066.88,62.0,FEMALE,High School,Sales,paintball,2024-08-30,Single Vehicle Collision,Side,Minor Damage,Ambulance,TX,New Taylor,17.0,1.0,4.0,5.0,Yes,8445.19,12529.45,N
+POL103601,OH,1000.0,659.68,73.0,MALE,High School,Lawyer,paintball,2025-04-20,Parked Car,Unknown,Major Damage,Ambulance,TX,New Crystalland,17.0,1.0,4.0,5.0,Yes,1611.41,1987.6,N
+POL105535,FL,600.0,1238.05,60.0,OTHER,High School,Engineer,chess,2024-01-26,Single Vehicle Collision,Side,Total Loss,Fire,MI,Lake Christopher,1.0,4.0,4.0,0.0,Yes,8812.95,10024.18,Y
+POL124503,TX,300.0,1300.59,42.0,MALE,College,Doctor,camping,2024-11-17,Single Vehicle Collision,Unknown,Minor Damage,Ambulance,TX,Hartview,5.0,2.0,3.0,3.0,Yes,899.3,1626.07,N
+POL102884,MI,200.0,946.99,49.0,MALE,Masters,Technician,hiking,2025-07-05,Multi-vehicle Collision,Unknown,Total Loss,Police,CA,Villarrealville,17.0,3.0,2.0,5.0,No,25209.76,21624.8,N
+POL107516,CA,800.0,666.32,75.0,MALE,High School,Engineer,yachting,2025-03-17,Single Vehicle Collision,Unknown,Major Damage,,CA,Johnburgh,5.0,3.0,0.0,3.0,Yes,9925.63,12356.63,Y
+POL103014,FL,1000.0,1147.56,70.0,MALE,Masters,Lawyer,reading,2025-03-29,Parked Car,Unknown,Major Damage,Ambulance,OH,Lake Brady,2.0,2.0,3.0,4.0,No,4248.02,7686.9,N
+POL120228,FL,400.0,712.2,67.0,OTHER,High School,Lawyer,reading,2024-09-11,Vehicle Theft,Rear,Major Damage,Fire,CA,Stevensfort,10.0,1.0,3.0,4.0,No,21419.9,20056.86,N
+POL122533,GA,200.0,850.57,57.0,MALE,High School,Sales,yachting,2023-12-15,Vehicle Theft,Front,Minor Damage,Police,CA,South Loriborough,3.0,4.0,0.0,0.0,Yes,17329.55,19377.66,N
+POL101433,CA,400.0,1162.6,42.0,OTHER,College,Teacher,paintball,2024-12-25,Parked Car,Side,Total Loss,Ambulance,MI,West Frankstad,2.0,4.0,3.0,2.0,Yes,16157.91,19158.24,N
+POL110429,TX,300.0,975.95,68.0,MALE,PhD,Sales,hiking,2025-01-18,Vehicle Theft,Front,Major Damage,Fire,PA,New Karenside,15.0,3.0,0.0,2.0,No,7258.22,6481.07,N
+POL105576,CA,700.0,1441.26,72.0,MALE,High School,Technician,reading,2025-03-08,Multi-vehicle Collision,Side,Major Damage,Police,OH,Greenfort,19.0,2.0,1.0,1.0,Yes,5176.22,6933.46,N
+POL104339,NC,300.0,1329.24,24.0,MALE,PhD,Teacher,chess,2024-05-22,Multi-vehicle Collision,Unknown,Major Damage,Ambulance,NC,West David,6.0,1.0,3.0,0.0,Yes,7602.18,11916.34,N
+POL112981,PA,400.0,607.24,25.0,MALE,High School,Lawyer,camping,2024-04-09,Multi-vehicle Collision,Unknown,Total Loss,,FL,Stanleyfort,14.0,3.0,1.0,4.0,No,9047.0,10811.68,N
+POL123804,OH,200.0,940.73,47.0,FEMALE,PhD,Technician,hiking,2024-01-25,Multi-vehicle Collision,Side,Minor Damage,Ambulance,GA,East Christine,9.0,1.0,1.0,5.0,Yes,20134.17,18502.05,Y
+POL114736,PA,500.0,1092.68,18.0,OTHER,PhD,Engineer,reading,2024-03-22,Single Vehicle Collision,Side,Total Loss,,CA,North Lisachester,10.0,1.0,1.0,0.0,Yes,6987.02,6563.98,N
+POL109384,NY,700.0,916.29,30.0,OTHER,Masters,Manager,camping,2024-10-23,Parked Car,Side,Total Loss,Police,NY,Lake Michael,2.0,3.0,2.0,4.0,No,13341.81,12059.18,N
+POL108540,PA,200.0,1020.01,29.0,OTHER,Masters,Lawyer,movies,2025-05-18,Multi-vehicle Collision,Rear,Major Damage,,PA,Lorichester,4.0,4.0,3.0,5.0,Yes,5295.31,10013.43,N

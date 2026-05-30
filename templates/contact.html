@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Contact – FraudGuard AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--bg:#080c18;--card:rgba(255,255,255,0.04);--border:rgba(255,255,255,0.09);--blue:#3b82f6;--indigo:#6366f1;--violet:#8b5cf6;--text:#e2e8f0;--muted:#94a3b8;}
+    body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden;}
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:16px 48px;background:rgba(8,12,24,0.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem;letter-spacing:-0.02em;text-decoration:none;color:var(--text);}
+    .logo-icon{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--blue),var(--violet));display:flex;align-items:center;justify-content:center;font-size:17px;box-shadow:0 4px 14px rgba(99,102,241,0.4);}
+    .nav-links{display:flex;gap:8px;}
+    .nav-btn{padding:9px 18px;border-radius:10px;font-size:0.87rem;font-weight:600;text-decoration:none;transition:all .2s;}
+    .nav-ghost{color:var(--muted);background:transparent;}.nav-ghost:hover{color:var(--text);background:var(--card);}
+    .nav-primary{background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff;box-shadow:0 4px 14px rgba(99,102,241,0.35);}.nav-primary:hover{opacity:.9;transform:translateY(-1px);}
+    .grad{background:linear-gradient(135deg,#60a5fa,#818cf8,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+    .page-hero{padding:160px 24px 64px;text-align:center;position:relative;overflow:hidden;}
+    .page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 0%,rgba(99,102,241,0.13),transparent 60%);pointer-events:none;}
+    .tag{display:inline-block;padding:5px 16px;border-radius:100px;background:rgba(99,102,241,0.12);border:1px solid rgba(99,102,241,0.25);color:#a5b4fc;font-size:0.76rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:18px;animation:fadeUp .5s ease both;}
+    .page-hero h1{font-size:clamp(2rem,4.5vw,3.5rem);font-weight:900;letter-spacing:-0.04em;line-height:1.1;margin-bottom:14px;animation:fadeUp .6s .08s ease both;}
+    .page-hero p{font-size:1rem;color:var(--muted);max-width:500px;margin:0 auto;line-height:1.7;animation:fadeUp .6s .15s ease both;}
+    /* LAYOUT */
+    .contact-wrap{max-width:1040px;margin:0 auto;padding:56px 24px 96px;display:grid;grid-template-columns:1fr 1.5fr;gap:32px;}
+    /* INFO CARDS */
+    .info-col{display:flex;flex-direction:column;gap:16px;}
+    .info-card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:24px 22px;transition:all .22s;}
+    .info-card:hover{border-color:rgba(99,102,241,0.3);transform:translateY(-2px);}
+    .ic-icon{font-size:1.6rem;margin-bottom:10px;}
+    .ic-label{font-size:0.76rem;font-weight:700;letter-spacing:0.07em;text-transform:uppercase;color:#a5b4fc;margin-bottom:6px;}
+    .ic-value{font-size:0.95rem;font-weight:600;}
+    .ic-sub{font-size:0.82rem;color:var(--muted);margin-top:3px;}
+    /* FORM */
+    .form-card{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:40px 36px;}
+    .form-title{font-size:1.25rem;font-weight:800;letter-spacing:-0.02em;margin-bottom:6px;}
+    .form-sub{font-size:0.87rem;color:var(--muted);margin-bottom:28px;}
+    .f-row{margin-bottom:18px;}
+    .f-label{display:block;font-size:0.76rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:8px;}
+    .f-input,.f-select,.f-textarea{width:100%;padding:12px 14px;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:11px;color:var(--text);font-size:0.93rem;font-family:'Inter',sans-serif;outline:none;transition:border-color .2s,box-shadow .2s;}
+    .f-input:focus,.f-select:focus,.f-textarea:focus{border-color:rgba(99,102,241,0.55);box-shadow:0 0 0 3px rgba(99,102,241,0.12);}
+    .f-input::placeholder,.f-textarea::placeholder{color:rgba(255,255,255,0.22);}
+    .f-textarea{resize:vertical;min-height:120px;}
+    .f-select option{background:#111827;}
+    .f-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+    .submit-btn{width:100%;padding:14px;border:none;border-radius:12px;background:linear-gradient(135deg,#3b82f6,#6366f1);color:#fff;font-size:0.97rem;font-weight:700;font-family:'Inter',sans-serif;cursor:pointer;box-shadow:0 6px 22px rgba(99,102,241,0.35);transition:all .2s;margin-top:8px;}
+    .submit-btn:hover{opacity:.9;transform:translateY(-1px);box-shadow:0 10px 30px rgba(99,102,241,0.45);}
+    .success-msg{display:none;background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.3);color:#86efac;border-radius:12px;padding:14px 18px;font-size:0.88rem;font-weight:600;margin-top:16px;text-align:center;}
+    footer{border-top:1px solid var(--border);padding:28px 48px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--muted);font-size:0.82rem;}
+    footer a{color:var(--muted);text-decoration:none;}footer a:hover{color:var(--text);}
+    @media(max-width:860px){nav{padding:14px 20px;}.contact-wrap{grid-template-columns:1fr;}.f-grid{grid-template-columns:1fr;}footer{padding:24px 20px;flex-direction:column;align-items:flex-start;}}
+  </style>
+</head>
+<body>
+<nav>
+  <a href="/" class="logo"><div class="logo-icon">🛡️</div>FraudGuard AI</a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn nav-ghost">Home</a>
+    <a href="/about" class="nav-btn nav-ghost">About</a>
+    <a href="/contact" class="nav-btn nav-ghost" style="color:var(--text);">Contact</a>
+    <a href="/login" class="nav-btn nav-ghost">Login</a>
+    <a href="/analyze" class="nav-btn nav-primary">Analyse a Claim →</a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <span class="tag">Contact Us</span>
+  <h1>We'd love to<br><span class="grad">hear from you</span></h1>
+  <p>Have a question, feedback, or want to integrate FraudGuard into your workflow? Reach out below.</p>
+</div>
+
+<div class="contact-wrap">
+  <!-- Info -->
+  <div class="info-col">
+    <div class="info-card">
+      <div class="ic-icon">📧</div>
+      <div class="ic-label">Email</div>
+      <div class="ic-value">support@fraudguard.ai</div>
+      <div class="ic-sub">We respond within 24 hours</div>
+    </div>
+    <div class="info-card">
+      <div class="ic-icon">💬</div>
+      <div class="ic-label">Live Chat</div>
+      <div class="ic-value">Available 9am – 6pm IST</div>
+      <div class="ic-sub">Mon – Fri, business days</div>
+    </div>
+    <div class="info-card">
+      <div class="ic-icon">📍</div>
+      <div class="ic-label">Location</div>
+      <div class="ic-value">India</div>
+      <div class="ic-sub">Serving insurers globally</div>
+    </div>
+    <div class="info-card">
+      <div class="ic-icon">🐛</div>
+      <div class="ic-label">Bug Reports</div>
+      <div class="ic-value">bugs@fraudguard.ai</div>
+      <div class="ic-sub">Technical issues &amp; model feedback</div>
+    </div>
+  </div>
+
+  <!-- Form -->
+  <div class="form-card">
+    <div class="form-title">Send us a message</div>
+    <div class="form-sub">Fill out the form and our team will get back to you shortly.</div>
+    <form id="contact-form" onsubmit="handleSubmit(event)">
+      <div class="f-grid">
+        <div class="f-row">
+          <label class="f-label" for="cf-name">Full Name</label>
+          <input class="f-input" id="cf-name" type="text" placeholder="John Smith" required/>
+        </div>
+        <div class="f-row">
+          <label class="f-label" for="cf-email">Email Address</label>
+          <input class="f-input" id="cf-email" type="email" placeholder="john@company.com" required/>
+        </div>
+      </div>
+      <div class="f-row">
+        <label class="f-label" for="cf-topic">Topic</label>
+        <select class="f-select" id="cf-topic">
+          <option>General Enquiry</option>
+          <option>Technical Support</option>
+          <option>Model Feedback</option>
+          <option>Integration / API</option>
+          <option>Bug Report</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="f-row">
+        <label class="f-label" for="cf-org">Organisation (optional)</label>
+        <input class="f-input" id="cf-org" type="text" placeholder="Your company or insurer"/>
+      </div>
+      <div class="f-row">
+        <label class="f-label" for="cf-msg">Message</label>
+        <textarea class="f-textarea" id="cf-msg" placeholder="Tell us what's on your mind..." required></textarea>
+      </div>
+      <button type="submit" class="submit-btn" id="contact-submit-btn">✉️ Send Message</button>
+      <div class="success-msg" id="success-msg">✅ Message sent! We'll get back to you within 24 hours.</div>
+    </form>
+  </div>
+</div>
+
+<footer>
+  <a href="/" class="logo" style="font-size:1rem;display:flex;align-items:center;gap:8px;">
+    <div class="logo-icon" style="width:26px;height:26px;font-size:13px;">🛡️</div>FraudGuard AI
+  </a>
+  <div style="display:flex;gap:20px;">
+    <a href="/">Home</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/analyze">Analyse Claim</a><a href="/admin">Admin</a>
+  </div>
+</footer>
+
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = document.getElementById('contact-submit-btn');
+  btn.textContent = '⏳ Sending...';
+  btn.disabled = true;
+  setTimeout(() => {
+    document.getElementById('success-msg').style.display = 'block';
+    document.getElementById('contact-form').reset();
+    btn.textContent = '✉️ Send Message';
+    btn.disabled = false;
+  }, 1200);
+}
+</script>
+</body>
+</html>

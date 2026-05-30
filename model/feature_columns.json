@@ -1,0 +1,8 @@
+[
+  "claim_amount",
+  "vehicle_age",
+  "policy_duration_months",
+  "police_report_available",
+  "incident_severity",
+  "policy_state"
+]
